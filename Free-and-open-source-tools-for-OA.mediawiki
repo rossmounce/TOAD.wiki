@@ -1,0 +1,26 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* '''This list is still under development. Every part of it may change before the official launch, including its title, URL, and method of organization.'''
+
+* This is a list of free and open-source tools for studying, implementing, or enhancing OA. 
+
+* Related lists in OAD: (1) [[Free and open-source journal management software]], (2) [[Free and open-source repository software]], (3) [[Tools for OA]], (4) [[Free and open source educational operating systems]].
+
+* [We'll soon add language on how this list compares with [[Tools for OA]].]
+
+* Alphabetical by title.
+
+[[Category:Lists under development]] [[Category:Tools for OA]]
+
+
+----
+{| align="right"
+  | __TOC__
+  |}
+
+
+* Sample entry 1
+** Sample annotation.
+
+* Sample entry 2
+** Sample annotation.
