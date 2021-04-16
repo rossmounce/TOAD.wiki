@@ -1,0 +1,248 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+----
+{| align="right"
+  | __TOC__
+  |}
+
+* This is a list of OA-related lists hosted and maintained by others, not by the Open Access Directory.
+
+* Related lists on OAD:  [[Wikis about OA]].
+
+* Alphabetical by list title.
+
+== A ==
+
+* [http://repinf.pbwiki.com/Copyright-and-licensing Author addenda].  At the [http://repinf.pbwiki.com/ International Repositories Infrastructure wiki].
+** ''Also see'' the OAD list of [[Author addenda]].
+
+* '''Agreements'''
+** [http://hdl.handle.net/10150/105292 Author Agreements] for LIS journals.  From [http://dlist.sir.arizona.edu/ dLIST].
+** [http://www.oclc.org/programs/ourwork/collectivecoll/massdigresourcelist.htm Public/Private Mass Digitization Agreements].  From [http://www.oclc.org/ OCLC].
+** [http://ejournals.ebsco.com/ejournals/license.asp Publishers' license agreements]. Maintained by [http://www2.ebsco.com/en-us/Pages/index.aspx EBSCO].
+
+== B ==
+
+* '''Bibliographies'''
+** [http://en.wikipedia.org/wiki/Open_access#Bibliography_of_empirical_studies_on_open_access Bibliography of empirical studies on open access].  A section within the Wikipedia article on [http://en.wikipedia.org/wiki/Open_access open access].
+** [http://opcit.eprints.org/oacitation-biblio.html The effect of open access and downloads ('hits') on citation impact: a bibliography of studies].  Maintained by Steve Hitchcock.
+** [http://www.escholarlypub.com/oab/oab.htm Open Access Bibliography], ARL 2005. By Charles W. Bailey, Jr. On July 21, 2008, this work moved to OAD as the [http://oad.simmons.edu/oadwiki/Bibliography_of_open_access Bibliography of open access].  
+**''Scholarly Electronic Publishing Bibliography''. Maintained by Charles W. Bailey, Jr.  Here are the sections most relevant to OA:
+*** [http://www.digital-scholarship.org/sepb/models.htm 7. New Publishing Models]  
+*** [http://www.digital-scholarship.org/sepb/techrep.htm 9. Repositories, E-Prints, and OAI] 
+** [http://digital-scholarship.org/oajb/oajb.html Open Access Journals Bibliography].  Maintained by Charles W. Bailey, Jr.
+** [http://digital-scholarship.org/tsp/transforming.htm Transforming Scholarly Publishing through Open Access: A Bibliography].  From Charles W. Bailey, Jr.  First released September 2010.
+** [http://www.unesco.org/new/fileadmin/MULTIMEDIA/HQ/CI/pdf/Bibliography%20OA%20LAC%20-%20Nov%202011.pdf Bibliography on open access initiatives in Latin America and the Caribbean] A section within [http://www.unesco.org/new/en/communication-and-information/portals-and-platforms/goap/access-by-region/latin-america-and-the-caribbean/ UNESCO-Global Open Access Portal-Latin America and the Caribbean]
+
+* '''Books''' (not individual OA books, but lists of OA books and lists of collections of OA books) 
+** [http://www.freebookcentre.net/ Free Book Centre]. OA science books.
+** [http://www.freeliterature.org/ free literature].  Includes a very large list of collections of OA books.
+** [http://www.freetechbooks.com/ Free Tech Books]. Books in computer science and engineering.
+** [http://onlinebooks.library.upenn.edu/ The Online Books Page].  From John Mark Ockerbloom.
+** [http://www.openlibrary.org/ Open Library].  From the [http://www.opencontentalliance.org/ Open Content Alliance].
+** [http://www.planetebook.com/ Planet eBook].  From Richard Crocker.
+** [http://www.gutenberg.org/ Project Gutenberg].  Public-domain books of all kinds.
+** ''Also see'' the OAD lists of [[Publishers of OA books]] and [[OA book business models]].
+** ''Also see'' Textbooks below.
+
+== C ==
+
+* '''Calls'''
+** Calls for papers. See the [http://tagteam.harvard.edu/hubs/oatp/tag/oa.cfp tag library for the "oa.cfp" tag] from the [http://cyber.law.harvard.edu/hoap/Open_Access_Tracking_Project Open Access Tracking Project]. 
+** Calls for tenders (grant proposals). See the [http://tagteam.harvard.edu/hubs/oatp/tag/oa.cft tag library for the "oa.cft" tag] from the [http://cyber.law.harvard.edu/hoap/Open_Access_Tracking_Project Open Access Tracking Project]. 
+
+* [http://scholcomm.columbia.edu/campus-based-publishing-partnerships Campus-Based Publishing Partnerships].  From the [http://www.columbia.edu/cu/lweb/ Columbia University Libraries].
+
+* '''Cancellations''' of subscriptions
+** [https://sparcopen.org/our-work/big-deal-cancellation-tracking/ Big deal cancellation] list by SPARC
+
+* '''Case studies''' (not individual case studies but lists of case studies)
+** [http://www.arl.org/sparc/partnering/cases/ Case studies of campus-based publishing partnerships].  From [http://www.arl.org/sparc/index.shtml SPARC]. 
+** [http://wiki.creativecommons.org/Case_Studies Case studies of projects using CC licenses].  From [http://creativecommons.org/ Creative Commons].
+** [http://www.biomedcentral.com/info/about/openaccessfund Open access and central funds].  From [http://www.biomedcentral.com/ BioMed Central].  Case studies of universities with funds to pay publication fees at fee-based OA journals. 
+** [http://www.rsp.ac.uk/repos/cases Repository case studies].  From the [http://www.rsp.ac.uk/index Repositories Support Project].
+** ''Also see'' the [http://oad.simmons.edu/oadwiki/OATP_tags#Many_user-defined_tags "oa.case..." tag libraries] from the [http://cyber.law.harvard.edu/hoap/Open_Access_Tracking_Project Open Access Tracking Project].
+
+* [http://www.ckan.net/ Comprehensive Knowledge Archive Network] (CKAN).  From the [http://www.okfn.org/ Open Knowledge Foundation]. "A registry of open knowledge packages and projects (and a few closed ones). CKAN is the place to search for open knowledge resources as well as register your own."
+
+== D ==
+
+* [http://datacite.org/repolist Data repositories].  From DataCite, the British Library, BioMed Central, and the Digital Curation Centre.
+
+* '''Developing country initiatives''' (not individual initiatives but lists of initiatives)
+** [http://www.alpsp.org/ngen_public/default.asp?id=372&groupid=195&groupname=Information+and+Resources Developing Country Initiatives].  From [http://www.alpsp.org/ ALPSP].  (No longer maintained?)
+** [http://www.library.yale.edu/~llicense/develop.shtml Developing Nations Initiatives]. Maintained by Ann Okerson. 
+** [http://www.opensciencedirectory.net/ Open Science Directory].  Maintained by [http://www.epnet.com/ EBSCO] and [http://www.uhasselt.be/english/Default.asp Hasselt University].
+
+== F ==
+
+* [http://highwire.stanford.edu/lists/freeart.dtl Free Online Full-text Articles].  Limited to journals published online with the assistance of HighWire Press. Maintained by Highwire Press, Stanford University.  
+
+* '''Funding agencies willing to pay publication fees at fee-based OA journals''' (not individual funders but lists of funders)
+** [http://www.biomedcentral.com/info/about/apcfaq#grants Funding agencies allowing direct use of their grants to cover article-processing charges]. Maintained by [http://www.biomedcentral.com/home/ BioMed Central]. 
+
+* '''Funding agencies with OA policies''' (not individual funders but lists of funders)
+** [http://www.sherpa.ac.uk/juliet/ Juliet], a database of funder policies from [http://www.sherpa.ac.uk/ SHERPA].
+** [http://www.accesoabierto.net/politicas/ MELIBEA], a list of funder policies from Spain's [http://www.iata.csic.es/ Instituto de Agroquímica y Tecnología de Alimentos] (IATA) within the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas] (CSIC).  MELIBEA gives each policy a score based on its provisions.  Also includes ''university'' OA policies.
+** [http://www.eprints.org/openaccess/policysignup/ ROARMAP], a list of funder policies from [http://www.eprints.org/ EPrints].  Also includes ''university'' OA policies.
+** [http://www.biomedcentral.com/info/authors/funderpolicies Summary of funding agency policies on open access], a comparative table of funder policies from [http://www.biomedcentral.com/ BioMed Central].
+
+== G ==
+
+* [http://www.sherpa.ac.uk/glossary.html Glossary of Open Access Abbreviations, Acronyms and Terms].  Maintained by [http://www.sherpa.ac.uk/ SHERPA].
+** ''Also see'' the OAD list of [[Acronyms|Acronyms about OA]].
+
+* [http://cyber.law.harvard.edu/hoap/Good_practices_for_university_open-access_policies Good practices for university open-access policies]. By Stuart Shieber and Peter Suber. Version 1.0 launched October 17, 2012.
+
+== J ==
+
+* [http://www.pubmedcentral.nih.gov/fprender.fcgi?cmd=full_view Journals participating in PubMed Central].  Maintained by the US [http://www.nih.gov/ National Institutes of Health] (NIH).
+
+* [http://publicaccess.nih.gov/submit_process_journals.htm Journals That Submit ''All'' Final Published Articles to PubMed Central].  Maintained by the US [http://www.nih.gov/ National Institutes of Health] (NIH).
+
+== L ==
+
+* Licensing terms models: [http://www.editeur.org/21/ONIX-PL/ ONIX-PL Publications License format], with a dictionary and [http://www.editeur.org/146/ONIX-PL-Examples three license examples] as of 2017
+
+== O ==
+
+* '''OA in different countries'''
+** [http://www.openaire.eu/en/contact-us/lo National Open Access Desks].  From [http://www.openaire.eu/ OpenAIRE].  
+** [http://www.driver-support.eu/pmwiki/index.php?n=Main.EuropeanUnion OA in the European Union].  From the [http://www.driver-support.eu/pmwiki/index.php DRIVER Wiki]. Links to separate pages on 27 countries.
+** [http://www.driver-support.eu/pmwiki/index.php?n=Main.NonEU OA in Non-EU Europe].  From the [http://www.driver-support.eu/pmwiki/index.php DRIVER Wiki]. Links to separate pages on 7 countries.
+** [http://www.driver-support.eu/pmwiki/index.php?n=Main.RestOfWorld OA outside Europe].  From the [http://www.driver-support.eu/pmwiki/index.php DRIVER Wiki]. Links to separate pages on 11 countries.
+** [http://www.taxpayeraccess.org/issues/access/access_resources/worldwide-momentum-for-public-access-to-publ.shtml Worldwide momentum for public access to publicly funded research].  From the [http://www.taxpayeraccess.org Alliance for Taxpayer Access].  Apparently not updated since 2006.
+
+* '''OA in different fields'''
+** [http://open-access.net/de_en/open_access_in_individual_disciplines/ OA in individual disciplines].  From the [http://www.open-access.net/ Informationsplattform Open Access].  Links to separate pages on 15 fields.
+
+* [http://www.openarchives.org/service/listproviders.html OAI Service Providers]. Maintained by the [http://www.openarchives.org/ Open Archives Initiative]. For OAI data providers, see ''Open access repositories'' (below). 
+
+* [http://www.oaklist.qut.edu.au/ OAKList]. An Australian database on publisher policies on copyright and self-archiving. Maintained by [http://www.oaklaw.qut.edu.au/ The Open Access to Knowledge (OAK) Law Project]. The OAKList is fully interoperable with the Project SHERPA List (see below).
+
+* [http://heybryan.org/search.html Online databases].  A small list.
+
+* '''Open access journals''' (lists covering all fields)
+** [http://rzblx1.uni-regensburg.de/ezeit/index.phtml?bibid=AAAAA&colors=7&lang=en Die Elektronische Zeitschriftenbibliothek (English version)] (EZB)
+** [http://www.doaj.org/ Directory of Open Access Journals] (DOAJ).  Limited to peer-reviewed journals.
+** [http://jcross.jissen.ac.jp/atoz/index.html?b_type=AtoZ Directory of Open Access Journals in Japan] (DOAJJ). Not limited to peer-reviewed journals.
+** [http://www.his.se/templates/vanligwebbsida1.aspx?id=20709 Jan Szczepanski's lists of open access journals].  Not limited to peer-reviewed journals. Also [http://www.scribd.com/doc/13205305/Free-Open-Access-Journals here].
+** [http://www.scribd.com/doc/13205305/Free-Open-Access-Journals Jan Sczcepanski's working list].
+** [http://en.wikipedia.org/wiki/List_of_open-access_journals List of open access journals]. From Wikipedia.
+** [http://livre.cnen.gov.br/Default1024.asp LivRe]
+** [http://sfx.ntu.ac.uk/sfxlcl3/az?&param_lang_save=eng&param_perform_save=locate&param_chinese_checkbox_save=0&param_services2filter_save=getFullTxt&param_current_view_save=table&param_jumpToPage_save=1&param_type_save=textSearch&param_textSearchType_save=exactMatch&param_textSearchType_value=exactMatch&param_vendor_active=1&param_vendor_value=110976638852340&param_locate_category_active=1 Nottingham Trent University list of Free E-Journals].  Apparently not limited to peer-reviewed journals.
+** [http://en.wikipedia.org/wiki/Category:Open_access_journals OA journals with individual pages in Wikipedia]
+<!-- now defunct ** [http://jgateplus.com/ Open J-Gate].  Not limited to peer-reviewed journals, but indicates which are peer-reviewed, and allows a search limited to peer-reviewed journals. -->
+** [http://www.library.unr.edu/ejournals/free.aspx University of Nevada Collection of Free Electronic Journals]
+
+* '''Open access journals''' (lists for individual fields)
+** [http://ancientworldonline.blogspot.com/2009/10/alphabetical-list-of-open-access.html Open Access Journals in Ancient Studies].  From Charles Ellwood Jones.
+** [http://www.wikiarc.org/links OA journals in archaeology].  From [http://www.wikiarc.org/Home WikiArc].
+** [http://www.abc.chemistry.bsu.by/current/fulltext.htm Free Full-Text Journals in Chemistry].  Maintained by Alexander Ragoisha.
+** [http://aera-cr.asu.edu/ejournals/ American Educational Research SIG list of OA journals in education]. Maintained by Tirupalavanam G. Ganesh.
+** [http://www.veletsianos.com/2009/08/09/open-access-educational-technology-journals/ OA journals in educational technology].  From George Veletsianos.
+** [http://www.jurn.org/directory/ JURN Directory].  OA journals in the humanities.  From [http://www.jurn.org/ JURN].
+** [http://paleopolis.rediris.es/geosciences/index.html OA journals in geoscience].  
+** [http://freemedicaljournals.com/ Free Medical Journals]. From [http://www.amedeo.com/ Amedeo].
+** [http://ht.ly/465f5 Open Access Journals in Middle Eastern Studies]
+** [http://simonbatterbury.wordpress.com/2015/10/25/list-of-decent-open-access-journals/ List of OA journals in geography, political ecology, anthropology, planning, area studies, and various social sciences]. Simon Batterbury
+
+* '''Open access repositories''' (the major lists)
+** [http://www.opendoar.org/ Directory of Open Access Repositories] (OpenDOAR).
+** [http://archives.eprints.org/ Registry of Open Access Repositories] (ROAR).
+
+* [http://wiki.okfn.org/Open_Data_Business Open data businesses].  "Businesses making a good living with open data."  From the [http://www.okfn.org/ Open Knowledge Foundation].
+
+* '''Open data policies''' (not individual OD policies but lists of OD policies)
+** [http://www.codata.org/resources/databases/data_access/policies.html Scientific Data Policy Statements].  From [http://www.codata.org/index.html CODATA].
+
+* '''Open educational resources''' (not individual OER but lists of OER).  
+** [http://www.academicroom.com/ Academic Room]. 
+** [http://free.ed.gov/ Federal Resources for Educational Excellence] (FREE).  From the U.S. [http://www.ed.gov/ Department of Education].
+** [http://www.oercommons.org/ OER Commons].  From the [http://www.iskme.org/ Institute for the Study of Knowledge Management in Education].
+** [https://spreadsheets.google.com/ccc?key=0AlQEyzXyEJfRdGFzZjU0U0NCV0dMd0E2YnNWbW5HdVE&hl=en#gid=0 OER Matrix].  A Google spreadsheet for community updating.  From Tom Caswell.
+** [http://oerus.wikispaces.com/page/edit/home?responseToken=026a04531c0930a29bf8b16c21ad2cf46 OER Projects at English-Speaking Universities].  From Jared Stein.  ([http://flexknowlogy.learningfield.org/2009/06/22/help-list-university-based-oer-projects/ Background].)
+** [http://www.onlinecollegeclasses.com/ Online College Classes].
+** [http://www.opencourselibrary.org/ Open Course Library].   Developed by [http://sbctc.edu/ Washington State Colleges] and funded by the Bill & Melinda Gates Foundation and the Washington State Legislature.
+** [http://wiki.creativecommons.org/ODEPO Open Database of Educational Projects and Organizations] (ODEPO). From [http://creativecommons.org/ Creative Commons].
+** [http://grou.ps/oercenter/ Open Educational Resources Center for California].  From [http://www.foothill.fhda.edu/ Foothill College].
+** [http://openeducation.developmentgateway.org/ Open Educational Resources]. From the [http://www.dgfoundation.org/ Development Gateway Foundation].
+** [http://www.archive.org/details/education Open Educational Resources].  From the [http://www.archive.org/ Internet Archive]. Contains videos on lectures from many disciplines. 
+** [http://www.online-college-classes.com/ Online College Courses].
+** [http://oerwiki.iiep-unesco.org/index.php?title=Main_Page Open Educational Resources].  From [http://www.unesco.org/ UNESCO].
+** [http://wirelessu.org/ WirelessU].  
+** ''Also see'' the OAD [http://oad.simmons.edu/oadwiki/Disciplinary_repositories#Education_2_.28OER.29 list of OER repositories].
+
+* [http://licenses.opendefinition.org/#all-licenses Open licenses]. Part of the [http://licenses.opendefinition.org/# Open Licenses Service] from the [http://www.okfn.org/ Open Knowledge Foundation].
+
+* [http://wiki.okfn.org/openservices Open Services].  Services satisfying the [http://opendefinition.org/ossd open software service definition].  From the [http://www.okfn.org/ Open Knowledge Foundation].
+
+== P ==
+
+* '''Publication fees at fee-based OA journals''' (not individual fees but lists of fees)
+** [http://www.biomedcentral.com/info/authors/apccomparison/ Comparison of BioMed Central's Article Processing Charges with those of other publishers].  From [http://www.biomedcentral.com/ BioMed Central].
+
+* '''Publisher mergers''' (not individual mergers but lists of mergers)
+** [http://www.niulib.niu.edu/publishers/ Publisher mergers and acquisitions]. Maintained by Mary Munroe for the Association of Research Libraries [http://www.arl.org/ (ARL)] and the Information Access Alliance [http://www.informationaccess.org/ (IAA)]. 
+** [http://www.lib.berkeley.edu/scholarlycommunication/publisher_mergers.html Publisher mergers].  Maintained by the University of California - Berkeley.  Last updated 10/30/08.
+
+* '''Publisher policies on self-archiving and copyright''' (not individual policies but lists of policies)
+** [http://www.oaklist.qut.edu.au/ Australian journal policies] (OAKlist).  From the [http://www.oaklaw.qut.edu.au/ OAK Law Project].
+** [http://romeo.eprints.org/publishers.html Journal Policies - List of Publishers]. From [http://www.eprints.org/ EPrints].
+** [http://www.wellcome.ac.uk/About-us/Policy/Spotlight-issues/Open-access/Guides-and-FAQ/wtd041835.htm Journals frequently used by Wellcome Trust grantholders: summary of publisher open access policies].  From the [http://www.wellcome.ac.uk/ Wellcome Trust]. 
+** [http://www.sherpa.ac.uk/romeo.php Publisher copyright policies & self-archiving] (RoMEO). Maintained by [http://www.sherpa.ac.uk/ Project SHERPA]. 
+** [http://www.sherpa.ac.uk/romeo/PDFandIR.html Publishers allowing the deposition of their published version/PDF in Institutional Repositories].  From [http://www.sherpa.ac.uk/ SHERPA]. 
+** [http://www.accesoabierto.net/dulcinea/ Spanish journal policies] (Dulcinea).  From the Universities of Barcelona and Valencia.
+** ''Also see'' the OAD list, [[Publisher policies on NIH-funded authors]].
+
+* [http://www.library.yale.edu/~llicense/ILLproject.html Publisher policies on inter-library loan of electronic content]. Maintained by the Interlibrary Loan Project at the [http://www.library.yale.edu/~llicense/ILLproject.html Yale University Library]. 
+
+* [http://www.mlanet.org/resources/publish/sc_2010-prices.html Publishers who froze subscription prices for 2010].  Maintained by Ad Hoc Committee for Advocating Scholarly Communications at the [http://www.mlanet.org/ Medical Library Association].
+
+* '''Publishers of OA books''' (not individual publishers but lists of publishers)
+** [http://project.oapen.org/index.php/overview-of-oa-book-publishers Overview of OA Book Publishers].  From [http://project.oapen.org/ OAPEN].
+** ''Also see'' the OAD list, [[Publishers of OA books]].
+
+* '''Publishers with hybrid OA journal programs''' (not individual publishers but lists of publishers)
+** [http://en.wikipedia.org/wiki/Hybrid_open_access_journal#Publishers_and_names Publishers offering the hybrid open access option in their journals]. Maintained at Wikipedia as part of the "Hybrid open access journal" entry.
+** [http://www.sherpa.ac.uk/romeo/PaidOA.html Publishers with Paid Options for Open Access]. From [http://www.sherpa.ac.uk/ SHERPA]. 
+
+* [http://www.pubmedcentral.nih.gov/about/openftlist.html PubMed Central Open Access Subset].  Maintained by [http://www.pubmedcentral.nih.gov/index.html PubMed Central].  All articles in PMC are gratis OA.  This is the subset of articles which are libre OA.
+
+== R ==
+
+* [http://ictlogy.net/bibciter/reports/bibliographies.php?idb=20 Reader on Open Access for Development]. Maintained by [http://ismael.ictlogy.net Ismael Peña-López].
+
+* [http://repinf.pbwiki.com/Repository-support-organisations Repository support organizations], organized by nation.  At the [http://repinf.pbwiki.com/ International Repositories Infrastructure wiki].
+** ''Also see'' the OAD list of [[Services to support repository managers]].
+
+== S ==
+
+* [http://web.archive.org/web/20020206160321/http://gwu.edu/~gprice/science.htm Science databases].  Maintained by Gary Price.  Organized by field.
+
+* [http://www.co-action.net/projects/OAsocieties Society publishers with OA journals].  An Excel spreadsheet under a CC-BY license.  Maintained by Caroline Sutton and Peter Suber. 
+
+* '''Software for repositories''' (not individual software packages but lists of software packages)
+** [http://repinf.pbwiki.com/Repository-software Repository software].  At the [http://repinf.pbwiki.com/ International Repositories Infrastructure wiki].
+
+== T ==
+
+* '''Textbooks''' (not individual OA textbooks, but lists of OA textbooks and lists of collections of OA textbooks) 
+** [http://www.openculture.com/free_textbooks Free Textbooks: A Meta Collection].  From the [http://www.openculture.com/ Open Culture] blog.
+** [http://open.umn.edu/opentextbooks/ Open Textbook Library]
+** ''Also see'' Books, above.
+
+== U ==
+
+* '''Universities with OA policies''' (not individual universities but lists of universities)
+** [http://www.accesoabierto.net/politicas/ MELIBEA], a list of university policies from Spain's [http://www.iata.csic.es/ Instituto de Agroquímica y Tecnología de Alimentos] (IATA) within the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas] (CSIC).  MELIBEA gives each policy a score based on its provisions.  Also includes ''funding agency'' OA policies.
+** [http://www.eprints.org/openaccess/policysignup/ ROARMAP], a list of university policies from [http://www.eprints.org/ EPrints].  Also includes ''funding agency'' OA policies.
+
+* '''University lectures''' (not individual lectures, but lists of lectures; free online audio and/or video)
+** [http://academicearth.org/ Academic Earth]
+** [http://forum-network.org/ Forum Network].  From the US [http://pbs.org/ Public Broadcasting Service] (PBS) and [http://npr.org/ National Public Radio] (NPR).
+** [http://www.pitt.edu/~super1/ Supercourse].  In 26 languages.  Mostly in public health.
+** [http://videolectures.net/ VideoLectures.net].
+
+* '''University copyright policies''' (not individual policies, but lists of policies)
+** [http://opened.creativecommons.org/UCOP University Copyright Ownership Policies].  From the Creative Commons Open Education project.  (A wiki-like format allows users to add new policies.)
