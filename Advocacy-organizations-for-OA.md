@@ -1,4 +1,4 @@
-This list is part of the [http://oad.simmons.edu Open Access Directory].
+This list is part of the [[http://oad.simmons.edu Open Access Directory]].
 
 ----
 
