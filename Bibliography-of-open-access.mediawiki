@@ -1,0 +1,30 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* This bibliography is the work of OAD contributors. It's based on Charles W. Bailey, Jr., [http://www.digital-scholarship.org/oab/oab.htm Open Access Bibliography: Liberating Scholarly Literature with E-Prints and Open Access Journals], Washington, DC: Association of Research Libraries, 2005. 
+** The original bibliography is licensed under a [http://creativecommons.org/licenses/by-nc/2.5/ Creative Commons Attribution-NonCommercial 2.5 license].  The OAD version (like the rest of OAD) is licensed under a [http://creativecommons.org/licenses/by/3.0/ Creative Commons Attribution 3.0 license]. The OAD version does not include the prefatory texts, which are still online.  See the original [http://www.escholarlypub.com/oab/preface.htm Preface], [http://www.escholarlypub.com/oab/acknowledgments.htm Acknowledgements], and introductory essay, [http://www.escholarlypub.com/oab/concepts.htm Key Open Access Concepts].  The OAD version launched in July 2008.
+** Also see Bailey's [http://digital-scholarship.org/oajb/oajb.html Open Access Journals Bibliography], first released August 23, 2010, and his [http://digital-scholarship.org/tsp/transforming.htm Transforming Scholarly Publishing through Open Access: A Bibliography], first released September 2010.
+
+* References in this bibliography are in the [http://www.chicagomanualofstyle.org/ Chicago Manual of Style], [http://www.press.uchicago.edu/cgi-bin/hfs.cgi/00/15542.ctl 15th Edition], humanities style (the author-date system is not used).  Entries are alphabetized using the letter-by-letter system.  For a brief explanation of this reference style, see Kate Turabian, [http://www.press.uchicago.edu/books/turabian/ A Manual for Writers], 7th ed. A [http://library.williams.edu/citing/styles/chicago1.php brief guide] from the Williams College Libraries provides examples of humanities style references.
+
+*  The University of Texas provides a [http://www.utexas.edu/learn/html/spchar.html handy guide] to coding HTML special characters, such as those with diacritical marks. Three em dashes and a period precede a repeated author entry. For example: &mdash;&mdash;&mdash;. "An Article Title." One em dash is used when a dash appears in a title. For example: "An Article Title&mdash;Article Subtitle." An em dash is coded as: <code>&amp;mdash;</code>.
+
+* The links in this bibliography worked as of August 2004. If you can update a link, please do so; however, if you cannot update a dead link, please leave it as is.
+
+* Related lists in OAD:  See the list of bibliographies in [[Lists maintained by others]].
+
+[[Category:Research about OA]]
+
+----
+# [[General Works]]
+# [[Open Access Statements]]
+# [[Copyright Arrangements for Self-Archiving and Use]]
+# [[Open Access Journals]]
+# [[E-Prints]]
+# [[Disciplinary Archives]]
+# [[Institutional Archives and Repositories]]
+# [[Open Archives Initiative and OAI-PMH]]
+# [[Conventional Publisher Perspectives]]
+# [[Government Inquires and Legislation]]
+# [[Open Access Arrangements for Developing Countries]]
+# [[Interviews and Profiles]]
+# [[Economic support for open access]]
