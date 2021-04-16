@@ -1,0 +1,510 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+----
+{| align="right"
+  | __TOC__
+  |}
+
+* This is a list of OA disciplinary repositories (also called central or subject repositories).  Unless otherwise noted, they accept relevant deposits regardless of the author's institutional affiliation. 
+
+* This list includes both preprint and postprint repositories. 
+
+* When possible, please indicate the institution hosting or maintaining the repository.  If a repository only accepts submissions in certain languages, please indicate the languages.  If a repository is open in some respects but not others, please include it with an annotation rather than exclude it.
+
+* For a bibliography of works on disciplinary repositories, see the section on [[Disciplinary Archives]] in the OAD [[Bibliography of open access]].
+
+* Related lists in OAD:  [[Data repositories]].
+
+* Also see the [https://en.wikipedia.org/wiki/Preprint Wikipedia list of preprint repositories], organized by field or discipline.
+
+* For news about disciplinary repositories, including some newly launched repositories not yet listed here, follow the [http://tagteam.harvard.edu/hubs/oatp/tag/oa.repositories.disciplinary oa.repositories.disciplinary] tag of the [http://cyber.law.harvard.edu/hoap/Open_Access_Tracking_Project Open Access Tracking Project].
+
+* Wikidata identifier for this page: [https://www.wikidata.org/wiki/Q56229148 Q56229148].
+
+* Alphabetical by field.
+
+[[Category:Lists about repositories]] [[Category:Tools for OA]]
+
+== Agriculture ==
+
+* [https://agrixiv.org/ AgriXiv]. Preprints for agriculture and allied sciences hosted on [https://osf.io/preprints/ OSF Preprints].
+
+* [http://ageconsearch.umn.edu/ AgEcon Search].  Research in agriculture and applied economics.  From the [http://www1.umn.edu/twincities/index.php University of Minnesota].  (''Also listed'' under Economics.)
+
+* [http://220.227.138.214:8080/dspace/ DSpice@ISSR]. From the [http://www.spices.res.in/ ISSR (Indian Institute of Spices Research)]. 
+
+* [http://oar.icrisat.org/ ICRISAT]. International Crops Institute for Semi-Arid Tropics Open Access Repository. From the [http://www.icrisat.org/ ICRISAT].
+
+* [http://www.infoteca.cnptia.embrapa.br/ Infoteca-e]. The collections comprise self-edited materials such as books for technology transfer, primers, radio and television programs with information related to the several areas of expertise. Appropriate language is used to ensure that farmers, extensionists, agricultural technicians, students and teachers from rural schools, cooperatives and other sectors of agricultural production are able to assimilate information more easily and, as a result, to appropriate themselves of the technologies developed by Brazilian Agricultural Research Corporation (Embrapa). From the [http://www.embrapa.br/ Embrapa].
+
+*[http://agropedia.iitk.ac.in/openaccess/ OpenAgri Repository]. From [http://agropedia.iitk.ac.in/ Agropedia]. 
+
+* [http://www.orgprints.org/ Organic Eprints].  From the [http://www.darcof.dk/ Danish Research Centre for Organic Farming] (DARCOF).  All languages.
+
+* [http://etd.uasd.edu/ Electronic Theses and Dissertations Collection.] From the [http://www.uasd.edu/ University of Agricultural Sciences Dharwad].
+
+* [http://www.sidalc.net/ SIDALC [Agriculture Information and Documentation Service of the Americas)]. 
+
+* [http://www.voa3r.eu/ Virtual Open Access Agriculture & Aquaculture Repository].
+
+== Anthropology ==
+
+* [https://www.openanthroresearch.org/ '''O'''pen '''A'''nthropology '''R'''esearch '''R'''epository (OARR)] Prepublication platform covering all aspects of anthropological research, hosting preprints, teaching materials, conference papers, and posters. Established by the [https://www.americananthro.org/ American Anthropological Association (AAA)], with participation from other leading anthropological organizations.
+
+* [http://www.ssrn.com/aarn/index.html/ Anthropology & Archaeology Research Network (AARN)]. 
+
+* [https://scholarworks.iu.edu/dspace/handle/2022/3849/ Folklore Studies]. From [http://www.indiana.edu/ Indiana University]. 
+
+* [http://evols.library.manoa.hawaii.edu/handle/10524/1511 Mana'o]. A repository for anthropology of the Asia-Pacific region, hosted by the the Department of Anthropology at the University of Hawai’i at Manoa.
+
+== Architecture and Civil Engineering ==
+
+* [http://www.cincinnatimemory.org/ Greater Cincinnati Memory Project]. 
+
+* [https://dlib.york.ac.uk/yodl/app/home/index/ York Digital Library].
+
+== Arts ==
+
+* [http://kultur.eprints.org/ Kultur].  From [http://www.jisc.ac.uk/ JISC] and other partners.
+
+== Art history ==
+
+* [http://archiv.ub.uni-heidelberg.de/artdok/?source_opus=&la=en ART-Dok].  German, English, French etc.
+
+== Astrophysics ==
+
+* [http://adsabs.harvard.edu/ The SAO/NASA Astrophysics Data System (ADS)].
+
+== Biology / Life sciences ==
+
+* ''Also see'' medicine.
+
+* [http://animalstudiesrepository.org/ Animal Studies Repository] (ASR). By the [http://www.humanesociety.org/about/departments/hsisp/ Humane Society Institute for Science and Policy] (HSISP). 
+
+* [http://biorxiv.org/ bioRxiv] The preprint server for biology. Operated by [http://www.cshl.edu/ Cold Spring Harbor Laboratory].
+
+* [http://precedings.nature.com Nature Precedings].  Documents in bioinformatics, genetics, molecular cell biology, neuroscience, ecology, and several other subjects.
+
+* [http://plazi.org:8080/dspace/ Plazi].  On taxonomic research.  From [http://plazi.org/ Plazi].
+
+* [http://dodtes.nbii.gov/portal/server.pt Threatened and Endangered Species Document Repository].  From the US [http://www.defenselink.mil/ Department of Defense] (DoD), and limited to research on threatened and endangered species on the 30 million acres of land under DoD stewardship.
+
+== Business ==
+
+* [http://www.ssrn.com/cgn/index.html Corporate Governance Network]. From [http://www.ssrn.com/ SSRN].
+
+* [http://www.econstor.eu EconStor].  The repository focuses on Publications from Germany, mainly from institutions, but also from single authors.
+
+== Classics ==
+
+* ''Also see'' literature.
+
+* [http://www.ssrn.com/crn/index.html Classics Research Network].  From [http://www.ssrn.com/ SSRN].
+
+* [http://archiv.ub.uni-heidelberg.de/propylaeumdok/index.php?la=en PropylaeumDOK].  German, English etc.  Fields:  Egyptology, ancient history, classical archaeology, classical philology, prehistoric archaeology.
+
+== Cognitive science ==
+
+* [http://www.ssrn.com/csn/ Cognitive Science Network]. From [http://www.ssrn.com/ SSRN]. 
+
+* [http://cogprints.org/ Cogprints].  English.
+
+* [http://htpprints.yorku.ca/ History & Theory of Psychology Eprint Archive]. 
+
+* [http://psydok.sulb.uni-saarland.de/ Psydok]. From [http://www.uni-saarland.de/ Universitat des Saarlandes]. In German.
+
+== Computer science ==
+
+* ''Also see'' mathematics.
+
+* [http://www.lbd.dcc.ufmg.br/bdbcomp/ BDB Comp (Biblioteca Digital Brasileira de Computaca)]. In Portuguese. 
+
+* [http://citeseerx.ist.psu.edu/ CiteSeer<sup>x</sup>].  Successor to [http://citeseer.ist.psu.edu/ CiteSeer].  From Lee Giles.  (The original CiteSeer was from Giles, Steve Lawrence, and Kurt Bollacker.)
+
+* [http://arxiv.org/corr/home Computing Research Repository].  From the [http://www.acm.org/ Association for Computing Machinery] (ACM), [http://arxiv.org/ arXiv], [http://www.ncstrl.org/ Networked Computer Science Technical Reference Library] (NCSTRL), and the [http://www.aaai.org/home.html Association for the Advancement of Artificial Intelligence] (AAAI).
+
+* [https://pacer.ischool.utexas.edu/ DSpace at the University of Texas at Austin School of Information]. 
+
+* [http://eptcs.org/ Electronic Proceedings in Theoretical Computer Science].  An OA repository for refereed conference proceedings.
+
+* [http://hal.inria.fr/ HAL INRIA]. In French.
+
+* [http://vixra.org/ Vixra] - Policy: English. Digital Signal Processing, Data Structures and Algorithms, Artificial Intelligence.
+
+== Cryptology ==
+
+* [http://eprint.iacr.org/ Cryptology eprint Archive]. English.
+
+== Development ==
+
+* [http://www.research4development.info/ R4D] (Research for Development).  From the UK [http://www.dfid.gov.uk/ Department for International Development].
+
+* [http://www.documentation.ird.fr/ Ressources documentaires].  From France's [http://www.ird.fr/ L'Institut de recherche pour le développement].
+
+== Digital preservation ==
+
+* [http://eprints.erpanet.org/ ERPAePRINTS].  All languages.
+
+== Earth science ==
+* [https://www.essoar.org/ '''E'''arth and '''S'''pace '''O'''pen '''Ar'''chive (ESSOAr)] Prepublication platform for the Earth and space sciences, hosting preprints and posters. Developed by the [https://www.agu.org/ American Geophysical Union (AGU)], convening other leading international Earth, environmental, and space science societies.
+
+* [http://www.eartharxiv.org/ EarthArXiv] Preprint server for the Earth sciences.
+
+* [http://www.earthchem.org/ EarthChem] Geosciences, with a focus on geochemical, geochronological, and petrological data. Hosted at the [http://www.ldeo.columbia.edu/ Lamont-Doherty Earth Observatory] at Columbia University.
+
+* [http://www.earth-prints.org/ Earth Prints]. Focuses on atmosphere, cryosphere, hydrosphere, solid Earth, and Earth sciences in general. All languages.
+
+* [http://134.76.163.148:8080/dspace/?layout=geoleo GEO-LEO].  English, German, etc., but only publications from the German speaking area.
+
+* [http://www.karstportal.org/ Karst Information Portal]. A joint project of the [http://www2.nature.nps.gov/nckri/ National Cave & Karst Research Institute], [http://www.lib.usf.edu/ University of South Florida Libraries], [http://elibrary.unm.edu/ University of New Mexico Libraries], and the [http://www.uis-speleo.org/ Union Internationale de Spéléologie].
+
+* [http://www.sharegeo.ac.uk/ ShareGeo].  From [http://edina.ac.uk/ EDINA]. (Repository discontinued).
+
+== Economics ==
+
+* [http://ageconsearch.umn.edu/ AgEcon Search].  Research in agriculture and applied economics.  From the [http://www1.umn.edu/twincities/index.php University of Minnesota].  (''Also listed'' under Agriculture.)
+
+* [http://www.economistsonline.org/home Economists Online].  From the [http://www.nereus4economics.info/ Nereus consortium]. Info July 2013: Economists Online will close it's service by the end of this year.
+
+* [http://www.econstor.eu EconStor].  The repository focuses on Publications from Germany, mainly from institutions, but also from single authors.
+
+* [http://mpra.ub.uni-muenchen.de/ Munich RePEc Personal Archive].  All languages.  "The topic should relate to economics, including the contiguous historical, social, and behavioral sciences and statistical as well as mathematical methods related to economics."
+
+== Education 1 (Research) == 
+
+(''This is a list of repositories for research in the field of education.  For repositories of open educational resources, see Education 2, below.'')
+
+* [http://ahero.uwc.ac.za/ African Higher Education Research Online].  English.  African Higher Education Research Online (AHERO) is an open access archive of texts that focus on the study, practice and governance of higher education in Africa.
+
+* [http://repository.alt.ac.uk/ ALT Open Access Repository].  From the [http://repository.alt.ac.uk/ Association for Learning Technology].
+
+* [http://www.eric.ed.gov/ ERIC (Education Resources Information Center)]. 
+
+* [http://heerd.open.ac.uk/ HEER] (Higher Education Empirical Research).  From the Open University [http://www.open.ac.uk/cheri Centre for Higher Education Research and Information] (CHERI).  Only CHERI-written summaries of the original research papers are OA through HEER.
+
+* [http://oer.issuelab.org/research OER Research].  A repository for research on open educational resources (OERs).  Accepts submissions "in just about every language" <small>(Personal Mail, November 8, 2008)</small>.  From [http://www.issuelab.org/ IssueLab] and the [http://www.hewlett.org Hewlett Foundation].
+
+* [http://www.pedocs.de/ pedocs].  German, English.
+
+* [http://www.telearn.org/ TeLearn].  Multilingual. TeLearn is a multidisciplinary and multilingual open archive on technology enhanced learning (TEL). It was launched late 2006 by the Kaleidoscope European Network of Excellence (EC funded project of the 6th R&D framework programme).
+
+== Education 2 (OER) ==
+
+(''This is a list of repositories for open educational resources.  Also see the OAD list of OER lists, in our section of [[Lists maintained by others]].  For repositories for research in the field of education, see Education 1, above.'')
+
+* [http://cnx.org/ Connexions].  From [http://www.rice.edu/ Rice University].
+
+* [http://csta.villanova.edu/ CSTA Source].  "An Online Repository of K-12 Computer Science Teaching and Learning Materials."  From the [http://csta.acm.org/ Computer Science Teachers Association] (CSTA).
+
+* [http://taste.merlot.org/index.html MERLOT] (Multimedia Educational Resource for Learning and Online Teaching). 
+
+* [http://www.jorum.ac.uk/searchOptions.html JorumOpen].  Open educational resources from the UK.  
+
+* [http://www.oercommons.org/ OER Commons].  
+
+* [http://oer.issuelab.org/home/ OER Research]. 
+
+* [http://www.pedocs.de/index.php?la=en/ Pedocs]. German educational portal. 
+
+* [http://www.relpe.org/ RELPE (Red Latinoamericana Portales Educativos/ Latin American Network of Education Portals)]. 
+
+* [http://solr.bccampus.ca/cms2/ SOL*R (Sharable Online Learning Resources].  "A Repository of Freely Available Online Learning Resources."  "For British Columbia public post-secondary educators."
+
+== Energy ==
+
+* [http://www.onepetro.org/ OnePetro].  Run by the [http://www.spe.org/ Society of Petroleum Engineers] (SPE) on behalf of a [http://www.onepetro.org/organizations.htm consortium] of petroleum research organizations.  Launched in March 2007.
+
+== Engineering ==
+
+* [http://trs-new.jpl.nasa.gov/dspace/ BEACON eSpace]. From the [http://www.jpl.nasa.gov/ JEP Propulsion Laboratory] at [http://www.caltech.edu/ The California Institute of Technology].
+
+* [http://www.crystallography.net/ Crystallography Open Database].
+
+* [https://osf.io/view/engrxiv/ engrXiv] Temporary home for engrXiv PrePrints, hosted by the Open Science Framework (OSF).
+
+* [http://eprints.soton.ac.uk/ ePrints Soton]. From the [https://www.southampton.ac.uk/ University of Southampton].
+
+== Environmental science ==
+
+* [http://cedadocs.badc.rl.ac.uk/ CEDA Repository]. From the [http://www.ceda.ac.uk/ Centre for Environmental Data Archival] (CEDA).
+
+* [http://www.greeninfoonline.com/ GreenFILE].  From [http://www.epnet.com/ EBSCO]. Some texts are scholarly and some are not.  Some are just OA abstracts and some are OA full-texts.
+
+== German Literature and Language ==
+
+* [http://www.germanistik-im-netz.de/gindok/ GiNDok]
+
+== Humanitarian aid ==
+
+* [http://www.reliefweb.int/rw/dbc.nsf/doc100?OpenForm ReliefWeb].  From the United Nations.
+
+== Humanities in general ==
+
+* [http://dash.harvard.edu/ DASH (Digital Access to Scholarship Harvard)]. 
+
+* [http://www.hprints.org/ Hprints].  All languages.  A division of [http://hal.ccsd.cnrs.fr/?langue=en HAL] focusing on the humanities.
+
+* [http://halshs.archives-ouvertes.fr/ HAL-SHS].  All languages.  A division of [http://hal.ccsd.cnrs.fr/?langue=en HAL] focusing on the humanities and social sciences.
+
+== Law ==
+
+* ''Also see'' the [http://home.comcast.net/~richards1000/LegalInformationSystemsBibliography.htm#INSTITUTIONALREPOSITORIES list of law-related repositories] from Robert Richards.
+
+* ''Also see'' [http://www.ssrn.com/ SSRN] under ''Social sciences'', below.
+
+* [http://law.bepress.com/ Bepress Legal Repository].  Submissions in English and other languages for individual scholars through [http://works.bepress.com/ Selected Works]
+
+* [http://litilaw.lexbe.com/ LitiLaw].  From [http://www.lexbe.com/ Lexbe].
+
+* [http://http://www.isde.us/global-sports-law-columbia-university-companion-program// sportLaw ISDE].  From [http://www.isde.us/ ISDE]
+
+== Library and information science ==
+
+* [http://eprints.rclis.org/ E-LIS].  International in scope. All languages. Abstracts in English.  
+
+* [http://drtc.isibang.ac.in/ldl/handle/1849/1/  LDL: Librarians' Digital Library]. English and Indic Scripts. Based at DRTC, Bangalore, India
+
+* [http://dlist.sir.arizona.edu/ DList].  English. As of 2013, DLIST is temporarily closed to new submissions.
+
+* [http://www.eln.bc.ca/irl/ ALPS Link Community Portal].  Shareable library instructional materials / learning objects.  Based in British Columbia, Canada.
+
+== Linguistics ==
+
+* ''Also see'' the 40+ [http://www.language-archives.org/archives.php members] of the [http://www.language-archives.org/ Open Language Archives Community] (OLAC).
+
+* [http://aclweb.org/anthology/ ACL Anthology]. English. "A Digital Archive of Research Papers in Computational Linguistics" from the [http://aclweb.org/ Association for Computational Linguistics].
+
+* [http://cogprints.org/ CogPrints].  English.
+
+* [http://ling.auf.net/lingbuzz LingBuzz]. English
+
+* [http://oaob.nitrkl.ac.in/ OAOB (Open Access to Oriya books)]
+
+* [http://semanticsarchive.net/ semanticsarchive.net]. "For exchanging papers of interest to natural language semanticists and philosophers of language."
+
+== Literature ==
+
+* ''Also see'' classics.
+
+* [http://www.ssrn.com/lit/index.html English & American Literature Research Network].  From [http://www.ssrn.com/ SSRN].
+
+== Marine science ==
+
+* [http://aquacomm.fcla.edu/ Aquatic Commons].  The fresh- and brackish-water counterpart to OceanDocs, below.  (From the same agencies?)
+
+* [http://www.ifremer.fr/avano/ Avano].  Harvesting [http://www.ifremer.fr/avano/archives.htm many marine science repositories] for OAI-based cross-archive searching.  From [http://www.ifremer.fr/francais/index.php L'Ifremer] (Institut français de recherche pour l'exploitation de la mer, or the French Research Institute for Exploitation of the Sea).
+
+* [http://archimer.ifremer.fr/ Archimer] (Archive Institutionnelle de l'Ifremer).  From [http://www.ifremer.fr/francais/index.php L'Ifremer] (Institut français de recherche pour l'exploitation de la mer, or the French Research Institute for Exploitation of the Sea).
+
+* [http://www.ceemar.org/dspace/ Central and Eastern European Marine Repository] (CEEMAR).  From the [http://www.ibss.org.ua/Default.aspx?alias=www.ibss.org.ua/eng Institute of Biology of the Southern Seas] (IBSS).  Deposits limited to those from scientists in European Countries in Economic Transition (ECET).
+
+* [http://drs.nio.org/drs/index.jsp DRS@nio].  From India's [http://www.nio.org/ National Institute of Oceanography].
+
+* [http://repository.ibss.org.ua/dspace/ Institute of Biology of the Southern Seas E-Repository].  From the [http://www.ibss.org.ua/Default.aspx?alias=www.ibss.org.ua/eng Institute of Biology of the Southern Seas] (IBSS) of the [http://www.nas.gov.ua/en/Pages/default.aspx National Academy of Sciences of Ukraine].
+
+* [http://sabella.mba.ac.uk/ Marine & Ocean Science ePrints Archive].  From the UK's [http://www.pml.ac.uk/ Plymouth Marine Laboratory].
+
+* [http://oar.marine.ie/ The Marine Institute's Open Access Repository]. From Ireland's [http://www.marine.ie/Home/ Marine Institue]. 
+
+* [http://www.oceandocs.org/ OceanDocs].  From [http://www.uhasselt.be/ Hasselt University], the UN's [http://www.fao.org/ Food and Agriculture Organization] (FAO), and the UN's [http://www.iode.org/ Intergovernmental Oceanographic Commssion / International Oceanographic Data and Information Exchange] (IOC/IODE).  The salt water counterpart to the Aquatic Commons, above.
+
+* [https://darchive.mblwhoilibrary.org/ Woods Hole Open Access Server].  From the US [http://www.whoi.edu/ Woods Hole Oceanographic Institution].
+
+== Mathematics ==
+
+* ''Also see'' computer science.
+
+* ''Also see'' [http://www.mathontheweb.org/mathweb/mi-preprints.html Mathematics Preprint Servers].
+
+* [http://arxiv.org/ Arxiv].  Fields:  Physics, mathematics, computer science, quantitative biology, and statistics.
+
+* [http://www.logicforum.org/ The Logic Forum].
+
+* [http://www.maths.manchester.ac.uk/raag/ Real Algebraic and Analytic Geometry] (RAAG). Preprint server for recent developments in real algebraic and analytic geometry theory. Hosted by the University of Manchester [http://www.maths.manchester.ac.uk/ School of Mathematics].
+
+* [http://vixra.org/ Vixra] - Physics, mathematics, computational science, biology, chemistry, humanities, academics. Policy in English.
+
+== Medicine ==
+
+* ''Also see'' biology / life sciences. 
+
+* [http://regional.bvsalud.org/php/index.php?lang=es/ Biblioteca Virtual en Salud (BVS)]. In Spanish. 
+
+* [http://e-ms.cilea.it/ e-ms, Eprints Open Archive in Social Medicine and related fields].  All languages.  Field: Social medicine and related fields.
+
+* [http://minority-health.pitt.edu/ Minority Health Archive].  From the [http://www.cmh.pitt.edu/ Center for Minority Health] at the [http://www.pitt.edu/ University of Pittsburgh].
+
+* [http://www.necobelac.eu/en/index.php/ NECOBELAC (Network of Collaboration Between Europe and Latin America-Caribbean Countries)]. 
+
+* [http://scoar.net/oma_project.html Open Medical Abstracts].  OMA is an Open Access-exclusive abstracting service covering all areas of medical sciences (e.g., Psychiatry, Neurology, Physiology, Dentistry, etc.) only Open Access materials from peer-reviewed journals are included. The service is provided free-of-charge and the database is updated quarterly.
+
+* [http://openmed.nic.in/ OpenMED@NIC].  All languages (non-English documents must have metadata, abstract and keywords in English).  Fields: "Medical and Allied Sciences including Bio-Medical, Medical Informatics, Dental, Nursing and Pharmaceutical Sciences".
+
+* [http://www.pubmedcentral.gov/ PubMed Central].  From the U.S. [http://www.nih.gov/ National Institutes of Health] (NIH).
+
+== Meteorology ==
+
+* [http://proj.badc.rl.ac.uk/ojims/wiki/MetRep MetRep].  From JISC's [http://www.jisc.ac.uk/whatwedo/programmes/programme_rep_pres/repositories_sue/ojims.aspx Overlay journal infrastructure for Meteorological Sciences] (OJIMS) project.  The repository is forthcoming.
+
+== Multidisciplinary repositories ==
+
+* ''Also see'' Humanities; Social Sciences.
+
+* [http://arxiv.org/ arXiv]. From [http://www.library.cornell.edu/ Cornell University Library].  
+
+* [http://www.comunidadandina.org/bda/ Biblioteca Digital Andina]. An Andean community initiative.
+
+* [https://commons.mla.org/core/ CORE!] (Commons Open Repository Exchange). A "a library-quality repository for sharing, discovering, retrieving, and archiving digital work." By [https://commons.mla.org/ MLA Commons].
+
+* [http://dloc.com/ The Digital Library of the Caribbean]. 
+
+* [http://dspace.mit.edu/ DSpace@MIT]. 
+
+* [http://www.egyankosh.ac.in/ eGyanKosh]. From [http://www.ignou.ac.in/ The Indira Gandhi National Open University] (IGNOU). 
+
+* [http://www.unesco.org/new/en/communication-and-information/portals-and-platforms/goap/thematic-areas/ Global Open Access Portal]. Listings of major open access repositories, searchable by discipline and geographic region. (See its [http://www.unesco.org/new/en/communication-and-information/portals-and-platforms/goap/thematic-areas/multidisciplinary/ Multidisciplinary subsection]). 
+
+* [http://hal.archives-ouvertes.fr/?langue=en Hyper Articles en Ligne] (HAL) (Hyper Articles Online).  From France's [http://www.cnrs.fr/ Centre National de la Recherche Scientifique] (CNRS). In French and English.
+
+* [http://libros.metabiblioteca.org Iniciativa Metabiblioteca] (MetaBibilioteca Initiative). Biblioteca Digital de Libros de Acceso Abierto (Digital Library of Open Access Books). In Spanish and English.
+
+* [http://www.issuelab.org/ IssueLab].  For research by non-profit organizations, in any field.
+
+* [http://www.latindex.unam.mx/ Latindex]. "A regional network with participation of national focal points in 18 countries of Latin America and the Caribbean." In Spanish.
+
+* [http://eprints.lse.ac.uk/ LSE Research Online]. From the [http://www.lse.ac.uk/home.aspx/ London School of Economics and Political Science]. 
+
+* [http://www.manioc.org/ MANIOC]. A scientific and cultural open access repository specializing on the Caribbean, the Amazon, the Guyana Plateau. From the [http://www.univ-ag.fr/fr/index.html/ University of Antilles-Guiana].
+
+* [http://nopr.niscair.res.in/ NISCAIR Online Periodicals Repository]. Multilingual.
+
+* [http://opendoar.org/ OpenDOAR] (The Directory of Open Access Repositories). Searches can be limited to disciplinary repositories.
+
+* [http://opensigle.inist.fr/ OpenSIGLE] (Open System for Information on Grey Literature in Europe).  From [http://www.inist.fr/index_en.php Institut de l’Information Scientifique et Technique] (INIST).  Some contents are just bibliographic citations, and some (about 200 conference preprints on grey literature) are full texts.
+
+* [http://fbc.pionier.net.pl/owoc?action=ChangeLanguageAction&language=en Polish Digital Library Federation] Polish Network of digital libraries, open content from all fields.
+
+* [http://www.weitzenegger.de/content/?p=16851/ Poverty Research Archive]. Search engine for materials about poverty research and reduction. Provided by [http://www.weitzenegger.de/content/ Karsten Weitzenegger Consulting].
+
+* [http://www.preprints.org/ Preprints - The Multidisciplinary Preprint Platform]. 
+
+* [http://www.redalyc.org/ Red de Revistas Científicas de América Latina y el Caribe, España y Portugal] (Redalyc). In Spanish and English.
+
+* [https://openknowledge.worldbank.org/ World Bank Open Knowledge Repository]. Created by [http://www.worldbank.org/ World Bank].
+
+* [http://www.zenodo.org/ Zenodo]. Open content from all fields of the sciences.
+
+== Neuroscience ==
+
+* [http://www.nitrc.org/ Neuroimaging Informatics Tools and Resources Clearinghouse (NITRC)]. Collaboratory for science researchers that need resources such as neuroimaging analysis software, publicly available data sets, or computing power.
+
+== Nuclear Sciences ==
+
+* [http://hal.in2p3.fr/ HAL-IN2P3 ((Hyper Article en Ligne)]. In French. 
+
+* [http://www.iaea.org/inis/ INIS (International Nuclear Information System)].
+
+== Philanthropy ==
+
+* [http://folio.iupui.edu/ FOLIO (Foundation Literature Online)]. From [http://www.ulib.iupui.edu/special/ IUPUI University Library] and the [http://www.foundationcenter.org Foundation Center]
+
+== Philosophy ==
+
+* For logic, ''see'' Mathematics.
+
+* [http://www.umass.edu/sts/digitallibrary/ Ethics in Science and Engineering National Clearinghouse] (ESENCe).  "A digital repository of materials on ethics and the responsible and ethical conduct of research in science and engineering, including the social sciences."  Hosted by the U of Massachusetts Amherst.
+
+* [http://www.ssrn.com/prn-/index.html Philosophy Research Network].  From [http://www.ssrn.com/ SSRN].
+
+* [http://philpapers.org/ PhilPapers].  From David Chalmers and David Bourget.
+
+* [http://philsci-archive.pitt.edu/ PhilSci Archive].  All languages.  Field:  Philosophy of science.  From the [http://www.pitt.edu/~pittcntr/ Center for Philosophy of Science] at the [http://www.pitt.edu/ University of Pittsburgh].
+
+* [http://sammelpunkt.philo.at:8080 Sammelpunkt. Elektronisch archivierte Theorie].  German, English, etc.
+
+* [http://semanticsarchive.net/ semanticsarchive.net]. "For exchanging papers of interest to natural language semanticists and philosophers of language."
+
+== Physics ==
+
+* [http://arxiv.org/ Arxiv] - Policy: all languages.  Fields:  Physics, mathematics, computer science, quantitative biology, and statistics.
+
+* [http://cdsweb.cern.ch/ CERN Document Server].  English.  Field:  particle physics.
+
+* [http://www.internano.org/ InterNano].  For "resources about the advances in applications, devices, metrology, and materials that will facilitate the commercial development and/or marketable application of nanotechnology."  From the [http://www.internano.org/content/view/66/227/ National Nanomanufacturing Network].
+
+* [http://www.ebyte.it/library/refs/MROnlineTexts.html Magnetic Resonance Online Texts].  From Stanislav Sykora.
+
+* [http://www.nanoarchive.org/ Nano Archive].  From the [http://www.icpc-nanonet.org/ ICPCNanoNet] project.
+
+* [http://vixra.org/ Vixra] - Policy: English. Fields: Physics, mathematics, computational science, biology, chemistry, humanities, academics.
+
+== Political science ==
+
+* [http://edoc.vifapol.de/opus/ eDoc.ViFaPol].  An OA section within [http://vifapol.de/ ViFaPol] (Virtuelle Fachbibliothek Politikwissenschaft).  Mostly German. Mostly only for institutions not for single scholars.
+
+== Psychology ==
+
+* [http://htpprints.yorku.ca/ HTP Prints]. History and theory of psychology. All languages.
+
+* [https://osf.io/view/psyarxiv/ PsyArXiv]. Temporary home for PsyArXiv PrePrints, hosted by the [https://osf.io/ Open Science Framework] (OSF). English.
+
+* [http://psydok.sulb.uni-saarland.de/ PsyDok]. German and English.
+
+== Public policy research ==
+
+* [http://www.policyarchive.org/ PolicyArchive].  From the [http://www.cgs.org/ Center for Government Studies] and [http://www.ulib.iupui.edu/ IUPUI University Library].
+
+* [http://www.neliti.com/ Neliti].  From the [http://www.perpusnas.go.id/ National Library of Indonesia].
+
+== Regional studies ==
+
+* [http://aei.pitt.edu/ Archive of European Integration].  All languages.
+
+* [http://archiv.ub.uni-heidelberg.de/savifadok/?source_opus=&la=en SavifaDok].  English, German etc. Focusing on South Asian Studies.
+
+== Sciences in general ==
+
+* [http://periodica.unam.mx/F?func=find-b-0&local_base=per01/ PERIÓDICA]. Latin American Index of Science Journals (Indice de Revistas Latinoamericanas en Ciencia/Sciences). From [http://www.unam.mx/ Universidad Nacional Autónoma de México]. In Spanish.
+
+* [http://repository.ias.ac.in/ Publications of IAS Fellows]. From the [http://www.ias.ac.in/ Indian Academy of Sciences] (IAS).
+
+* [http://www.rsc.org/Chemical-Sciences-Repository/articles/ Chemical Sciences Article Repository]. By the [http://www.rsc.org/ Royal Society of Chemistry].
+
+* [http://www.scielo.org/php/index.php?lang=en/ Scientific Electronic Library Online] (SciELO). In Portuguese, Spanish, and English.
+
+* [http://worldwidescience.org/index.html/ World Wide Science]. Developed and maintained by the [https://www.osti.gov/ Office of Science and Technical Information] (OSTI). Multilingual options.
+
+== Social sciences in general ==
+
+* [http://clase.unam.mx/F?func=find-b-0&local_base=cla01/ Citas Latinoamericanas en Ciencias Sociales y Humanidades/Social Sciences and Humanities] (CLASE). From [http://www.unam.mx/ Universidad Nacional Autónoma de México].
+
+* [http://biblioteca.clacso.edu.ar CLACSO´s Latin America and the Caribbean Social Sciences Digital Repository]. Contents mainly in Spanish and Portuguese, from a network of 230 social science institutions of 21 countries from the region.
+
+* [http://www.dresnet.net/ Digital Repositories E-Science Network] (DReSNeT).  From the UK [http://www.epsrc.ac.uk/ Engineering & Physical Sciences Research Council] (EPSRC).  A network of social science repositories for texts and data.
+
+* [http://ipsr.healthrepository.org/ Digital Repository of the Institute for Population and Social Research].  From the Institute for Population and Social Research, Mahidol University, Bangkok, Thailand.
+
+* [http://halshs.archives-ouvertes.fr/ HAL-SHS].  All languages.  A division of [http://hal.ccsd.cnrs.fr/?langue=en HAL] focusing on the humanities and social sciences.
+
+* [http://pi.library.yorku.ca/dspace/handle/10315/2590 Refugee Research Network].  Hosted by York University.
+
+* [http://www.ssrn.com/ Social Science Research Network] (SSRN).  English.
+
+* [http://www.ssoar.info/ Social Science Open Access Repository] (SSOAR). Limited to German authors publishing in German and other languages.
+
+== Sport, Exercise and Physical Activity ==
+
+* [http://sportrxiv.org/ SportRχiv -- The Subject Repository for Sport, Exercise and Physical Activity-Related Research ].
+
+== Technology in general ==
+
+* [http://thesis.library.caltech.edu/ CalTech Theses]. From [http://library.caltech.edu/ Caltech Library].
+
+* [http://cemadoc.cemagref.fr/exl-php/cadcgp.php?NOM=cadic__anonyme&PASSE=&FROM_LOGIN=1&CMD=CHERCHE&query=1&MODELE=vues%2Fcommun%2Fpresent.html&TABLE=PUB_DOC&SOURCE=SearchServer_3.0&NOMFONDS=Exlibris+WEB&SELF=&URL_REQUETE=/ Cemadoc]. In French.
+
+* [http://infoscience.epfl.ch/ InfoScience]. 
+
+* [http://eprints.qut.edu.au/ QUT (Queensland University of Technology ) Eprints]. From [http://www.qut.edu.au/ Queensland University of Technology].
+
+== See also ==
+* [https://query.wikidata.org/embed.html#%23Disciplinary%20repositories%20%28online%20archives%20containing%20works%20or%20data%20in%20particular%20subject%20area%29%0A%23defaultView%3ATable%0ASELECT%20%3Fdisciplinary_repository%20%3Fdisciplinary_repositoryLabel%20%3Finception%20WHERE%20%7B%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22%5BAUTO_LANGUAGE%5D%2Cen%22.%20%7D%0A%20%20%3Fdisciplinary_repository%20wdt%3AP31%20wd%3AQ5281480.%0A%20%20OPTIONAL%20%7B%20%3Fdisciplinary_repository%20wdt%3AP571%20%3Finception.%20%7D%0A%7D List of disciplinary repositories] in Wikidata.
