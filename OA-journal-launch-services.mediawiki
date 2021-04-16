@@ -1,0 +1,122 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* This is a list of services to launch or help launch new OA journals (OAJs).  
+
+* Alphabetical order.
+
+* Related lists on OAD: (1) [[Free and open-source journal management software]], (2) [[Free and open-source tools for OA]], (3) [[Guides for OA journal publishers]], (4) [[OA journal business models]].
+
+[[Category:Lists about journals]] 
+
+
+----
+
+{| align="right"
+  | __TOC__
+  |}
+
+
+* [http://www.aupress.ca/ Athabasca University Press]
+** Its OAJ launch [http://www.aupress.ca/index.php/publish/journals service].
+** For launching new OAJs or transferring existing journals to AUP.
+
+* [http://www.biomedcentral.com/ BioMed Central]
+** Its OAJ launch [http://www.biomedcentral.com/info/publishingservices/transferorstart service].
+** For launching new OAJs or transferring existing journals to BMC.
+
+*[http://digitalcommons.bepress.com/ Digital Commons]
+**Its OAJ launch [https://blog.digitalcommons.bepress.com/2014/02/26/unlimited-journal-publishing-no-journal-set-up-fees-2/ service].
+
+* [http://library.duke.edu/ Duke University Libraries] 
+** Its OAJ launch [http://library.duke.edu/openaccess/ojs.html service].
+
+*[http://www.edp-open.org/ EDP Open]
+**Its OAJ launch [http://www.edp-open.org/index.php?option=com_content&view=article&id=241&Itemid=301 service].
+
+*[http://lens.elifesciences.org/about/ eLife Lens]
+**Its OAJ launch [https://medium.com/@_mql/self-host-a-scientific-journal-with-elife-lens-f420afb678aa#.q0pxsoh6p service]. 
+
+*[http://www.hioa.no/ Høgskolen i Oslo og Akershus] (HiOA)
+**Its OAJ launch [http://www.hioa.no/Aktuelle-saker/Open-Access-tidsskrifter-paa-HiOA service].
+
+* [http://www.icaap.org/ International Consortium for the Advancement of Academic Publication] (ICAAP)
+** Its OAJ launch [http://www.icaap.org/services.php service].
+
+* [http://www.jmir.org/index The Journal of Medical Internet Research] (JMIR)
+** Its OAJ launch [http://www.jmir.org/cms/view/Start_a_new_journal service].
+
+* [https://press.lse.ac.uk/ LSE Press]
+** Its OAJ launch [https://press.lse.ac.uk/site/publish/ service].
+
+* [http://msp.org/ Mathematical Sciences Publishers] (MSP)
+** Its OAJ launch [http://msp.org/services/jprod/ service].
+
+* [http://www.medknow.com/ Medknow Publishing]
+** Its OAJ launch [http://www.medknow.com/newjournal.asp service].
+
+* [http://publishing.umich.edu/ Michigan Publishing]
+** Its OAJ launch [http://www.publishing.umich.edu/journals/ service].
+
+* [https://library.osu.edu/ Ohio State University Libraries]
+** Its OAJ launch [https://library.osu.edu/blogs/digitalscholarship/2016/05/11/new-criteria-for-journal-publishing/ service].
+** Requires society sponsorship and a member at Ohio State.
+
+* [https://openacademia.net/ Open Academia]
+** Its OAJ launch [https://openacademia.net/solutions.html service].
+
+* [http://openaccesspress.com/ Open Access Press] 
+** Its OAJ launch [http://openaccesspress.com/what-we-do service].
+** For new OAJs in the humanities and social sciences.
+
+*[http://oapus.nl/ Open Access Publishing Services] (OPuS)
+**Its OAJ launch [http://oapus.nl/ service]. 
+
+*[http://openjournalsystems.com/ OpenJournalSystems.com] 
+** Its OAJ launch [https://openjournalsystems.com/open-journal-systems-hosting/ service].
+** For launching new OAJs or transferring existing journals to OJS.
+
+* [http://openhumanitiesalliance.org/index.html Open Humanities Alliance]
+** The service is described on the OHA front page.
+** For new OAJs in the humanities.
+
+* [http://www.physmathcentral.com PhysMath Central]
+** Its OAJ launch [http://www.physmathcentral.com/about/independent/start/ service].
+
+* [https://pkpservices.sfu.ca/ PKP Publishing Services]
+** Its OAJ launch [https://pkpservices.sfu.ca/content/journal-hosting service]
+
+* [http://www.resalliance.org/index.php Resilience Alliance]
+** Its OAJ launch [http://www.ecologyandsociety.org/news/announcements/rapublishing.php service].
+
+* [https://www.scienceopen.com/ ScienceOpen]
+** Its OAJ launch [http://about.scienceopen.com/scienceopen-for-open-access-journals/ service].
+** Background info, [http://blog.scienceopen.com/2017/11/scienceopen-launches-new-open-access-journal-hosting-services/ 2017].
+
+* [http://www.scholarlyexchange.org/ Scholarly Exchange]
+** Its OAJ launch [http://www.scholarlyexchange.org/free.html service].
+
+* [https://scholasticahq.com/ Scholastica]
+** Its OAJ launch [https://scholasticahq.com/publishing-features service].
+** [https://archive.org/details/oa-journal-starter-kit The Open Access Journal Starter Kit]; ([https://scholasticahq.com/open-access-journal-starter-kit additional info]).
+
+* [https://www.ubiquitypress.com/ Ubiquity Press]
+** Its OAJ launch [https://www.ubiquitypress.com/site/publish/ service].
+** For launching new OAJs or transferring existing journals to OJS.
+
+* [https://library.ualberta.ca/ University of Alberta Libraries]
+** Its OAJ launch [https://ejournals.library.ualberta.ca/ service].
+** Free for Canadian journals.
+
+* [https://www.ucpress.edu/about University of California Press]
+** [https://www.ucpress.edu/journals/new-journal-proposals New Journal Proposals] for "launching new journals or digital products and partnering on existing titles."
+** Background info, [https://www.ucpress.edu/blog/24597/university-of-california-press-launches-open-access-journals-program-and-seeks-journal-partners/ 2017].
+
+* [https://www.rug.nl/library/ugp/ University of Groningen Press]
+** Its OAJ launch [https://www.rug.nl/library/open-access/support-researchers/university-of-groningen-press service].
+
+* [http://www.library.unt.edu/ University of North Texas Libraries]
+** Its OAJ launch [http://www.library.unt.edu/scholarly-communication/unt-libraries-journal-hosting service].
+
+*[https://www.veruscript.com/about/partner-journals-and-presses Veruscript]
+** Its OAJ launch [https://news.veruscript.com/introducing-veruscript-partner-journals-and-presses-9665ef94f3cf service]
+** Its [https://news.veruscript.com/publishing101/home Publishing 101 Blog]
