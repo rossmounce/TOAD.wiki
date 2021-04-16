@@ -1,0 +1,178 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* This is a list of wikis focusing on open access and related issues.  When possible, please annotate with the name of the person or organization behind it.
+
+* Related lists on OAD: (1) [[Lists maintained by others]], (2) [[Research wikis]].
+
+* Alphabetical by title.
+
+----
+
+{| align="right"
+  | __TOC__
+  |}
+
+=== A ===
+
+* [http://accesoabierto.saber.ula.ve/openaccesswiki/index.php/Main_Page Acceso Abierto al Conocimiento en Latinoamérica].  From the Universidad de los Andes, Mérida, Venezuela.
+
+* [http://pilot.apsr.edu.au/wiki/index.php/Main_Page APSR Wiki].  From the [http://www.apsr.edu.au/index.html Australian Partnership for Sustainable Repositories] (APSR).
+
+* [http://commons.wikispaces.com/ATI+Assessment+and+Evaluation ATI Assessment and Evaluation].  From the [http://commons.globalintegrity.org/ Global Integrity Commons].  (ATI = Access to Information.) 
+
+* [http://leven.comp.utas.edu.au/AuseAccess/pmwiki.php?n=Main.HomePage AuseAccess].  On OA repositories in the Australasian region.  Launched by Arthur Sale.
+
+=== B ===
+
+* [http://heybryan.org/mediawiki/index.php/List_of_bioinformatics_databases Bioinformatics databases].  A section within the [http://heybryan.org/mediawiki/index.php/Main_Page h+ Roadmap] wiki.
+
+* [http://blueobelisk.sourceforge.net/wiki/Main_Page Blue Obelisk Wiki].  From Blue Obelisk.  (The wiki is the project home page.)
+
+=== C ===
+
+* [http://www.cipp.mcgill.ca/wiki/index.php?title=Main_Page CIPP Wiki].  From the McGill University [http://www.cipp.mcgill.ca/en/ Centre for Intellectual Property Policy (CIPP)].
+
+* [http://commons.umlaw.net/index.php?title=Main_Page Copyright Experiences].  Actual and model copyright agreements for law journals.  From [http://commons.umlaw.net/index.php?title=Michael_Froomkin Michael Froomkin].
+
+* [http://wiki.creativecommons.org/Main_Page Creative Commons Wiki].  From [http://creativecommons.org/ Creative Commons].
+
+* [http://www.ukoln.ac.uk/repositories/digirep/index/CRIG CRIG Wiki].  From the [http://www.jisc.ac.uk/ JISC] Common Repository Interfaces Group (CRIG). (The wiki is the CRIG home page.)
+
+=== D ===
+
+* [http://freedomdefined.org/Definition Definition of ''Free Cultural Works''].  Launched by Erik Möller and Benjamin Mako Hill.
+
+* [http://drf.lib.hokudai.ac.jp/drf/index.php?Digital%20Repository%20Federation%20%28in%20English%29 Digital Repository Federation].  (The wiki is the federation home page.)  Also in [http://drf.lib.hokudai.ac.jp/drf/ Japanese].
+
+* [http://digitalresearchtools.pbwiki.com/ Digital Research Tools] (DiRT).  Launched by Lisa Spiro at Rice University.
+
+* [http://wiki.dlib.indiana.edu/confluence/display/DLFAquifer/DLF%2BAquifer%2BWiki DLF Aquifer Wiki].  From the [http://www.diglib.org/aquifer/ DLF Aquifer] project of the [http://www.diglib.org/ Digital Library Federation].
+
+* [http://www.driver-support.eu/pmwiki/index.php DRIVER Wiki].  From [http://www.driver-repository.eu/ DRIVER] (Digital Repository Infrastructure Vision for European Research).
+
+* [https://www.nescent.org/wg_digitaldata/Main_Page Dryad development wiki].  For the development team of the [http://www.datadryad.org/repo/ Dryad] biological data repository.  From [http://www.nescent.org/ NESCent] and the [http://ils.unc.edu/mrc/ UNC Metadata Research Center].
+
+* [http://cyber.law.harvard.edu/dpla/Main_Page Digital Public Library of America planning initiative wiki].  From the [http://cyber.law.harvard.edu/research/dpla Digital Public Library of America] (DPLA) project.
+
+* [http://wiki.dspace.org/index.php/Main_Page DSpace Wiki].   From the [http://www.dspace.org/ DSpace Federation].
+
+=== E ===
+
+* [http://wiki.ecrystals.chem.soton.ac.uk/index.php/Main_Page eCrystals Federation].  (The wiki is the federation home page.)
+
+* [http://cclibweb-1.dmz.cranfield.ac.uk/embed/index.php/Embed_Wiki Embed Project Wiki].  From [http://www.cranfield.ac.uk/ Cranfield University].   "The aim of the Embed project is to increase understanding of how repositories can be used to support research and learning, integrating them fully into academic processes."
+
+* [http://wikis.ala.org/fedlib/index.php/EPA_Libraries EPA Libraries].  From the [http://www.ala.org/ American Library Association]. 
+
+* [http://wiki.eprints.org/w/Main_Page EPrints Wiki].  From [http://www.eprints.org/ EPrints].
+
+* [http://eurekajournalwatch.org/  EUREKA Journal Watch Wiki].  Maintained by [http://math.ucr.edu/home/baez/ John C. Baez] and others.
+
+=== F ===
+
+* [http://www.fedora.info/wiki Fedora Wiki].  From [http://www.fedora-commons.org/ Fedora Commons]. (404 as of 2017)
+
+* [http://p2pfoundation.net/Main_Page Foundation for P2P Alternatives].  From the P2P Foundation.  (The wiki is the foundation's home page.)
+
+* [http://freeknowledge.eu/wiki/index.php/Main_Page Free Knowledge Institute wiki]. (404 as of 2017.)  From the [http://freeknowledge.eu/ Free Knowledge Institute].
+
+=== I ===
+
+* [http://wiki.icommons.org/index.php/Main_Page iCommons Wiki].  from iCommons.  (The wiki is the iCommons home page.)
+
+* [https://twiki.cern.ch/twiki/bin/view/Inspire/WebHome Inspire Wiki].  From the [http://www.earlham.edu/~peters/fos/2008/05/common-retrieval-system-for-high-energy.html Inspire project] (no home page yet).
+
+* [http://iwg.cfa.harvard.edu/twiki4/bin/view.cgi/Main/WebHome Interagency Working Group on Digital Data Wiki].  From the US federal government Interagency Working Group on Digital Data.  (The wiki is the IWGDD home page.)
+
+* [http://www.earlham.edu/~peters/fos/2009/04/repository-development-wiki.html International Repositories Infrastructure wiki].
+
+* [http://irc.wiki.apc.org/index.php/Main_Page Internet Rights Charter].  From the [http://www.intgovforum.org/cms/ Internet Governance Forum] (IGF).  A wiki to revise the Internet Rights Charter, originally drafted by the [http://www.apc.org/ Association for Progressive Communications].  (The charter supports OA for publicly-funded research.)
+
+=== K ===
+
+* [http://www.kstoolkit.org/ Knowledge Sharing Toolkit wiki].  From the [http://www.ks-cgiar.org/ Knowledge Sharing Project] of the [http://ictkm.cgiar.org/ Information and Communications Technology and Knowledge Management] (ICT-KM) program of the [http://www.cgiar.org/ Consultative Group on International Agricultural Research] (CGIAR) of the UN [http://www.fao.org/ Food and Agriculture Organization] (FAO).
+
+=== L ===
+
+* [http://esw.w3.org/topic/SweoIG/TaskForces/CommunityProjects/LinkingOpenData LinkingOpenData].  From the [http://w3.org/ W3C] [http://www.w3.org/2001/sw/sweo/ Semantic Web and Outreach (SWEO) Interest Group].
+
+* [http://liquidpub.org/wiki LiquidPub Wiki].  From the [http://liquidpub.org/ Liquid Pub project].
+
+* [http://www.lockss.org/lockss/Home LOCKSS Wiki].  From LOCKSS.  (The wiki is the LOCKSS home page.)
+
+=== N ===
+
+* [http://www.ub.uit.no/wiki/noap/index.php/Main_Page Nordic Open Access Publishing].  From [http://www.nordbib.net/ Nordbib].
+
+=== O ===
+
+* [http://foresite.cheshire3.org/wiki/FrontPage Object Reuse and Exchange] (OAI-ORE).  From the [http://www.openarchives.org/ Open Archives Initiative].
+
+* [http://proj.badc.rl.ac.uk/ojims/wiki OJIMS Wiki].  From JISC's [http://www.jisc.ac.uk/whatwedo/programmes/programme_rep_pres/repositories_sue/ojims.aspx Overlay journal infrastructure for Meteorological Sciences] (OJIMS) project.
+
+* [http://www.ub.uit.no/wiki/openaccess/index.php/Hovedside OpenAccess.no Wiki].  From Norway's [http://www.ub.uit.no/wiki/openaccess/index.php/Openaccess.no OpenAccess.no project].
+
+* [http://wiki.opengovdata.org/index.php/Main_Page OpenGovData].  From the [http://www.opengovdata.org/ Open Government Working Group].
+
+* [http://openwetware.org/wiki/Main_Page OpenWetWare Wiki].  From OpenWetWare.  (The wiki is the project home page.)
+
+* [https://open.umich.edu/wiki/index.php5/Main_Page Open.Michigan Wiki].  From the University of Michigan's [https://open.umich.edu/ Open.Michigan portal]. 
+
+* [http://oad.simmons.edu Open Access Directory].  Launched by Peter Suber and Robin Peek.  (Listed here only here for completeness.  If someone copies the page, we don't want OAD to be left out.) 
+
+* [http://hlwiki.slais.ubc.ca/index.php/Open_access_in_Canada Open access in Canada].  From Dean Giustini.
+
+* [http://openaccess.wetpaint.com/ Open Access Wiki].  Maintained by the [http://www.library.tudelft.nl/ Delft University of Technology Library].
+
+* [http://www.openannotation.org/wiki/ Open Annotation wiki].  From the [http://www.openannotation.org/ Open Annotation Consortium].
+
+* [http://iae-pedia.org/Open_Content_Libraries Open Content Libraries].  From [http://iae-pedia.org/Main_Page IAE-Pedia].  Includes the major book-scanning projects.
+
+* [http://opencontent.org/wiki/index.php?title=Main_Page Open Content Wiki].
+
+* [http://wiki.ocwconsortium.org/index.php?title=Main_Page Open Courseware Consortium wiki].  From the Open Courseware Consortium.
+
+* [http://oerwiki.iiep-unesco.org/index.php?title=Main_Page Open Educational Resources].  From [http://www.unesco.org/ UNESCO].
+
+* [http://openeverything.wik.is/ Open Everything Wiki].  
+
+* [http://okfn.org/wiki/ Open Knowledge Foundation Wiki].  Hosted by the [http://okfn.org Open Knowledge Foundation].
+** Also see the [http://wiki.okfn.org/de wiki for the German branch] of OKF.
+
+* [http://openlibrary.org/ Open Library].  From the [https://archive.org/ Internet Archive].
+
+* [http://dssl.mne.psu.edu/NSFEVO/index.php/Main_Page Open Source Publishing]. Launched by Eric Mockensturm.
+
+* [http://opingogn.net/wiki/ Opin gögn wiki] (Open data wiki).  In Icelandic.  From Hjalmar Gislason.
+
+* [http://www.openrightsgroup.org/orgwiki/index.php/Main_Page ORG Wiki].  From the [http://www.openrightsgroup.org/ Open Rights Group] (ORG).
+
+* [http://openvideoalliance.org/wiki/index.php?title=Main_Page Open Video Alliance].  (The wiki is the alliance home page.)
+
+=== P ===
+
+* [http://wiki.cofundos.org/About ParticipatoryResearch Wiki].  From [http://cofundos.org/ Cofundos.org].
+
+* [https://wiki.library.jhu.edu/display/RepoAnalysis/ProjectRepository ProjectRepository].  Launched by Mark Cyzyk and Sayeed Choudhury at Johns Hopkins University.
+
+=== R ===
+
+* [http://www.ukoln.ac.uk/repositories/digirep/index/Repositories_Research Repositories Research Team Wiki].  Maintained by the [http://www.ukoln.ac.uk/repositories/digirep/index/About#Repositories_Research_Team Repositories Research Team] at [http://www.ukoln.ac.uk/ UKOLN] and [http://jisc.cetis.ac.uk/ JISC CETIS] for anyone working on the [http://www.jisc.ac.uk/whatwedo/programmes/programme_digital_repositories.aspx JISC Digital Repositories Programme] and the [http://www.jisc.ac.uk/programme_rep_pres.aspx JISC Repositories and Preservation Programme] and other experts in the field of digital repositories.
+
+=== S ===
+
+* [http://www.ukoln.ac.uk/repositories/digirep/index/SWORD SWORD] (Simple Web-service Offering Repository Deposit).  The project is led by UKOLN based at the University of Bath.
+
+=== U ===
+
+* [http://oerwiki.iiep-unesco.org/index.php?title=Main_Page UNESCO Open Educational Resources Community wiki]
+
+=== W ===
+
+* [http://wikimedia.sp.unipi.it/index.php?title=OA_Italia Il Wiki sull' Open Access in Italia].  In Italian.  From [http://www.openarchives.it/ Portale per la Letteratura scientifica Elettronica Italiana su Archivi aperti e Depositi Istituzionali] (PLEIADI).
+
+* [http://wikiaa.unr.edu.ar Wiki Acceso Abierto].  Co-founded by Paola Bongiovani and Nancy Gómez.  A community wiki to share information about OA in Spanish.
+
+* [http://www.wikieducator.org/ WikiEducator]. From WikiEducator.  (The wiki is the WikiEducator home page.)
+
+* [http://wikimediafoundation.org/wiki/Home Wikimedia Foundation].  From the Wikimedia Foundation.  (The wiki is the foundation home page.)
