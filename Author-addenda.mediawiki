@@ -1,0 +1,94 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+----
+{| align="right"
+  | __TOC__
+  |}
+
+* This is a list of ''author addenda''. An author addendum is a proposed modification to a publisher's standard copyright transfer agreement.  If accepted, it would allow the author to retain key rights, especially the right to authorize OA.  The purpose is to help authors who are uncomfortable negotiating contract terms with publishers or who are unfamiliar with copyright law and don't know the best terms for a modification to support OA.  Because an addendum is merely a proposed contract modification, a publisher may accept or reject it.
+
+* If possible, please include the date of each addendum.  Over time, it would help to annotate the addenda with their major provisions, to show how they differ and to help institutions select one or draft their own. 
+
+* Alphabetical by sponsoring organization.
+
+[[Category:Lists about journals]] [[Category:Tools for OA]]
+
+==B==
+
+* [http://www.blc.org/ Boston Library Consortium]. [https://blc.org/sites/default/files/BLC_Uploads/images/Amendment%20to%20Publication%20Agreement.pdf Boston Library Consortium form: Amendment to publication agreement (pdf)] ([https://perma.cc/F7PK-4R6S perma.cc]). Adopted September 2, 2005.
+
+==C==
+
+* [http://www.cic.uiuc.edu/ Committee on Institutional Cooperation].  Its [https://www.purdue.edu/gradschool/documents/gpo/cic-addendum.pdf Addendum to publication agreements for CIC authors] ([https://perma.cc/S3FV-V6XR perma.cc]).  Adopted June 19, 2007.
+** The CIC is a consortium of 12 research universities:  the University of Chicago, the University of Illinois, Indiana University, the University of Iowa, the University of Michigan, Michigan State University, the University of Minnesota, Northwestern University, Ohio State University, Penn State University, Purdue University, and the University of Wisconsin-Madison.
+
+==D==
+
+* [http://www.dartmouth.edu/ Dartmouth College].  [https://www.dartmouth.edu/~library/schcomm/Dartmouth_Publication_Amendment_2018.pdf Authors' amendment to publication agreement] ([https://perma.cc/A3L5-84JJ perma.cc]).  Adopted March 16, 2007. Revised 2016.
+
+==E==
+
+* [http://www.esrc.ac.uk/ Economic & Social Research Council] [http://copyrighttoolbox.surf.nl/copyrighttoolbox/authors/licence/ License to publish].  October 2006.
+
+* [http://ec.europa.eu/research/science-society/index.cfm?fuseaction=public.topic&id=1680 European Commission OA pilot project for FP7].  
+** [http://ec.europa.eu/research/science-society/document_library/pdf_06/model-cover-letter-for-amendment_en.zip Model cover letter for amendment to publishing agreement] (downloadable .zip file).  Apparently released July 2009.
+** [http://ec.europa.eu/research/science-society/document_library/pdf_06/model-amendment-publishing-agreement_en.zip Model amendment to publishing agreement] (downloadable .zip file).  Apparently released July 2009.
+
+==H==
+
+* [http://www.harvard.edu/ Harvard University].  The [http://osc.hul.harvard.edu/authors/amend Harvard addendum] ([https://perma.cc/AF2A-6TSR perma.cc]) is accessible only to Harvard faculty.  Adopted sometime after February 2008.
+
+* [http://www.sennoma.net/ Bill Hooker].  [https://web.archive.org/web/20170502145456/http://sennoma.net/?p=486 Author's addendum to publication agreement].  Proposed December 17, 2006.  This is a proposed addendum for ''data files'' which accompany a published article.
+
+* [http://mta.hu/english/ Hungarian Academy of Sciences]. [http://real.mtak.hu/eprints/aa.html Author addendum] ([https://perma.cc/G6BB-MM39 perma.cc]). Available since 2012.
+
+==I==
+
+* [http://www.iupui.edu/ Indiana University - Purdue University Indianapolis]. [https://www.american.edu/library/documents/upload/RC_Publishing.pdf Reserving rights of use in works submitted for publication: Negotiating publishing agreements] ([https://perma.cc/6CC8-D2E3 perma.cc]). Prepared January 5, 2004.
+
+==K==
+
+* [http://www.ku.edu/ University of Kansas].  [https://openaccess.ku.edu/sites/openaccess.drupal.ku.edu/files/docs/KU%20ADDENDUM_publisher%20version_.pdf Author's addendum to publication agreement] ([https://perma.cc/68M5-8R4Q perma.cc]).  2010.
+
+==M==
+
+* [http://mit.edu/ Massachusetts Institute of Technology] (MIT). [https://libraries.mit.edu/scholarly/mit-open-access/amendment/ MIT copyright amendment forms] ([https://perma.cc/VVP2-U49K perma.cc]). Adopted January 27, 2006, Includes links to updated versions including forms incorporating requirements of the 2013 White House Directive.
+
+* [http://umich.edu/ University of Michigan]. The UM [https://www.lib.umich.edu/copyright/authors-addendum author addenda] ([https://perma.cc/A659-K4BD perma.cc]). Includes an addendum for articles and a separate one for books
+
+* [http://ec.europa.eu/research/science-society/document_library/pdf_06/model-amendment-to-publishing-agreement_en.zip Model amendment to publishing agreement].  From the European Commission's [http://ec.europa.eu/research/science-society/index.cfm?fuseaction=public.topic&id=1680 FP7 pilot OA project].  Undated but apparently released in July 2009.
+** The model amendment (addendum) is accompanied by a [http://ec.europa.eu/research/science-society/document_library/pdf_06/model-cover-letter-for-amendment_en.zip Model cover letter for amendment to publishing agreement].
+
+==N==
+
+* [http://www.nih.gov/ National Institutes of Health] (NIH). The [http://www1.od.nih.gov/oir/sourcebook/oversight/NIHCover%20Sheet.pdf cover sheet] or addendum that the NIH requires for NIH-''employed'' researchers.  Adopted July 2008.  
+**The NIH does not require any particular addendum for NIH-''funded'' researchers, although it does require such researchers to retain key rights and allows them to use any addendum that would do the job.
+
+==O==
+
+* [http://www.ohiolink.edu/ The Ohio Library and Information Network - Ohio LINK]. [http://www.ohiolink.edu/journalcrisis/intellproprecsaug06.pdf OhioLINK Library Community recommendations on retention of Intellectual Property Rights for works produced by Ohio faculty and students]. Adopted August 30, 2006.
+
+==S==
+
+* [http://sparcopen.org/ The Scholarly Publishing and Academic Resources Coalition] (SPARC). [http://sparcopen.org/our-work/author-rights/Author Rights and the SPARC Author Addendum] ([https://perma.cc/42TY-3UY4 perma.cc]). [http://sparcopen.org/our-work/author-rights/sparc-author-addendum-text/ SPARC author addendum]. Adopted March 5, 2005.  
+<!-- SPARC addendum at older site = http://www.arl.org/sparc/author/completeonline.shtml -->
+
+* [http://www.arl.org/sparc/ The Scholarly Publishing and Academic Resources Coalition] (SPARC) and the [http://www.carl-abrc.ca/new/new-e.html Canadian Association of Research Libraries] (CARL).  [http://www.carl-abrc.ca/projects/author/author-e.html SPARC Canadian Author Addendum].  There is also a [http://www.carl-abrc.ca/projects/author/author-f.html French version]. Adopted August 2007.
+
+* [http://sciencecommons.org/ Science Commons]. [https://labs.creativecommons.org/scholars/ Scholar’s Copyright Addendum Engine] ([https://perma.cc/P63K-BTRL perma.cc]) (SCAE). [http://sciencecommons.org/projects/publishing/scae/ FAQ] on the author addenda.  Originally adopted June 6, 2006. Last revised May 17, 2007.
+** The SCAE offers users a choice among four different addenda and helps them choose.  One is the MIT addendum. Another is a modified version of the SPARC addendum.  The other two are original with Science Commons:  one permitting immediate OA and the other delayed OA.
+
+==T==
+
+* [http://www.tufts.edu/ Tufts University]. [http://www.library.tufts.edu/fairuse/amendmentToPublicationAgreement.pdf Tufts addendum to publication agreement]. Adopted 2006.
+
+==U==
+
+* [http://www.unc.edu/ University of North Carolina at Chapel Hill]. [http://www.hsl.unc.edu/Collections/ScholCom/Documents/UNCAuthorPubAgrmt.pdf UNC Journal Author's Publication Agreement]. Adopted June 27, 2006.
+
+==W==
+
+* [http://www.wustl.edu/ Washington University].  [http://becker.wustl.edu/pdf/WUPubamendment.pdf Amendment to publication agreement].  Last revised, October 9, 2007.
+
+==See also==
+* List of links related to [http://tagteam.harvard.edu/hubs/oatp/tag/oa.addenda addenda], compiled by the [http://cyber.law.harvard.edu/hoap/Open_Access_Tracking_Project Open Access Tracking Project] current awareness service, 2009-present
