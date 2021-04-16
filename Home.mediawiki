@@ -21,7 +21,7 @@ OAD is a wiki and we count on our users to keep these lists accurate, comprehens
 {| style="width: 50%; border:2px solid #4682B4; float:right; margin-left: 200px;" cellpadding= "12"
 |+ '''<span style="color:#4682B4">Add your contributions to the Open Access Directory</span>'''
 |- 
-| '''Add or update content''': To add new content to one of the existing lists or update existing content you need first to [[Special:UserLogin|log in]] or [[Special:RequestAccount|create an account]].  
+| '''Add or update content''': If you would like to edit this github hosted copy of the Open Access Directory, please contact Ross Mounce at: ross.mounce@gmail.com , give him your github username and he will give you edit access to this repo/wiki. Editors welcome]].  
 |-
 |'''New to wikis?''': Use the following links to get started: 
 :* [http://web.simmons.edu/~gslislab/tutorials/request_account/request_account.htm OAD wiki tutorial - how to create an OAD account]
