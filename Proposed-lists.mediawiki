@@ -1,0 +1,56 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* ''These are proposals, not lists.  Please add new proposals of your own, but don't add list-items as if these proposals were already lists.''
+
+* To move one of these proposals to '''Lists under development''' (where it can start to grow) or to the '''Table of contents''' (where it is open for editing by all contributors), [mailto:OAD.contact@gmail.com contact an editor].  
+
+* Also [mailto:OAD.contact@gmail.com contact an editor] to be among the volunteers to help develop a new list in the '''Lists under development''' section.  Our experience has taught us that a small group of individuals can usually find the best way to structure a list before it is edited by the broader community. 
+
+* If you already maintain a list elsewhere, and would like to move it to OAD, please [mailto:OAD.contact@gmail.com contact an editor]. 
+
+* See the OAD [[Editorial Policy|editorial policy]] for details on the kinds of lists OAD is willing to host.
+
+----<br>
+
+* Academic search-engines indexing (nothing but) full-text OA material
+
+* Calls for participation/partners (cf. [[Calls for proposals]])
+
+* Countries. Lists of resources and milestones related to open access in sovereign states. For example:
+** [http://oad.simmons.edu/oadwiki/index.php?title=Proposed_lists/Australia&oldid=26972 Australia]
+** [http://oad.simmons.edu/oadwiki/index.php?title=Proposed_lists/France&oldid=26970 France]
+
+* Digitization projects (whose results are or will be OA)
+
+* Fellowships, internships, etc. for OA-related activities (cf. [[Jobs in open access]], [[Volunteer opportunities]])
+*Software
+** Free and open-source ''book'' management software (e.g. Open Monograph Press, Editoria,...)
+** [[ Free and open source educational operating systems]]
+
+* Grants, scholarships, [[Proposed_lists/Awards|awards]], etc. for OA-related activities
+
+* OA for theses and dissertations 
+
+* Open infrastructure organisations / projects (e.g. COPIM, SCOSS, Invest In Open)
+
+* Overlay journals
+
+* OA ''book'' business models (as opposed to [[OA journal business models]])
+
+* Open data policies
+** Funders with open data policies
+** Institutions / projects with open data policies
+** Journals with open data policies
+
+* Publishers
+** Publishers of full OA journals
+** Publishers of hybrid OA journals (we already list lists of these in [[Lists maintained by others]])
+**[[Library published journals]]
+
+* Service providers (consultants, businesses offering OA-related services)
+
+* Students and OA ([http://www.arl.org/sparc/students/bibliography.shtml a bibliography])
+
+* [[Proposed lists/Wikidata|Wikidata]] (OA-related properties, projects, queries, etc.)
+
+* List of OA topics for which it is desirable to have a Wikipedia article (currently being developed [http://en.wikipedia.org/wiki/User:Mietchen/OA_catalogue here])
