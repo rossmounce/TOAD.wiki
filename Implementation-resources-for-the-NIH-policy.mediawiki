@@ -1,0 +1,104 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* This is a list of resources to help researchers and their institutions comply with [http://publicaccess.nih.gov/ public-access policy] of the U.S. [http://www.nih.gov/ National Institutes of Health] (NIH).
+
+* Related list on OAD:  [[Publisher policies on NIH-funded authors]].
+
+[[Category:Lists about policies]][[Category:Lists about institutions]]
+
+----
+{| align="right"
+  | __TOC__
+  |}
+
+== Resources from the NIH itself ==
+
+* [http://publicaccess.nih.gov/ NIH policy home page]
+
+* [http://grants.nih.gov/grants/guide/notice-files/NOT-OD-08-033.html Text of the NIH policy]
+
+* [http://publicaccess.nih.gov/FAQ.htm NIH FAQ on the policy]
+
+* [http://nihms.nih.gov/faq.html NIH FAQ for the manuscript submission process]
+
+* [http://nihms.nih.gov/publishers.html NIH FAQ for publishers wishing to submit work on behalf of authors]
+
+* [http://nihms.nih.gov/ The NIH manuscript submission home page]. Don't overlook the links to online help.
+
+* [http://nihms.nih.gov/web-help/index.html NIH manuscript submission tutorials] Slides, video, and PDF.
+
+* [http://nihms.nih.gov/db/sub.cgi?page=email&from=home NIH manuscript submission help desk]
+
+* [http://publicaccess.nih.gov/communications.htm NIH Public Access Communications and Training resources]
+
+== Resources from library associations ==
+
+* Michael Carroll, [http://www.arl.org/sparc/advocacy/nih/copyright.html Complying with the NIH Public Access Policy - Copyright considerations and options], a white paper from [http://www.arl.org/sparc/ SPARC], [http://sciencecommons.org/ Science Commons], and [http://www.arl.org/ ARL], February 2008.  
+
+* [http://www.arl.org/sc/implement/nih/guide/ Guide for Research Universities], from the [http://www.arl.org/ ARL], February 18, 2008.
+
+* [http://www.arl.org/sc/implement/nih/webcast/ Institutional Compliance with the NIH Public Access Policy: Ensuring Deposit Rights], a webcast from [http://www.arl.org/ ARL] and [http://www.nasulgc.org/ NASULGC], March 7, 2008.
+
+* Kevin L. Smith, [http://www.arl.org/bm~doc/arl-br-258-copyright.pdf Managing Copyright for NIH Public Access: Strategies to Ensure Compliance], ''ARL Bimonthly Report'', June 2008.
+
+* [http://www.arl.org/sparc/advocacy/nih/ SPARC page on implementing the NIH policy], from [http://www.arl.org/sparc/ SPARC].
+
+* [http://www.arl.org/sparc/media/08-0205.html SPARC Author Rights discussion forum], moderated by Kevin Smith.  From [http://www.arl.org/sparc/ SPARC].  A good place to ask and answer questions about compliance.
+
+== Resources from universities ==
+
+* [http://www.vetmed.ucdavis.edu/Animal_Alternatives/publicaccesscompliance.html University of California at Davis]
+
+*[http://www.ucsd.edu/portal/site/Libraries/menuitem.346352c02aac0c82b9ba4310d34b01ca/?vgnextoid=e2c2d349f2688110VgnVCM10000064b410acRCRDU University of California at San Diego] and [http://ocga3.ucsd.edu/Proposal_Preparation/Federal/NIH/Grants/Proposal_Preparation/NIH-Public_Access_Policy.htm also here]
+
+* [http://www.library.ucsf.edu/research/scholcomm/nih.html University of California at San Francisco] and [http://www.slideshare.net/mab992/public-access-short-presentation-ucsf-modify also here]
+
+* [http://www.library.cornell.edu/scholarlycomm/nihmandate.html Cornell University]
+
+* [http://www.mclibrary.duke.edu/about/news/newsletter.html#nihpolicy Duke University Medical Center Library]
+
+* [http://guides.uflib.ufl.edu/nih University of Florida]
+
+* [http://www1.georgetown.edu/dml/5803.html Georgetown University]
+
+* [http://uiuc.libguides.com/content.php?pid=8114 University of Illinois]
+
+* [http://tigger.uic.edu/depts/ovcr/research/proposals/policies/NIH_Public_Access_Policy.shtml University of Illinois at Chicago]
+
+* [http://www.medlib.iupui.edu/nihopenaccess/nihopenaccess.html Indiana University Medical Libraries]
+
+* [http://research.uiowa.edu/dsp/main/?get=pubmed&q=&action= University of Iowa, Division of Sponsored Programs]
+
+* [http://guides.lib.uiowa.edu/content.php?pid=6167 University of Iowa Libraries]
+
+* [http://openaccess.jhmi.edu/nih_policy_faq.cfm Johns Hopkins University]
+
+* [http://copyright.umich.edu/nih.html University of Michigan]
+
+* [http://www.lib.umn.edu/scholcom/NIHaccess.phtml University of Minnesota]
+
+* [http://library.muhealth.org/resourcesfor/faculty/NIH.htm University of Missouri]
+
+* [http://info-libraries.mit.edu/scholarly/open-access-initiatives/nih-2/ MIT]
+
+* [http://www.cpc.unc.edu/services/infoserv/library/nih_public_access_mandate University of North Carolina Population Center]
+
+* [http://www.lib.neu.edu/services/scholarly/for_faculty/complying_nih/ Northeastern University]
+
+* [http://www.hsls.pitt.edu/guides/nihpublicaccess/ University of Pittsburgh Health Sciences Library System]
+
+* [http://scholarly.lib.purdue.edu/nih.html/ Purdue University]
+
+* [http://www.urmc.edu/hslt/miner/research_and_publishing/NIHPublicAccessPolicyMinerLibrary.cfm University of Rochester] and [http://www.urmc.edu/hslt/miner/research_and_publishing/PublishersPoliciesonPubMedCentralMinerLibrary.cfm also here]
+
+* [http://www.rockefeller.edu/sr-pd/index.php?page=NIH_PublicAccessPolicy Rockefeller University]
+
+* [http://www.library.uthscsa.edu/scholar/nih_policy.cfm University of Texas Health Science Center at San Antonio] 
+
+* [http://www.virginia.edu/sponsoredprograms/NIH_Public_Access_Requirements.htm University of Virginia]
+
+* [http://www.wfubmc.edu/library/nih Wake Forest University Health Sciences]
+
+* [http://becker.wustl.edu/services/scholarly/nihpolicy.html Washington University in St. Louis, Becker Medical Library] and also [http://becker.wustl.edu/pdf/NIHChart.pdf here] and [http://becker.wustl.edu/pdf/NIHComplianceFlowchart.pdf here] and  [http://beckerinfo.net/scp/2008/12/31/flowchart-for-demonstrating-compliance-with-the-nih-public-access-policy/a flowchart for compliance here]
+
+* [http://library.wisc.edu/scp/nih-policy.html University of Wisconsin - Madison]
