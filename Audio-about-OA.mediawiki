@@ -1,0 +1,266 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* This is a list of audio recordings ''about'' open access, not audio recordings which happen to be open access.
+<!-- * We won't list forthcoming audio recordings, but we will list placeholders to indicate where audio should be organized for forthcoming events such as Open Access Week. 
+-->
+* Audios from a particular event, such as a conference, should be listed together. But if the speaker was a solo performance, such as an interview or lecture, then it should be listed by speaker. However, an audio should only be listed in one category. 
+* We were not able to find all of the metadata for some of these audios, such as the date, duration, format, or occasion of the recording. Please add this information when you can. 
+* Wikidata identifier for this page: [https://www.wikidata.org/wiki/Q56229435 Q56229435].
+* Chronological by event and alphabetical by speaker.
+* Related lists in OAD:  (1) [[Educational materials about OA]], (2) [[Events celebrating Open Access Day]], (3) [[Video about OA]].
+* For real-time updates, some not yet reflected here, follow the [http://tagteam.harvard.edu/hubs/oatp/tag/oa.audio oa.audio] tag of the [http://cyber.law.harvard.edu/hoap/Open_Access_Tracking_Project Open Access Tracking Project].
+
+
+----
+
+{| align="right"
+  | __TOC__
+  |}
+
+==By event==
+===2012===
+* [http://www.weeklyweinersmith.com/?p=211 Episode 14: The Elsevier boycott]. February 21, 2012, 55 minutes podcast.
+* [http://soundcloud.com/mattoddchem/radio-national-pm-april-11 Open Access]. Radio National PM. April 11, 2012. 3 minutes podcast.
+
+* [http://www.weeklyweinersmith.com/?p=211 Open Science]. Download free content from Oxford University on iTunes.
+
+===2011===
+* [http://digitalcampus.tv/2011/12/02/episode-78-death-knell-for-the-paywall/ Death Knell for the Paywall], January 2, 2011, 50 minutes podcast.
+
+* [http://poynder.blogspot.com/2011/02/audio-of-discussion-on-open-data-now.html Discussion on Open Data], interview by Richard Poynder. February 2011, 37 minutes podcast.
+
+* [http://www.eifl.net/eifl-oa-action EIFL-OA in action EIFL partner countries advocate for open access]. 
+:* Library engages researchers in open access in Ghana
+:* The role of libraries in the open access movement
+:* Benefits of open access for researchers
+:* Open access in developing countries
+:* Knowledge production and dissemination and open access
+:* Open access in palestine
+
+* [http://librarylab.law.harvard.edu/blog/2011/06/02/library-labthe-podcast-002-free-knowledge/ Library Lab]. June 2, 2011, 25 minutes podcast. 
+
+* [http://blogs.ch.cam.ac.uk/pmr/2011/02/02/panton-discussions-online/ Panton discussions online]. February, 2011.
+ 
+* [http://inscight.org/2012/01/08/episode-22-public-access-to-federally-funded-research/ Public Access to Federally Funded Research]. January 8, 2011.
+
+===2010===
+* [http://www.simmons.edu/gslis GSLIS] Lunchtime Colloquium: [http://gslis.simmons.edu/podcasts/index.php?id=173 A Panel Discussion of Issues in Open Access], event took place on October 18, 2010, at [http://www.simmons.edu/gslis GSLIS], [http://www.simmons.edu Simmons College]. October 31,2010, 47 minutes podcast
+
+* [http://open-access.net/de/austausch/materialien/ Informationsplattform Open Access: Materialien]. [http://open-access.net/de/austausch/materialien/#c3239 Podcasts zu Open Access].
+
+* [http://lifehacker.com/5493850/librophile-makes-quick-work-of-finding-free-audio-and-ebooks?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+lifehacker%2Ffull+(Lifehacker)&utm_content=Google+Reader Librophile Makes Quick Work of Finding Free Audio and Ebooks - Audio books - Lifehacker].
+
+* [http://wissen.dradio.de/index.98.de.html?dram:article_id=2974&sid=&random=4874cb Open Access and Co.] May 23, 2010, 56 minutes podcast.
+
+* [http://bacchus.univie.ac.at/audiothek/index.php?id=5&showuid=1224&no_cache=1&flash=1 Open access in philosophie]. March 2010.
+
+* [http://digilib.gmu.edu:8080/dspace/handle/1920/5993 Open access publishing: a panel discussion]. October 20, 2010
+
+* [http://www.jisc.ac.uk/news/stories/2010/10/podcast115grahamwalton.aspx Podcast/Press release: New thinking on academic publishing and communication]. October 19, 2010, 7 minutes podcast.
+
+* [http://icommons.org/post-archive/1094 Pratham Books releases open audio books for the blind], an interview at the [http://www.radiomirchi.com/ Radio Mirchi].
+
+* [http://www.npr.org/2010/11/26/131608861/a-trip-back-to-the-future-of-the-internet (A) Trip back to the future of the Internet]. November 26, 2010, 28 minutes podcast.
+
+* [http://itunes.apple.com/us/podcast/welcome-remarks-opening-conversation/id411429327?i=89877654# Why books]. Download free content from Harvard University on iTunes. December 28, 2010. 
+
+* [http://www.inforadio.de/programm/schema/sendungen/forum/201003/135542.html Wissenschaft, E-Books und das Urheberrecht], from the [http://www.inforadio.de/index.html InfoRadio],  June 2010, 11 minutes podcast.
+
+* [http://www.breitband-online.de/index.php?p=974 (Die) Zukunft ist jetzt: Digitales Publizieren in der Wissenschaft, from the [http://www.dradio.de/dkultur/ Deutschlandradio Kultur]. May 2010.
+
+===2009===
+* ''Openness 2.0'' - A series of five podcasts from [http://www.firstmondaypodcast.org/ First Monday Podcast], edited and hosted by AJ Hannah and Joy Austria.
+
+:* [http://www.firstmondaypodcast.org/audio/open2_final.mp3 Openness 2.0 - Part 2: Sharing Openness in Developing Nations] 28 minutes, 20.8MB, featured guest Eduardo Villanueva. [http://www.firstmondaypodcast.org/transcript_aug09.htm Transcript] available.
+
+===2008===
+* '' Open Access Days 2008 in Berlin (9 and 10 October)
+:* [http://stream01.cedis.fu-berlin.de:9000/cedis/ipoa/audiodoku/Vock.mp3 Introduction to Open Access] (in German)
+:* [http://stream01.cedis.fu-berlin.de:9000/cedis/ipoa/audiodoku/OA-Services.mp3 Open Access Services] (in German). 22 minutes podcast.
+:* [http://open-access.net/de_en/activities/open_access_days/archive/open_access_days_2008/#c1681 Documentation of the workshops with video and audio material] (in German). 12 minutes podcast.
+
+* ''Open Access Day 2008 (October 14, 2008) audio events should be listed here.'' 
+
+* ''Openness 2.0'' - A series of five podcasts from [http://www.firstmondaypodcast.org/ First Monday Podcast], edited and hosted by AJ Hannah and Joy Austria.
+
+:* [http://www.firstmondaypodcast.org/audio/open1_final2.mp3 Openness 2.0 - Part 1: The State of Openness] 35 minutes, 25.3MB, featured guests Sandra Braman, Mary Case and Steve Jones. [http://www.firstmondaypodcast.org/transcript_oct08.htm Transcript] available.
+
+*  ''SCOAP3 (Sponsoring Consortium for Open Access Publishing in Particle Physics) [http://scoap3.org/focalmeeting.html US focal meeting], Berkeley, February 29''
+:*[http://webcast.berkeley.edu/event_details.php?webcastid=22993 Welcome & Opening Address] - Tom Leonard (University Librarian, University of California, Berkeley); George Breslauer (Executive Vice Chancellor and Provost, University of California, Berkeley)
+:*[http://webcast.berkeley.edu/event_details.php?webcastid=22994 What is Open Access, Anyhow?] - Rick Luce (Emory University)
+:*[http://webcast.berkeley.edu/event_details.php?webcastid=22995 The SCOAP3 Model] - Salvatore Mele (CERN)
+:*[http://webcast.berkeley.edu/event_details.php?webcastid=22997 Fund-raising in Europe] - Jens Vigen (CERN)
+:*[http://webcast.berkeley.edu/event_details.php?webcastid=22998 Expectations of a Large Research Institution]- Ralf Schimmer (Max Planck Digital Library)
+:*[http://webcast.berkeley.edu/event_details.php?webcastid=22999 US Consortia in SCOAP3] - Ivy Anderson (California Digital Library)
+:*[http://webcast.berkeley.edu/event_details.php?webcastid=23000 Individual US Libraries and SCOAP3] - Part 1 - Miriam Blake (Los Alamos National Laboratory)
+:*[http://webcast.berkeley.edu/event_details.php?webcastid=23001 Individual US Libraries and SCOAP3] - Part 2 - Kimberly Douglas (Caltech)
+:* [http://webcast.berkeley.edu/event_details.php?webcastid=23002 OA Synergies: Repositories for High Energy Physics] - Travis Brooks (Stanford Linear Accelerator Center)
+
+===2007===
+* [http://www.plos.org/oa/plosav.html Audio and Video Presentations on Open Access by PLoS Staff and PLoS Board Members]
+
+* [http://www.biomedcentral.com/info/about/oacolloquium BioMed Central open access colloqium]. The Royal College of Physicians, Regent's Park, London NW1 4LE, UK, Thursday 8th February, 2007
+
+* [http://gslis.simmons.edu/podcast/index.php?id=28 PLG Skillshare: Student Scholarship in the Open Access Age]. 28 minutes podcast.
+
+* [http://www.arl.org/sparc/ SPARC] and [http://www.ala.org/ala/mgrps/divs/acrl/index.cfm ACRL] have released [http://www.arl.org/sparc/meetings/ala07/ podcast and text interviews] with three OA publishers --from [http://www.plos.org/ PLoS], [http://www.biomedcentral.com/ BMC], and [http://www.hindawi.com/ Hindawi]-- talking about business-level details of their operations, and a [http://www.arl.org/sparc/meetings/ala07/matrixhtml.shtml comparison] of their businesses by Alma Swan
+
+===2006===
+* [http://lawlib.lclark.edu/podcast/ Open Access Publishing And The Future Of Legal Scholarship]. OA Law symposium. Portland, Oregon, March 10, 2006
+
+*  [http://2006.sxsw.com/interactive/ SXSW Interactive], March 10-14, 2006. A [http://server1.sxsw.com/2006/coverage/SXSW06.INT.20060314.OpenScience.mp3 podcast] from the Open Science panel
+
+==By speaker==
+===2012===
+
+* Joseph, Heather. [http://sagebase.org/WP/pod/2012/05/02/joseph/ Congress unplugged! Set the default to open]. May2. 2012. 
+
+* Lessig, Lawrence. [http://blog.ouseful.info/2012/01/29/lessig-on-the-lobbiest-threat-to-open-access/ The Lobbyist Threat to Open Access…]. 29 January, 2012. 4 minutes podcast.
+
+* Malamud, Carl. [http://www.onthemedia.org/blogs/on-the-media/2012/apr/13/carl-malamuds-box-goodies/ Making laws more public]. April 13, 2012. 7 minutes podcast.
+
+* Shockey, Nick. [http://jeps.efpsa.org/blog/2012/05/01/podcast-with-nick-shockey-open-access-and-psychology-students/ Open access and psychology students]. May 1, 2012. 17 minutes podcast.
+
+* Smith, Stephen. [http://minnesota.publicradio.org/display/web/2012/04/23/university-open-source-textbooks/ U of M opens up to open source textbooks]. April 23, 2012. 4 minutes podcast.
+
+* Taylor, Mike. [http://psionebook.org/wp/chapters-2/videos-webcasts-and-podcasts/svpow-com Open access journal movement]. 18 minutes podcast.
+
+===2011===
+* Carter, Craig. [http://libraries.mit.edu/sites/news/podcast-craig-carter/2744/ MIT faculty open access policy]. February 1st, 2011, 6 minutes podcast.
+
+* Kantel, Jorg. [http://www.dradio.de/dkultur/sendungen/politischesfeuilleton/1450138/ Wissenschaftliche Erkenntnisse müssen im Internet frei verfügbar sein!]. May 5, 2011, 4 minutes podcast.
+
+* Malenfant, Kara. [http://www.educause.edu/blog/gbayne/EDUCAUSENow361ACRLsKaraMalenfa/223338 Shifting Perspectives in Scholarly Communications]. February 10, 2011, 8 minutes podcast.
+
+* Sammer, Sylvia. [http://oe1.orf.at/programm/274264 Freier Zugang zu Forschungsergebnissen Open Access in der Wissenschaft]. May 11, 2011, 17 minutes podcast.
+
+* Siemens, George. [http://chronicle.com/blogs/techtherapy/2011/10/06/episode-88-why-universities-should-experiment-with-massive-open-courses/?sid=at&utm_source=at&utm_medium=en Why Universities Should Experiment With ‘Massive Open Courses’]. 6 October, 2011, 21 minutes podcast. 
+
+* Yakowitz, Jane. [http://techliberation.com/2011/04/26/jane-yakowitz-on-tragedy-of-the-data-commons/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+techliberation+(Technology+Liberation+Front) Tragedy on the data commons]. April 26, 2011.
+
+===2010===
+
+* Berners-Lee, Tim, Sir. [http://www.federalnewsradio.com/index.php?nid=150&sid=1983872 Web inventor discusses importance of open data]. June 18, 2010, 38 minutes podcast. 
+
+* Brooks, Anthony. [http://www.npr.org/templates/story/story.php?storyId=128775487 A novel approach: free books for donations]. July 27, 2010, 4 minutes podcast.
+
+* Jackson, Baird Jason. An [http://savageminds.org/2010/09/08/savage-minds-the-podcast/ podcast] on the [http://www.openfolklore.org/ Open Folklore Project], by Alex "Rex" Golub at [http://savageminds.org/ Savage Minds]. September 8, 2010, 43 minutes podcast.
+
+* Jacobs, Neil and Alma Swan. [http://www.jisc.ac.uk/news/stories/2010/02/podcast99openaccesspolicy.aspx How to build a business case for an Open Access Policy], from [http://www.jisc.ac.uk/ JISC]. February 2010, 13 minutes podcast.
+
+* Kaiser, Jocylyn. An [http://www.sciencemag.org/ Science Magazine] interview by Robert Frederick, [http://podcasts.aaas.org/science_podcast/SciencePodcast_100820.mp3 podcast] and [http://www.sciencemag.org/cgi/data/329/5994/972-b/DC1/1 transcript]. 45 minutes podcast, the interview starts on the 23:21.
+
+* Kriegsman, Sue. Open Access: A platform to share, an interview by Gerry Bayne,  [http://www.educause.edu/blog/gbayne/CNIPodcastSueKriegsmanonOpenAc/203209 podcast] and [http://www.educause.edu/er/Kriegsman transcript]. July/August 2010, 7 minutes podcast.
+
+*  Kriegsman Sue (Program Manager for the Office for Scholarly Communication at Harvard University Library). [http://www.educause.edu/blog/gbayne/CNIPodcastSueKriegsmanonOpenAc/203209 Sue Kriegsman on Open Access Policies at Harvard], a [http://www.cni.org/ CNI] podcast. April 16, 2010, 8 minutes podcast.
+
+* Lynch, Clifford (Executive Director), Lippincott, Joan (Associate Director). [http://conversations.cni.org/ Recap of the JISC/CNI Edinburgh conference]. July 15, 2010, 67 minutes podcast.
+
+* Lynch, Clifford. [http://conversations.cni.org/2010/05/28/may-2010/ Podcast] discussion topics include computer forensics and cultural heritage, as well as a symposium at the University of North Texas dealing with a campus policy on open access, from the [http://news.cni.org/ CNI]. May 27, 2010, 62 minutes podcast.
+
+* Malamud, Carl. The public access Crusade, an interview by Brooke Gladstone [http://www.onthemedia.org/episodes/2010/07/23/segments/157429#segment157429 podcast] and [http://www.onthemedia.org/transcripts/2010/07/23/03 transcript]. July 23, 2010, 8 minutes podcast.
+
+* McGuire, Hugh (Founder of Librivox.org), [http://blog.okfn.org/2010/10/07/interview-with-hugh-mcguire-founder-of-librivoxorg/ interview]. October 7, 2010. 
+
+* McLaughlin, Kristy. [http://www.jisc.ac.uk/news/stories/2010/07/podcast109digitaleconomyact.aspx Digital Economy Act advice for universities and colleges], an interview by Nicola Yeeles. July 31, 2010, 8 minutes podcast.
+
+* Mietsen, Daniel. [http://friendfeed.com/science-2-0/ac34d86c/open-science-goes-german-radio-22-mai-2010 Wissenschaft 2.0: Das Netz macht die Wissenschaft transparenter]. May 10, 2010, 56 minutes podcast.
+
+* Owen, Sue and Horn, Anne 2010, [http://www.deakin.edu.au/dro/view/DU:30030956 Open Access : How Open ? How Accessible?]. Symposium, Deakin University, Burwood, Vic., 21st October, 2010, Burwood, Vic., Deakin University Library. October 21, 2010120 minutes audio.
+
+* Pinter, Frances. [http://itc.conversationsnetwork.org/shows/detail4754.html Rethinking The Role and Funding of Academic Book Publishing]. February, 2010, 24 minutes audio.
+
+* Smith, Richard (former BMJ editor). [http://ugp.lumosproject.com/node/24 An interview with Richard Smith], by [http://ugp.lumosproject.com/ UGP]. September 30, 2010.
+
+* Stoden, Victoria. [http://www.ischool.berkeley.edu/newsandevents/events/20100505deanslec The digitization of science and the degradation of the scientific method]. May 5, 2010, 83 minutes podcast.
+
+* Suber, Peter. [http://gslis.simmons.edu/podcast/index.php?id=174 Q&A on Open Access to Research with Peter Suber], event took place on October 20, 2010, at [http://www.simmons.edu/gslis GSLIS], [http://www.simmons.edu Simmons College]. October 31st, 2010.  50 minutes audio.
+
+* Swan, Alma and Jacobs Neil. [http://www.jisc.ac.uk/news/stories/2010/02/podcast99openaccesspolicy.aspx How to build a business case for an Open Access Policy], from [http://www.jisc.ac.uk/ JISC]. February 2010, 13 minutes podcast.
+
+===2009===
+* Belliston, Jeff. [http://cdn1.libsyn.com/wakingtiger/AcademicEvolution-004.mp3?nvb=20090209201540&nva=20090210202540&t=02b76529bec84763e1453  Podcast #004: Open Access and the Institutional Repository]. Academic Evolution, February 7, 2009. 36 minutes podcast.
+
+* [http://history.fas.harvard.edu/people/faculty/darnton.php Darnton, Robert]. [http://www.jisc.ac.uk/media/avfiles/news/interviews/podcast91robertdarnton.mp3 Harvard's Open Access Mandates], by [http://www.jisc.ac.uk/ JISC], October 28, 2009. 24 minutes podcast
+
+* Prosser, David. [http://scholarship20.blogspot.com/2009/09/open-access-and-future-of-scholarly.html Open Access and the future of scholarly communication]. [http://scholarship20.blogspot.com/ Scholarship 2.0: An idea whose time has come], August 14, 2009. An hour podcast
+
+* Swan, Alma. [http://blogs.talis.com/xiphos/2009/06/17/alma-swan-talks-with-talis-about-the-open-access-movement/ Alma Swan talks with Talis about the Open Access movement]. June 19, 2009. 36 minutes podcast
+
+* Wilbanks, John. [http://cloudofdata.com/2009/06/john-wilbanks-talks-about-creative-commons-data-science-and-more/ Creative Commons, Data, Science and more]. June 1, 2009. 48 minutes podcast
+
+===2008===
+* Baker, Gavin, [http://gslis.simmons.edu/podcasts/index.php?id=76 The Right to Research: Student involvement in open access to scholarly communication] 53 minutes podcast
+
+* Brewster Kahle. [http://gslis.simmons.edu/podcasts/index.php?id=80 Towards Universal Access to All Knowledge]. 74 minutes podcast
+
+* Chanson, Hubert, [http://dspace.anu.edu.au/handle/1885/46795 Some Experience with Digital Publishing, Open Access Repository, Research Impact and Quality]
+
+* Clifford, Gary, [http://news-libraries.mit.edu/blog/podcast-clifford/1187/ Open Publication Models that Support Authors and Readers]. 18 minutes podcast
+
+* Fitzgerald, Anne and Scott Kiel-Chisholm, [http://dspace.anu.edu.au/handle/1885/46794 Managing copyright for open access]
+
+* Frost, Ray, [http://dspace.anu.edu.au/handle/1885/46796 The Open Access Repository - a Researcher's Tool]
+
+* Houghton, John, [http://www.jisc.ac.uk/Home/news/stories/2008/08/podcast55johnhoughton.aspx Uncovering the social and economic benefits of open access]. 28 minutes podcast
+
+* Kingsley, Danny, [http://dspace.anu.edu.au/handle/1885/46793 The Institutional/Disciplinary Divide, a Barrier to Open Access]
+
+* Law, Derek, and Bora Zivkovic, [http://fest2008.formicablu.it/index.php?option=com_content&task=view&id=82&Itemid=31 Interview on Open Access]. The podcast is in Italian, but the interview is in English and it starts at the 22:07 minute point.
+
+* Miller, Paul, [http://blogs.talis.com/xiphos/2008/09/06/talis-talks-with-herbert-van-de-sompel-about-sfx-oai-and-repositories/ Open Archives Initiative and repositories]
+
+* Morrison, Heather, [http://solr.bccampus.ca/bcc/items/6d02ce0c-9294-bd4d-ca64-b4f58f5d0ea4/1/?backto=close Why I am an open access  advocate]. 6 minutes podcast
+
+* Ober, John, and Douglas Kim, current and incoming co-chairs of ACRL's Scholarly Communications Committee. [http://www.acrl.ala.org/acrlinsider/2008/06/18/acrl-podcast-support-scoap-3-publishing-experiment/ ACRL Podcast: Support SCOAP 3 Publishing Experiment]. 16 minutes podcast
+
+* Prosser, David, [http://www.jisc.ac.uk/Home/news/stories/2008/02/podcast29davidprosser.aspx The open access argument is won]. 12 minutes podcast.
+
+* Schirmbacher, Peter, [http://www.breitband-online.de/index.php?id=home&no_cache=1&thema_id=263&run_mode=thema Wissenschaftliches Publizieren zwischen Tradition und Open Access]
+
+* Schirmbacher, Peter, [http://www.breitband-online.de/index.php?id=home&no_cache=1&thema_id=265&run_mode=thema Würde Einstein seine Aufsätze frei im Internet publizieren?].  A five-part podcast on OA, based on a discussion with Peter Schirmbacher
+
+* Suber, Peter, interview on [http://www.cbc.ca/searchengine/index.html?copy-index Search Engine], on Canada's [http://www.cbc.ca/listen/index.html CBC Radio one], on [http://podcast.cbc.ca/mp3/searchengine_20080529_6000.mp3 access to research literature], May 29, 2008.  About 7 minutes, starting at minute 13:30.
+
+===2007===
+* Biello, David, talks about [http://podcast.sciam.com/weekly/sa_podcast_070131.mp3 OA and the Association of American Publishers campaign] on a January 31 podcast from Scientific American. 25 minutes podcast.
+
+* Burnhill, Peter, director of EDINA talks about the [http://www.jisc.ac.uk/media/avfiles/news/interviews/podcast04peterburnhill.mp3 Depot], a national repository. 6 minutes podcast.
+
+* Hagemann, Melissa, from the [http://www.soros.org/ Open Society Institute] is being interviewed by Sundar Raman and talks about the [http://www.kruufm.com/node/412 history of open access]. 60 minutes podcast.
+
+* Kingsley, Danny, [http://dspace.anu.edu.au/handle/1885/45159 Open access and digital repositories]
+
+* McGregor, Andy, [http://www.jisc.ac.uk/news/stories/2007/10/podcast16andrewmcgregor.aspx Promoting open access - how JISC is supporting the development of repositories]. 10 minutes podcast.
+
+* Murray-Rust, Peter, from [http://www.talis.com/ Talis] talks about [http://talis-podcasts.s3.amazonaws.com/twt20070531-Peter_MurrayRust.mp3 open access and open data]. 70 minutes podcast.
+
+* Papin, Ramcharan Jennifer, from the University of West Indies is being interviewed by Sundar Raman on the subject [http://www.kruufm.com/node/280 "Are the problems stated by the Open Access movement "real", or just marketing?"]. 60 minutes podcast.
+
+* Steel, Graham, [http://mcblawg.blogspot.com/2008/07/interview-graham-steel.html A discussion about open collaborations/free culture, with the main focus throughout being OA related], a 45-minute interview by Sundar Raman at KRUU FM, taped October 12, 2007.
+
+* Suber, Peter, [http://www.kruufm.com/open-views-peter-suber-openaccess The historical background for Open Access, the current state of OA around the world, and the challenges posed by traditional publishing companies], a 60-minute interview by Sundar Raman at KRUU FM, taped October 12, 2007.
+
+* Von Hippel, Eric, [http://news-libraries.mit.edu/blog/podcast-professor/738/ Openness, innovation and scholarly publishing]. 8 minutes podcast.
+
+* Willinsky, John, [http://blogs.library.ualberta.ca/libnews/?p=521 Open Access: The Sea Change in Scholarly Publishing]. 63 minutes podcast.
+
+* Yamey, Gavin, [http://blogs.law.harvard.edu/mediaberkman/2007/03/17/opening-up-to-open-access-part-one-2/ Opening up to open access]: Part 1. 77 minutes podcast.
+
+===2006===
+* Guhlin, Miguel, a discussion about the [http://www.archive.org/details/openaccess_mguhlin Open Access Publications and Peer-Reviewed Journals/Publications]. 20 minutes podcast.
+
+* Joseph, Heather, Executive Director of [http://www.arl.org/sparc/ SPARC] in this [http://connect.educause.edu/files/active/0/HEATHER_JOSEPH_CNI.mp3 podcast] talks about the activities of SPARC, [http://www.taxpayeraccess.org/The Alliance for Taxpayer Access], and open access. 22 minutes podcast.
+
+* Miles, Jim, [http://cto.libsyn.com/index.php?post_id=98289 Redefining Open Access for Legal Information]. Paper presented at the [http://www.ffos.hr/lida/ 2006 Libraries in the Digital Age] (LIDA) Conference (Dubrovnik, June 6, 2005). 27 minutes podcast.
+
+* Miller, Paul, [http://blogs.talis.com/panlibus/archives/2006/12/open_data_is_no.php Open Data is not the point'? Oh yes it is]. 57 minutes podcast.
+
+* Salo, Dorothea, [http://hdl.handle.net/1920/818 Open Access for Teachers] (originally licensed BY-NC-ND, but author prefers CC-BY). 21 minutes podcast.
+
+* Suber, Peter, [http://akamai.infoworld.com/weblog/udell/gems/ju_suber.mp3 Interview on open access] by Jon Udell for ''Infoworld'', 41 minuteus, August 18, 2006.
+
+* Willinsky, John, [http://people.ok.ubc.ca/ctl/Willinsky%20.mp3 Learning Free of Boundaries] Okanagan, British Columbia, May 405, 2006
+
+===2005===
+* Smith, MacKenzie, Associate Director for Technology at the MIT Libraries and the [http://libraries.mit.edu/dspace-mit/ DSpace] Project Director talks about the [http://connect.educause.edu/files/active/0/CNI_MacKenzie_Smith_F2005.mp3 DSpace project]. 26 minutes podcast.
