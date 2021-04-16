@@ -1,0 +1,121 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* We're not ready to list individual institutions and describe in what sense they support OA. Instead, these are clusters of institutions which support OA in certain specific ways. 
+
+* Related lists in OAD:  [[Advocacy organizations for OA]].
+
+[[Category:Lists about institutions]] [[Category:Lists about policies]]
+
+----
+{| align="right"
+  | __TOC__
+  |}
+
+== C ==
+
+* Coalition of Open Education in Poland [http://koed.org.pl/ KOED].
+* Colleges and universities with presidents or provosts who support the [http://www.taxpayeraccess.org/frpaa/ Federal Research Public Access Act (FRPAA)]. 
+** [http://www.arl.org/sparc/advocacy/frpaa/institutions_2006.shtml Those] supporting the 2006 version of FRPAA.
+** [http://www.arl.org/sparc/advocacy/frpaa/institutions.html Those] supporting the 2009 version of FRPAA.
+
+* [http://www.opencontentalliance.org/contributors.html Contributors] to the [http://www.opencontentalliance.org/index.html Open Content Alliance]. 
+
+== D ==
+
+* [http://www.duraspace.org/ DuraSpace]
+
+== E ==
+
+* [http://www.eifl.net/cps/sections/services/eifl-oa/oa-allies-partners eIFL-OA Allies and Partners].
+
+== F ==
+
+* [https://www.springernature.com/gp/open-research/funding Foundations willing to pay processing fees charged by OA journals]
+
+== G == 
+
+* [http://www.earlham.edu/~peters/fos/2009/03/10-major-german-science-organizations.html German science organizations] who issued a  [http://www.helmholtz.de/aktuelles/pressemitteilungen/artikel/detail/gemeinsame_erklaerung_der_wissenschaftsorganisationen/ joint statement] in support of OA and against the objections and misunderstandings of the [http://www.textkritik.de/urheberrecht/ Heidelberg Appeal] (March 2009).
+
+== I == 
+
+* [http://www.biomedcentral.com/inst/ Institutional members] of [http://www.biomedcentral.com/ BioMed Central] 
+
+* [http://communia-project.eu/members Institutional members] of [http://communia-project.eu/ Communia].
+
+* [http://www.hifa2015.org/support/ Institutional members] of [http://www.hifa2015.org/ Healthcare Information for All by 2015] (HIFA2015).
+
+* [http://www.plos.org/support/instmembers.html Institutional members] of [http://www.plos.org/index.php Public Library of Science]
+
+* [http://www.mdpi.com/about/ioap Institutional Open Access Program] of [http://www.mdpi.com/ MDPI (Multidisciplinary Digital Publishing Institute)]
+
+* Institutional [http://www.oacompact.org/signatories/ signatories] and [http://www.oacompact.org/supporters/ supporters] of the [http://www.oacompact.org/ Compact for Open-Access Publishing Equity] (COPE).
+
+* [http://www.earlham.edu/~peters/fos/bethesda.htm#participants Institutional participants] in the [http://www.earlham.edu/~peters/fos/bethesda.htm Bethesda Statement on Open Access Publishing] 
+
+* [http://www.alouettecanada.ca/supporters-e.php?support=institution Institutional signatories] of the [http://www.alouettecanada.ca/ AlouetteCanada Declaration].
+
+* [http://oa.mpg.de/openaccess-berlin/signatories.html Institutional signatories] of the [http://oa.mpg.de/openaccess-berlin/berlindeclaration.html Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities]
+
+* [http://www.soros.org/openaccess/view.cfm Institutional signatories] of the [http://www.soros.org/openaccess/ Budapest Open Access Initiative] 
+
+* [http://www.capetowndeclaration.org/list_signatures?indorg=org Institutional signatories] of the [http://www.capetowndeclaration.org/ Cape Town Declaration]
+
+* [http://www.oacompact.org/signatories/ Institutional signatories] of the [http://www.oacompact.org/ Compact for Open-Access Publishing Equity]
+
+* [http://www.eprints.org/openaccess/policysignup/ Institutional signatories] of the [http://www.eprints.org/openaccess/policysignup/sign.php Declaration of Institutional Commitment] to implement open-access policies on campus. 
+
+* [http://www.ec-petition.eu/index.php?p=signatories&show_institute=1 Institutional signatories] of the European [http://www.ec-petition.eu/ Petition for guaranteed public access to publicly-funded research results].
+
+* [http://www.urheberrechtsbuendnis.de/unterzeichner.html.en Institutional signatories] of the [http://www.urheberrechtsbuendnis.de/index.html.en Göttingen Declaration on Copyright for Education and Research].
+
+* [http://www.publicdomainmanifesto.org/node/8/signatures Institutional signatories] of the [http://www.publicdomainmanifesto.org/node/1 Public Domain Manifesto].
+
+== O == 
+
+* [http://www.righttoresearch.org/about/members/index.shtml Organizational members] of [http://www.righttoresearch.org/index.shtml The Right to Research Coalition].
+
+* [http://www.righttoresearch.org/about/statement/index.shtml Organizations signing the Student Statement on The Right to Research].
+
+* [http://www.taxpayeraccess.org/issues/frpaa/frpaa_supporters/index.shtml Organizations] supporting the [http://www.taxpayeraccess.org/frpaa/ Federal Research Public Access Act (FRPAA)]. 
+<!-- here linking to the ATA list; commented out while the list is still under construction
+* [http://www.taxpayeraccess.org/issues/nih/nih_supporters/index.shtml Organizations] that support the US [http://publicaccess.nih.gov/ National Institutes of Health (NIH) public access policy].  -->
+
+== M == 
+
+* [http://www.taxpayeraccess.org/member.html Members] of the [http://www.taxpayeraccess.org/ Alliance for Taxpayer Access] (ATA). 
+
+* [http://www.arl.org/sparc/about/COAPI/index.shtml Members] of the Coalition of Open Access Policy Institutions (COAPI).
+
+* [http://www.doaj.org/doaj?func=loadTempl&templ=members Members] of the [http://www.doaj.org/ Directory of Open Access Journals] (DOAJ).
+
+* Members of the [http://www.dspace.org/index.php?option=com_content&task=blogcategory&id=30&Itemid=55 DSpace Federation].
+
+* Members of [http://www.openscholarship.org/ Enabling Open Scholarship] (EOS).
+
+* [http://www.informationaccess.org/OrgBios.html Members] of the [http://www.informationaccess.org/ Information Access Alliance] 
+
+* [http://www.arl.org/sparc/core/index.asp?page=f50 Members of the International Scholarly Communications Alliance] 
+
+* Members of the [http://sites.google.com/site/mapaindiaorg/Home Medicinal and Aromatic Plants Association of India].
+
+* [http://www.openbookalliance.org/members/ Members] of the [http://www.openbookalliance.org/ Open Book Alliance].
+
+* [http://worldwidescience.org/alliancemembers.html Members] of the [http://worldwidescience.org WorldWideScience Alliance].
+
+== N == 
+
+* [http://www.perpusnas.go.id National Library of Indonesia] and the [http://neliti.com Neliti initiative]
+
+== P ==
+
+* [http://www.ciard.net/partners-browse Partners] of the [http://www.ciard.net/home CIARD] (Coherence in Information for Agricultural Research for Development) initiative.
+
+* [http://www.driver-repository.eu/Partners.html Partners] of the [http://www.driver-repository.eu/ DRIVER] (Digital Repository Infrastructure Vision for European Research) project.
+
+* [http://www.hathitrust.org/community Partners] of the [http://www.hathitrust.org/ HathiTrust].
+
+* [http://scoap3.org/whoisscoap3.html Partners] of the [http://scoap3.org SCOAP3 consortium]
+
+== U == 
+
+* University signatories to the [http://www.earlham.edu/%7Epeters/fos/Institutional%20Self-Archiving%20Policy%20Registry Institutional Self-Archiving Policy Registry]
