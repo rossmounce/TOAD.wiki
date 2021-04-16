@@ -1,0 +1,158 @@
+[[File:oad2.jpeg|60px]] This list is part of the [[Main Page | Open Access Directory]]. 
+
+----
+{| align="right"
+  | __TOC__
+  |}
+
+* This is a list of acronyms commonly used in discussing open access.  
+
+* It's enough to supply the phrases for which the acronyms stand, without further definition.  You may include a short annotation if there is no link available.
+
+== A ==
+* '''ALM'''. [http://article-level-metrics.plos.org Article Level Metrics]. 
+
+* '''APC'''.  Article processing charge (or author processing charge, if it is not connected to an article).  Also called a "publication fee" (with no acronym).
+
+* '''ATA'''.  [http://www.taxpayeraccess.org Alliance for Taxpayer Access].
+
+== B ==
+
+* '''BBB'''.  [http://www.soros.org/openaccess/ Budapest] [http://www.earlham.edu/~peters/fos/bethesda.htm Bethesda] [http://openaccess.mpg.de/Berlin-Declaration Berlin].  The three major public statements defining OA.
+
+* '''BOAI'''. [http://www.soros.org/openaccess/ Budapest Open Access Initiative].
+
+* '''BPC'''. Book processing charge. By analogy to APC (article processing charge), above.
+
+== C ==
+
+* '''CC'''.  [http://creativecommons.org/ Creative Commons].  And so on for the various [http://creativecommons.org/about/licenses/meet-the-licenses CC licenses], such as '''CC-BY''' for "by" or attribution; '''CC-NC''' for no commercial use; '''CC-ND''' for no derivative works; '''CC-SA''' for share-alike; and some combinations like '''CC-BY-NC-ND''' and '''CC-BY-NC-SA'''.
+
+* '''COPE'''. [http://www.oacompact.org/ Compact for Open-Access Publishing Equity].
+
+== D ==
+
+* '''DMP'''. [http://en.wikipedia.org/wiki/Data_management_plan Data management plan].
+
+* '''DOAJ'''.  [http://www.doaj.org/ Directory of Open Access Journals].
+
+* '''DPLA'''.  [http://cyber.law.harvard.edu/research/dpla/ Digital Public Library of America].
+
+== E ==
+
+* '''EOS'''.  Enabling Open Scholarship.  (''Eos'' is also the Greek word for ''dawn'' or ''sunrise''.)
+
+* '''ESOC'''.  [https://ec.europa.eu/research/openscience/index.cfm?pg=open-science-cloud European Open Science Cloud].
+
+* '''ETD'''.  Electronic theses and dissertations.
+
+== F ==
+
+* '''FAIR'''. Findable, Accessible, Interoperable, Re-usable. See the [http://dx.doi.org/10.1038/sdata.2016.18 FAIR Principles] (March 2016).
+<!-- also http://www.nature.com/articles/sdata201618 -->
+
+* '''FASTR'''. [http://cyber.law.harvard.edu/hoap/Notes_on_the_Fair_Access_to_Science_and_Technology_Research_Act Fair Access to Science and Technology Research Act].
+
+* '''FLOSS'''.  Free/libre and open source software.  Sometimes '''FOSS'''.
+
+* '''FRPAA'''.  [http://cyber.law.harvard.edu/hoap/Notes_on_the_Federal_Research_Public_Access_Act Federal Research Public Access Act].
+
+== G ==
+
+* '''GOAL'''. [http://mailman.ecs.soton.ac.uk/mailman/listinfo/goal Global Open Access List].
+
+== H ==
+
+* '''HOAP'''. [http://cyber.law.harvard.edu/hoap Harvard Open Access Project].
+
+== I ==
+
+* '''IP'''.  Intellectual property.  Also '''IPR''', intellectual property rights.
+
+* '''IPOA'''. [http://www.open-access.net Informationsplattform open-access.net].
+
+* '''IR'''.  [http://en.wikipedia.org/wiki/Institutional_repository Institutional repository].
+
+== J ==
+
+* '''JIF'''. [http://en.wikipedia.org/wiki/Impact_factor Journal Impact Factor]. Sometimes, '''IF''' (Impact Factor).
+
+* '''JISC'''. [http://jisc.ac.uk/ Joint Information Systems Committee].
+
+== N ==
+
+* '''NITRC'''. [http://www.nitrc.org/ Neuroimaging Informatics Tools and Resources Clearinghouse].
+
+== O ==
+
+* '''OA'''.  Open access.
+
+* '''OAD'''. (1) [[Main Page | Open Access Directory]], (2) [http://openacessday.org Open Access Day].
+
+* '''OAI'''.  [http://www.openarchives.org/ Open Archives Initiative].
+
+* '''OAI-PMH'''.  [http://www.openarchives.org/OAI/openarchivesprotocol.html Open Archives Initiative Protocol for Metadata Harvesting].
+
+* '''OAJ'''.  Open access journal.
+
+* '''OAN'''.  (1) [http://www.earlham.edu/~peters/fos/fosblog.html Open Access News], (2) [http://openaccessnetwork.org/ Open Access Network].
+
+* '''OASIS'''.  [http://www.openoasis.org/ Open Access Scholarly Information Sourcebook].
+
+* '''OASPA'''.  [https://oaspa.org Open Access Scholarly Publishers Association].
+
+* '''OATP'''.  [http://cyber.law.harvard.edu/hoap/Open_Access_Tracking_Project Open Access Tracking Project].
+
+* '''OAW'''.  [[Events celebrating Open Access Week | Open Access Week]].
+
+* '''OCW'''. Open CourseWare.
+
+* '''OER'''.  Open educational resource(s).
+
+* '''OLH'''. [http://www.openlibhums.org/ Open Library of Humanities]
+
+* '''OpenDOAR'''.  [http://www.opendoar.org/ Directory of Open Access Repositories].
+
+== P ==
+
+* '''PD'''.  [http://en.wikipedia.org/wiki/Public_domain Public domain].
+
+* '''PLOS'''. [https://www.plos.org/ Public Library of Science].
+
+* '''PMC'''. [http://www.ncbi.nlm.nih.gov/pmc/ PubMed Central]. Not to be confused with its cousin, [http://www.ncbi.nlm.nih.gov/pubmed PubMed].
+
+* '''POD'''.  [http://en.wikipedia.org/wiki/Print_on_demand Print on demand].
+
+* '''PSI'''.  Public sector information.
+
+== R ==
+
+* '''RCUK'''. [http://www.rcuk.ac.uk/ Research Councils UK].
+
+* '''ROAR'''.  [http://archives.eprints.org/ Registry of Open Access Repositories].
+
+* '''ROARMAP'''.  [http://www.eprints.org/openaccess/policysignup/ Registry of Open Access Repository Material Archiving Policies].
+
+* '''RoMEO'''.  [http://www.sherpa.ac.uk/romeo.php Rights MEtadata for Open archiving].
+
+== S ==
+
+* '''SCOAP3'''. [http://scoap3.org Sponsoring Consortium for Open Access Publishing in Particle Physics].
+
+* '''SHERPA'''.  [http://www.sherpa.ac.uk/ Securing a Hybrid Environment for Research Preservation and Access].
+
+* '''SOAF'''.  [http://www.arl.org/sparc/publications/soan#forum SPARC Open Access Forum].
+
+* '''SOAN'''. [http://www.earlham.edu/~peters/fos/newsletter/archive.htm SPARC Open Access Newsletter].
+
+* '''STEM'''. Science, technology, engineering, and mathematics (as fields of study).
+
+* '''STM'''.  (1) Science, technology, and medicine (as fields of study); (2) [http://www.stm-assoc.org/index.php International Association of Scientific, Technical & Medical Publishers].
+
+* '''SPARC'''. [http://www.arl.org/sparc/ Scholarly Publishing and Academic Resources Coalition].  See also, [http://www.sparceurope.org/ SPARC Europe].
+
+* '''SSH'''.  Social sciences and humanities (as fields of study).  Sometimes '''HSS'''.
+
+== T ==
+
+* '''TA'''.  Toll access. Formerly the term most commonly used as the opposite of OA. Today it's largely superseded by ''paywalled''.
