@@ -1,0 +1,28 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+----
+{| align="right"
+  | __TOC__
+  |}
+
+* This is a list of OA projects in need of programming help and programmers willing to donate their time. 
+** It was [https://plus.google.com/u/0/+PeterSuber/posts/D4E8HoqVqaW inspired] by [https://unglue.it/ Unglue.it] and some student programmers at the [https://www.stevens.edu/ Stevens Institute of Technology] (October 2017).
+
+* If you're an OA project in need of programming help, include the name of the project, the URL if any, the name of a contact person, and his/her email address. 
+* If you're a programmer or programming team willing to donate time, include the name of a contact person and his/her email address. 
+** Attention CS professors: If you're willing to give academic credit to students who undertake this kind of work, please bring this page to their attention.
+
+* OAD will not actively match projects and programmers. Instead, we'll let everyone review what's on offer and contact promising leads on their own.
+
+* Related lists in OAD:  [[Volunteer_opportunities|Volunteer opportunities]].
+
+[[Category:Lists about software]] [[Category:Tools for OA]] [[Category:Working for OA]]
+
+= OA projects in need of programming help =
+
+* [https://cyber.harvard.edu/hoap/TagTeam TagTeam], an open-source tagging platform and feed aggregator
+<!-- added to this list March 6, 2018 -->
+
+= Programmers willing to donate their time =
+
+* [Just started, no listings yet.]
