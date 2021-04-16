@@ -1,0 +1,23 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* This is a list of formerly active OAD lists.  
+
+[[Category:Retired lists]]
+
+----
+{| align="right"
+  | __TOC__
+  |}
+
+
+* [[Calls for papers]] 
+
+* [[Calls for proposals]]
+
+* [[Events celebrating Open Access Week]] 
+
+* [[Jobs in open access]]
+
+* [[New to Open Access?]]
+
+* [[Open educational resources]]
