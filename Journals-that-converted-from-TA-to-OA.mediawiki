@@ -1,0 +1,646 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* This is a list of toll access (TA) journals that converted to OA.
+
+* In the annotation, please include the publisher, the date of conversion, and whether the journal converted to full or hybrid OA. 
+** If a TA journal launched a full-text OA edition, even while retaining the TA edition, please include it with an appropriate annotation.
+
+* Related lists in OAD:  (1) [[Journal declarations of independence]], (2) [[Journals that converted from OA to TA]].
+
+* For real-time updates, some not yet reflected here, follow the [http://tagteam.harvard.edu/hubs/oatp/tag/oa.conversions oa.conversions] tag of the [http://cyber.law.harvard.edu/hoap/Open_Access_Tracking_Project Open Access Tracking Project].
+
+* Wikidata identifier for this page: [https://www.wikidata.org/wiki/Q56229420 Q56229420].
+
+* Alphabetical by title.
+
+[[Category:Lists about journals]] [[Category:History of OA]]
+
+----
+
+{| align="right"
+  | __TOC__
+  |}
+
+==A==
+
+* [http://www.hindawi.com/journals/aaa/ Abstract and Applied Analysis]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February, 2006. As of 04/10/2012 the journal was still OA, publishing issues.
+
+* [https://pbsociety.org.pl/journals/index.php/aa/issue/view/337/ Acta Agrobotanica]. Published by the [http://pbsociety.org.pl/default/ Polish Botanical Society], it converted to OA around 1990. It has a free back archive through 1980. As of 06/01/2015, the journal was still OA, publishing issues. 
+
+*[http://www.medicaljournals.se/acta/ Acta Dermato-Venereologica]. Published by the Society for the Publication of Acta Dermato-Venereologica, it [http://www.medicaljournals.se/acta/content/?doi=10.2340/00015555-1004 converted] to OA in January, 2011. As of 04/04/2012 the journal was still OA, publishing issues.
+
+*[http://www.mittag-leffler.se/publications/acta-mathematica/ Acta Mathematica]. Published by [http://www.intlpress.com/ International Press] on behalf of [http://www.mittag-leffler.se Institute Mittag-Leffler], it converted to OA in January, 2017. Backfile starting 1882 is also OA. 
+
+* [http://informahealthcare.com/loi/ort Acta Orthopaedica].  Published by the [http://www.norf.org/ Nordic Orthopaedic Federation] and Taylor & Francis, it converted to OA in 2005.  As of 04/10/2012 the journal was still OA, publishing issues.  The full backfile from 1930 to the present is also OA.
+
+* [http://www.actavetscand.com/ Acta Veterinaria Scandinavica]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA on May, 2006. As of 04/10/2012 the journal was still OA, publishing issues.
+
+* [http://www.advancesindifferenceequations.com/ Advances in Difference Equations]. Published initially by [http://www.hindawi.com/ Hindawi Publishing] until March 2011 and now by [http://www.springeropen.com/ Springer Open], it converted to OA on February, 2006. As of 04/10/2012 the journal was still OA, publishing issues.
+
+*[http://www.ingentaconnect.com/content/brill/afdi African Diaspora]. Published by [http://www.brill.nl/ Brill] it [https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=LIS-E-RESOURCES;13ad4e5.1107 converted] to OA on January 2012. As of 04/10/2012 the journal was still OA, publishing issues.
+
+* [http://www.afrjpaedsurg.org/ African Journal of Paediatric Surgery]. Published by [http://www.medknow.com/ Medknow Publications], it converted to OA on July, 2008. As of 04/10/2012 the journal was still OA, publishing issues.
+
+* [http://www.africa-spectrum.org/ Africa Spectrum] Published jointly by the [http://www.giga-hamburg.de/english/index.php?file=iaa.html&folder=iaa/ Institute of African Affairs at the German Institute of Global and Area Studies GIGA] and the Swedish [http://www.dhf.uu.se/ Dag Hammarskjöld Foundation], it converted to OA in Summer 2009.  As of 04/10/2012 the journal was still OA, publishing issues.
+
+* [http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291474-9726/ Aging Cell]. Published by [http://www.wiley.com/ Wiley] on behalf of the [http://www.anatsoc.org.uk/ Anatomical Society], it formally converted to OA in 2013 but also lists 2012 as OA. As of 05/08/2015 the journal was still OA, publishing issues. It is Occasional issues from the backfile are available and listed as free.
+
+* [http://al-qantara.revistas.csic.es/index.php/al-qantara/index/ Al-Qantara]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA on 2006. As of 04/10/2012 the journal was still OA, publishing issues.
+
+* [http://www.aacijournal.com/ Allergy, Asthma & Clinical Immunology] of the [http://www.csaci.ca/ Canadian Society of Allergy and Clinical Immunology]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA on November, 2009. As of 04/10/2012 the journal was still OA, publishing issues.
+
+* [http://www.amjbot.org/ American Journal of Botany] of the [http://www.botany.org/ Botanical Society of America].
+
+* [http://www.ala.org/ala/alonline/index.cfm American Libraries]. Published by the [http://www.ala.org/ American Library Association].  It converted to OA on [http://www.earlham.edu/~peters/fos/2008/10/flagship-ala-journal-converts-to-oa.html October 14, 2008].
+
+*[http://publish.aps.org/ American Physical Society] (APS). On February 15, 2011, the APS [http://publish.aps.org/edannounce/CC-launch-press-release converted] most of their journals to be hybrid OA. As of 04/25/2012 the journals were still OA, publishing issues.
+
+* [http://www.avma.org/onlnews/javma/may08/080501f.asp American Veterinary Medical Association]. Published by the [http://www.avma.org/about_avma/whoweare/default.asp American Veterinary Medical Association] (AVMA), converted to OA on May, 2008. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [http://analescervantinos.revistas.csic.es/index.php/analescervantinos Anales Cervantinos]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA on 2006. As of 10/19/2008 the journal was still OA, publishing issues.
+
+* [http://rjb.revistas.csic.es/index.php/rjb Anales del Jardín Botánico de Madrid]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA on 2006. As of 10/19/2008 the journal was still OA, publishing issues.
+
+* [http://improbable.com/ Annals of Improbable Research]. Converted to OA on December, 2007. As of 09/15/2008 the journal was still OA, publishing issues.
+
+* [http://aoemj.biomedcentral.com/ Annals of Occupational and Environmental Medicine] Published by [https://www.biomedcentral.com/ BioMed Central].
+
+* [http://www.annualreviews.org/journal/publhealth Annual Review of Public Health] Published by [http://www.annualreviews.org/ Annual Reviews]. It [https://annualreviewsnews.org/2017/04/06/public-health-oa/ converted all current content] to OA in April, 2017 including all 37 back volumes from 1980 to 2016 and is seeking further funding to remain OA in the future.
+
+* [http://anthro-age.pitt.edu/ojs/index.php/anthro-age Anthropology and Aging] of the [https://anthropologyandgerontology.com/ Association for Anthropology & Gerontology (AAGE)].
+
+*[http://scholarworks.iu.edu/journals/index.php/aeer Anthropology of East Europe Review]. Published by [http://scholarworks.iu.edu/journals/ IUScholarWorks Journals], a joint project of [http://www.libraries.iub.edu/ Indiana University Bloomington Libraries] and [http://www.dlib.indiana.edu/ Indiana University Digital Library Program], it [http://h-net.msu.edu/cgi-bin/logbrowse.pl?trx=vx&list=h-sae&month=0912&week=a&msg=A4CmcfAlwAR4zeoc7roCbw&user=&pw= converted] to OA in December, 2009. As of 04/09/2012 the journal was still OA, publishing issues.
+
+* [http://www.dguf.de/index.php?id=37 Archäologische Informationen].[http://www.dguf.de/ Published by Deutschen Gesellschaft für Ur- und Frühgeschichte (DGUF)].
+
+* [http://estudiosamericanos.revistas.csic.es/index.php/estudiosamericanos Anuario de Estudios Americanos]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it  [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA on 2006. As of 10/19/2008 the journal was still OA, publishing issues.
+
+* [http://estudiosmedievales.revistas.csic.es/index.php/estudiosmedievales Anuario de Estudios Medievales]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA on 2006. As of 10/19/2008 the journal was still OA, publishing issues.
+
+* [http://anuariomusical.revistas.csic.es/index.php/anuariomusical Anuario Musical]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA on 2006. As of 10/19/2008 the journal was still OA, publishing issues.
+
+* [http://www.apla.ca/bulletin.cfm APLA Bulletin]. Published by the [http://www.apla.ca/about.cfm Atlantic Provinces Library Association], it converted to OA on June, 2007. As of 10/21/2008 the journal was still OA, publishing issues.
+
+* [http://cms.botany.org/home/publications/apps.html Applications in Plant Sciences] published by [www.bioone.org/ Botanical Society of America].
+
+* [http://arbor.revistas.csic.es/index.php/arbor Arbor]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA on 2006. As of 10/19/2008 the journal was still OA, publishing issues.
+
+* [http://aespa.revistas.csic.es/index.php/aespa Archivo Español de Arqueología]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA on 2006. As of 10/19/2008 the journal was still OA, publishing issues.
+
+* [http://archivoespañoldearte.revistas.csic.es/index.php/aea Archivo Español de Arte]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA on 2006. As of 10/19/2008 the journal was still OA, publishing issues.
+
+* [http://scholarworks.iu.edu/journals/index.php/artifact/index Artifact]. "Moderated" at the [http://www.dcdr.dk/uk Danish Centre for Design Research] and hosted at [http://iu.edu/ Indiana University], it was [http://scholarworks.iu.edu/journals/index.php/artifact/announcement launched] in December 2011. As of 3/19/12 the journal was still OA, publishing issues. 
+
+* [http://asclepio.revistas.csic.es/index.php/asclepio Asclepio]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/19/2008 the journal was still OA, publishing issues.
+
+*[http://www.atiqot.org.il/ Atiqot]. Published by the [http://www.antiquities.org.il/ Israel Antiquities Authority], it [http://web.resourceshelf.com/go/resourceblog/61695 converted] in October, 2010.  As of 04/04/2012 the journal was still OA, publishing issues.
+
+* [http://www.ascilite.org.au/ajet/ajet.html Australasian Journal of Educational Technology].  Published by the [http://www.ascilite.org.au/ Australasian Society for Computers in Learning in Tertiary Education] (ASCILITE).  It dropped its print edition in December 2007 and converted to OA with its August 2008 issue.  It explained the decision in this [http://www.ascilite.org.au/ajet/ajet24/editorial24-1.html editorial] from August 17, 2008.  As of 11/7/08 the journal is still OA, publishing issues.
+
+* [http://oezp.univie.ac.at/index.php/zfp Austrian Journal of Political Science]. Published by [https://www.uibk.ac.at/iup/ Innsbruck University Press]'
+
+==B==
+*[http://bibleandcriticaltheory.org/index.php/bct/index Bible and Critical Theory]. Sponsored by [http://www.criticaltheoryofreligion.org/ Critical Theory of Religion] and [http://www.sbl-site.org/ The Society of Biblical Literature]  and published by The Bible and Critical Theory Seminar it [http://stalinsmoustache.wordpress.com/2011/04/27/the-bible-and-critical-theory-resurrected/ converted] to OA in April, 2011. As of 04/12/2012 the journal was still OA, publishing issues.
+
+*[http://www.kitlv-journals.nl/index.php/btlv Bijdragen tot de Taal-, Land- en Volkenkunde]. Published by [http://www.uu.nl/university/library/EN/igitur/overview/Pages/default.aspx Igitur Publishing] of the [http://www.uu.nl/university/Library/EN/Pages/default.aspx Utrecht University Library], it [http://vedm.net/edm/archive_extended/index.jsp?l=LqEc converted] to OA in October, 2011. As of 04/04/2012 the journal was still OA, publishing issues.
+
+*[https://escholarship.org/uc/biogeographia Biogeographia]. First published by the [http://biogeografia.uniroma2.it Società Italiana di Biogeographia], it converted to OA in December 2016. As of 08/03/2018 the journal was still OA, publishing issues
+
+*[http://www.bioscirep.org/bsr/default.htm Bioscience Reports]. Published by the [http://www.biochemistry.org/ Biochemical Society], it [http://www.stm-publishing.com/bioscience-reports-to-convert-to-full-open-access/?goback=.gde_2367178_member_104355240 converted] to OA on April 2, 2012. As of 04/25/2012 the journal was still OA, publishing issues
+
+* [http://www.bmj.com/ BMJ] (former: the British Medical Journal).  Converted to OA on October, 2008. For details, see its [https://mx2.arl.org/Lists/SPARC-OAForum/Message/4634.html announcement].
+
+* [http://www.hindawi.com/journals/bvp/ Boundary Value Problems]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February 2006. As of 09/15/2008 the journal was still OA, publishing issues.
+
+* [http://www.bjhcim.co.uk/features/2008/809002.htm British Journal of Healthcare Computing & Information Management]. Published by [http://www.birchleyhallpress.com/about.htm Birchley Hall Press], it converted to OA on July, 2007. As of 09/15/2008 the journal was still OA, publishing issues.
+
+*[http://www.brookings.edu/economics/bpea.aspx Brookings Papers on Economic Activity]. Published by the [http://www.brookings.edu/ Brookings Institution], it [http://www.freakonomics.com/2011/03/22/economic-research-wants-to-be-free/ converted] to OA in March 2011. As of 04/16/2012 the journal was still OA, publishing issues.
+
+*[http://2dgf.dk/publikationer/bulletin/index.html Bulletin of the Geological Society of Denmark]. Published by the [http://2dgf.dk/dgf_uk/main.html Geological Society of Denmark], it [http://my.opera.com/nielsol/blog/2009/10/26/bulletin-of-the-geological-society-of-denmark-now-open-access converted] to OA in October, 2009. As of 04/09/2012 the journal was still OA, publishing issues.
+
+* [http://www.papyrology.org/Publications/BASP/BASPGen.htm Bulletin of the American Society of Papyrologists]. Published by the [http://www.papyrology.org/ American Society of Papyrologists], it converted to OA on May, 2007. As of 10/20/2008 the journal was still OA, publishing issues.
+
+==C==
+* [http://www.centrelink.org/Review.html CAC Review]. Published by the [http://www.centrelink.org/ Caribbean Amerindian Centrelink], has converted from an OA newsletter to an OA blog on December, 2007. As of 09/12/2008 the latest published issue was on August 2007.
+
+* [http://www.cjsonline.ca/ Canadian Journal of Sociology]. Converted to OA on January, 2008. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [https://www.cmaj.ca/ Canadian Medical Association Journal]. Announced conversion to OA on [http://cmajnews.com/2020/01/14/cmaj-drops-paywall/ January 14th, 2020].
+
+*[http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291349-7006/ Cancer Science]. Published by Wiley on behalf of the [http://www.jca.gr.jp/english/index.html/ Japanese Cancer Association], it converted to OA in 2005. As of 05/08/2015, the journal was still OA, publishing issues. The backfile is available as OA. In 2003, it changed names from the Japanese Journal of Cancer Research to Cancer Science.
+
+*[http://www.loc.gov/cds/PDFdownloads/csb/ Cataloging Service Bulletin]. Published by the [http://www.loc.gov/cds/ Library of Congress Cataloging Distribution Service] it [http://newsbreaks.infotoday.com/Digest/LC-Makes-Cataloging-Service-Bulletin-Free-Online-54905.asp converted] to OA in June, 2009. As of 04/09/2012 the journal was still OA, publishing issues.
+
+*[http://ejournals.bc.edu/ojs/index.php/catholic/index Catholic Education: A Journal of Inquiry and Practice], sponsored by the [http://ejournals.bc.edu/ojs/index.php/catholic/about/journalSponsorship Governing Board]. Published by the [http://ejournals.bc.edu/ Boston College University Libraries], it [http://www.bc.edu/publications/chronicle/TopstoriesNewFeatures/news/journal092310.html converted] to OA in September, 2010. As of 04/04/2012 the journal was still OA, publishing issues.
+
+*[http://pubs.rsc.org/en/Journals/JournalIssues/SC#!recentarticles&all/ Chemical Science].  Published by the [http://www.rsc.org/publishing/journals/sc/about.asp/ Royal Society of Chemistry], it converted to OA in 2011.  As of 06/26/2015, the journal was still OA, publishing issues.  
+
+*[http://iopscience.iop.org/journal/1674-1137/ Chinese Physics C]. Published  by [http://www.cps-net.org.cn/English.htm/ Chinese Physical Society] with the [http://english.ihep.cas.cn/ Institute of High Energy Physics, CAS], and the [http://english.imp.cas.cn/ Institute of Modern Physics, CAS]. It is hosted online by [http://iopscience.iop.org/ IOP Publishing].  Since 2014 the High-Energy Physics part of the journal is OA and funded by SCOAP<sup>3</sup>. 
+
+*[http://www.springer.com/new+%26+forthcoming+titles+(default)/journal/11434 Chinese Science Bulletin]. Published by [http://www.scichina.com/english/ Science China Press] and [http://www.springeropen.com/ Springer Open], it [http://www.eurekalert.org/pub_releases/2011-02/s-sji022211.php converted] to OA in 2011. As of 04/16/2012 the journal was still OA, publishing issues.
+
+*[http://chiromt.com/ Chiropractic & Manual Therapies]. Published by BioMed Central, it was [http://blogs.openaccesscentral.com/blogs/bmcblog/entry/chiropractic_manual_therapies_journal_relaunched relaunched] as an OA journal in January 14, 2011. It is noteworthy that the [http://www.chiropractic-ecu.org/default.asp European Chiropractors' Union] and [Chiropractic & Osteopathic College of Australasia http://www.coca.com.au/], the sponsoring societies of the journal, are covering the cost of article-processing charges through January 2013. As of 04/25/2012 the journal was still OA, publishing issues.
+
+*[http://www.clinicalepigeneticsjournal.com/ Clinical Epigenetics]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA in August 2011. As of 3/19/2012 the journal was still OA, publishing issues.
+
+*[http://www.clinicalproteomicsjournal.com/ Clinical Proteomics]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA in June 2011. As of 14/06/2011 the journal was still OA, publishing issues.
+
+*[http://collectaneabotanica.revistas.csic.es/index.php/collectaneabotanica Collectanea Botanica]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/19/2008 the journal was still OA, publishing issues.
+
+*[http://crl.acrl.org/  College & Research Libraries (C&RL)]. Published by the [http://www.ala.org/acrl/ Association of College and Research Libraries], it [http://www.ala.org/acrl/publications/oafaq converted] to OA in April 2011. As of 04/16/2012 the journal was still OA, publishing issues.
+
+*[http://www.hindawi.com/journals/cfg/ Comparative and Functional Genomics]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on April, 2006. As of 10/21/2008 the journal was still OA, publishing issues.
+
+*[https://www.concretesociety.co.za/publications/concretebeton Concrete Beton]. Published by the Concrete Society of Southern Africa NPC, it converted to OA in 2017.
+
+*[http://www.hindawi.com/journals/cin/ Computational Intelligence in Neuroscience]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on April, 2006. As of 10/21/2008 the journal was still OA, publishing issues.
+
+*[http://www.mitpressjournals.org/loi/coli?cookieSet=1 Computational Linguistics]. Published by the [http://mitpress.mit.edu/main/home/default.asp MIT Press], it will convert to OA on January, 2009. 
+
+* [http://www.connotations.uni-tuebingen.de/ Connotations]. Published by [https://en.wikipedia.org/wiki/Connotations_Society_for_Critical_Debate Connotations Society].
+
+*[http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291755-263X Conservation Letters]. Published by [http://www.wiley.com/ Wiley] on behalf of the [http://conservationbiology.org/ Society for Conservation Biology], it converted to full OA as of January 2015. As of 05/08/2015, the journal is still OA, publishing issues. Some of the backfiles are also OA.
+* [http://estudiosgallegos.revistas.csic.es/index.php/estudiosgallegos Cuadernos de Estudios Gallegos]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/19/2008 the journal was still OA, publishing issues.
+
+*[http://culanth.org Cultural Anthropology]. Published by the [http://aaanet.org American Anthropological Association], on behalf of the Society for Cultural Anthropology. Previously published by [http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1548-1360 Wiley], it converted to OA in February 2014. As of 6/9/2015 the journal was still OA, publishing issues. 
+
+* [https://academic.oup.com/cz Current Zoology]- no website yet. The journal is still publishing under the title [http://www.actazool.org/ Acta Zoologica Sinica]. It will convert to OA on January, 2009.
+
+==D==
+*[http://www.naturkundemuseum-berlin.de/en/institution/publikationen/deutsche-entomologische-zeitschrift/ Deutsche Entomologische Zeitschrift]. Originally [http://onlinelibrary.wiley.com/journal/10.1002/%28ISSN%291860-1324 published by Wiley], it [http://www.naturkundemuseum-berlin.de/en/whats-on/news/neueste-nachrichten/?tx_ttnews%5Btt_news%5D=347 converted to OA] in January, 2014 and is now [http://www.pensoft.net/journals/dez/ published by Pensoft]. As of 04/05/2015, the journal was still OA, publishing issues.
+
+*[http://www.journals.elsevier.com/developmental-cognitive-neuroscience/ Developmental Cognitive Neuroscience]. Published by [http://www.elsevier.com/ Elsevier], it converted to OA in 2014. As of 05/08/2015, the journal was still OA, publishing issues.
+
+* [http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%292040-1124 Diabetes Investigation]. [http://onlinelibrary.wiley.com/doi/10.1111/j.2040-1124.2010.00027.x/abstract Published by Asian Association for the Study of Diabetes and Wiley Publishing Asia Pty Ltd].
+
+*[http://www.hindawi.com/journals/ddns/ Discrete Dynamics in Nature and Society]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February 2006. As of 09/15/2008 the journal was still OA, publishing issues.
+
+*[http://dmm.biologists.org/ Disease Models & Mechanisms]. Published by the [http://www.biologists.com/ Company of Biologists], it [http://ukpmc.blogspot.com/2010/11/company-of-biologists-develop-full-open.html converted] to OA in January, 2011. As of 04/04/2012 the journal was still OA, publishing issues.
+
+*[http://adisonline.com/drugsrd/Pages/default.aspx Drugs in R&D]. Published by [http://adisonline.com/home/pages/publishingservices.aspx Adis], it [http://www.prnewswire.com/news-releases/drugs-in-rd-gets-reinvented-as-an-open-access-journal-95759769.html converted] to OA in June, 2010. As of 04/04/2012 the journal was still OA, publishing issues.
+
+==E==
+*[http://www.earth-planets-space.com/ Earth, Planets, and Space]. Published by [http://www.springeropen.com/ SpringerOpen]. It converted to OA in 2014. This journal is affiliated with  The Society of Geomagnetism and Earth, Planetary and Space Sciences, The Seismological Society of Japan The Volcanological Society of Japan, The Geodetic Society of Japan and The Japanese Society for Planetary Sciences.  As of 2015, the journal was still OA, publishing issues.
+
+* [http://ideas.repec.org/a/eap/articl/v38y2008i1p1-5.html Economic Analysis and Policy]. Published by the [http://www.ecosoc.org.au/ Economic Society of Australia], it converted to OA on May, 2008. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [http://jss.ecsdl.org/ ECS Journal of Solid State Science and Technology]. Published by [http://www.electrochem.org/ The Electrochemical Society], it converted to hybrid OA in February 2014.
+
+*[http://www.editorandpublisher.com/ Editor & Publisher]. Published by [http://duncanmcintoshco.com/ Duncan McIntosh Company], it [http://www.editorandpublisher.com/Headlines/Article//no-more-paywall-for-ep-online converted] to OA in December, 2010. As of 04/25/2012 the journal was still OA, publishing issues.
+
+* [https://eglj.springeropen.com/  Egyptian Liver Journal ]. Published by [ https://www.springeropen.com/  Springer Open], it converted to OA in July, 2019.
+
+* [http://www.springer.com/life+sciences/evolutionary+%26+developmental+biology/journal/12052 Evolution Education and Outreach] published by [https://www.springeropen.com/  Springer Open].
+
+*[http://quaternary-science.publiss.net/issues Eiszeitalter und Gegenwart (E&G) - Quaternary Science Journal]. Published by the [http://www.deuqua.org/ Deutsche Quartärvereinigung], it [http://www.geoberg.de/en/2010/09/24/eg-quaternary-science-journal-ab-sofort-als-open-access-dokument/ converted] to OA in September, 2010. As of 04/04/2012 the journal was still OA, publishing issues.
+
+*[http://www.journals.elsevier.com/ejc-supplements/ EJC Supplements]. Published by [http://www.elsevier.com/ Elsevier], it converted to OA in 2014. As of 05/13/2015, the journal was still OA, publishing issues.
+
+*[http://onlinelibrary.wiley.com/journal/10.1002/%28ISSN%291757-4684/ EMBO Molecular Medicine].  Published jointly by the [http://www.wiley.com/ Wiley] and [http://embopress.org/ EMBOpress], it converted to OA on August 12, 2012. The journal can also be found at [http://embomolmed.embopress.org/ EMBO Molecular Medicine].  As of 2015, the journal was still OA, publishing issues.
+
+* [http://www.scielo.br/scielo.php/script_sci_serial/pid_1413-4152/lng_en/nrm_iso/lng_en Engenharia Sanitaria e Ambiental]. Published by [http://www.scielo.br/scielo.php?lng=en SciELO], it converted to OA creating an online version on August, 2005 and has retained a TA print version. As of 10/22/2008 the journal was still OA, publishing issues.
+
+*[http://www.enveurope.com/ Environmental Sciences Europe]. Converted in 2011. Issues from 2011-2015 are OA while the backfiles from 1989-2010 are not. This journal is associated with Associated with GDCh Fachgruppe Umweltchemie und Öotoxikologie (GDCh Division Environmental Chemistry and Ecotoxicology), VGöD - Verband für Geoökologie in Deutschland (Association of Geoecologists in Germany), the Society of Environmental Toxicology and Chemistry (SETAC Europe) German Language Branch (SETAC GLB), the Students Advisory Council (SAC) of SETAC Europe, and The NORMAN network. As of 2015, the journal was still OA, publishing issues.
+
+* [http://emerita.revistas.csic.es/index.php/emerita Emerita]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [http://www.ehponline.org/ Environmental Health Perspectives]. Published by the [http://www.niehs.nih.gov/ National Institute of Environmental Health Sciences], it converted to OA on January, 2004. As of 10/21/2008 the journal was still OA, publishing issues.
+
+*[http://www.journals.elsevier.com/epidemics/ Epidemics]. Published by [http://www.elsevier.com/ Elsevier], it converted to OA in 2014. As of 05/08/2015, the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/wcn/ EURASIP Journal on Wireless Communications and Networking]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on September, 2006. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [http://www.eurjmedres.com/ European Journal of Medical Research]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA in January 2012.
+
+* [http://www.springer.com/physics/particle+and+nuclear+physics/journal/10052/ European Physical Journal C]. Published by [http://www.springer.com/us/ Springer] and [http://en.sif.it/ Italian Physical Society (SIF)], since 2014 the journal is OA and funded by SCOAP<sup>3</sup>. As of 2016, the journal was still OA.
+
+* [http://estudiosgeograficos.revistas.csic.es/index.php/estudiosgeograficos Estudios Geográficos]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [http://estudiosgeol.revistas.csic.es/index.php/estudiosgeol Estudios Geológicos]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+*[http://www.springer.com/life+sciences/evolutionary+%26+developmental+biology/journal/12052 Evolution: Education and Outreach]. Published by Springer, it [http://resources.metapress.com/pdf-preview.axd?code=n0985054075r4n6h&size=largest converted] to Full OA in May, 2010. As of 05/08/2015, the journal was still OA, publishing issues.
+
+* [http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1752-4571 Evolutionary Applications]. Published by [http://www.wileyopenaccess.com/view/index.html Wiley Open Access], it [http://www.wiley.com/WileyCDA/PressRelease/pressReleaseId-102369.html converted] to OA on February 6, 2012. 
+
+* [https://surface.syr.edu/excelsior/ Excelsior: Leadership in Teaching and Learning]. Published with Syracuse University Libraries, converted to OA in 2018.
+
+* [http://www.hindawi.com/journals/edr/ Experimental Diabetes Research]. Published by [http://www.hindawi.com/ Hindawi Publishing], converted to OA on April, 2006. As of 10/21/2008 the journal was still OA, publishing issues.
+
+==F==
+* [https://place.asburyseminary.edu/faithandphilosophy/ Faith and Philosophy]. Published by [https://www.societyofchristianphilosophers.com/ Society of Christian Philosophers]. OA only starting 2020, converted to OA earlier (unknown).
+
+* [http://journals.edizioniseed.it/index.php/FE Farmeconomia and Theraputic Pathways]. Published by [http://www.edizioniseed.it/SEEd Medical Publishers].
+
+* [http://filozofskivestnikonline.com/index.php/journal Filozofski vestnik International]. Published by [http://www.openhumanitiespress.org/ Open Humanities Press], it [https://mx2.arl.org/Lists/SPARC-OAForum/Message/5162.html converted] to OA on October 4, 2009. As of  04/09/2012 the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/fpta/ Fixed Point Theory and Applications]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February 2006. As of 09/15/2008 the journal was still OA, publishing issues.
+
+* [http://www.fcla.edu/FlaEnt/ Florida Entomologist]. Published by [http://www.flaentsoc.org/ Florida Entomological Society], it converted to OA on November, 1994. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [http://journals.sfu.ca/coaction/index.php/fnr/index Food and Nutrition Research]. Published by [http://www.co-action.net/ Co-action Publishing], it converted to OA on January, 2008. As of 10/21/2008 the journal was still OA, publishing issues.
+
+* [http://ojs3.mtak.hu/index.php/foldtanikozlony/index Földtani Közlöny: Bulletin of the Hungarian Geological Society]. Published by the Hungarian Geological Society, it [http://ojs3.mtak.hu/index.php/foldtanikozlony/a-foldtani-kozlony-tortenete converted] to OA in 2017. 
+
+* [http://www.faoj.org/ Foot & Ankle Journal]. Converted to OA on February, 2008. As of 09/12/2008 the journal was still OA, publishing issues.
+
+*[http://fornvannen.se/fornvannen.html Fornvännen]. Published by the [http://www.raa.se/cms/extern/index.html Swedish National Heritage Board] it [http://scienceblogs.com/aardvarchaeology/2009/03/major_archaeological_journal_g.php converted] to OA in March, 2009. As of 04/09/2012 the journal was still OA, publishing issues.
+
+*[http://www.naturkundemuseum-berlin.de/en/institution/publikationen/fossil-record/ Fossil Record]. Originally [http://onlinelibrary.wiley.com/journal/10.1002/%28ISSN%291860-1014 published by Wiley], it converted to OA in January, 2014 and is now [http://www.fossil-record.net/ published by Copernicus]. As of 04/05/2015, the journal was still OA, publishing issues.
+
+==G==
+* [http://www.gsejournal.org/ Genetics Selection Evolution]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA on January, 2009. 40 years of back content will be made freely available in the course of 2009. 
+
+* [http://www.geochemicaltransactions.com/ Geochemical Transactions]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA on November, 2005. As of 09/15/2008 the journal was still OA, publishing issues.
+
+* [http://www.geus.dk/publications/bull/index-uk.htm Geological Survey of Denmark and Greenland Bulletin]. Converted to OA on April, 2007. As of 09/15/2008 the journal was still OA, publishing issues.
+
+*[http://2dgf.dk/publikationer/geologisk_tidsskrift/ Geologisk Tidsskrift]. Published by the [http://2dgf.dk/dgf_uk/main.html Geological Society of Denmark], it [http://my.opera.com/nielsol/blog/2009/10/26/bulletin-of-the-geological-society-of-denmark-now-open-access converted] to OA in October, 2009. As of 04/09/2012 the journal was still OA, publishing issues.
+
+* [http://gladius.revistas.csic.es/index.php/gladius Gladius]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+*[http://www.springer.com/materials/special+types/journal/13404 Gold Bulletin], sponsored by the [http://www.gold.org/ World Gold Council]. Published by Springer it [http://www.eurekalert.org/pub_releases/2010-09/s-gbt092710.php converted] to OA in 2011. As of  04/04/2012 the journal was still OA, publishing issues.
+
+* [http://grasasyaceites.revistas.csic.es/index.php/grasasyaceites Grasas y Aceites]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+*[http://grbs.library.duke.edu/index Greek, Roman, and Byzantine Studies],  [http://grbs.library.duke.edu/about/journalSponsorship sponsored] by [http://library.duke.edu/ Duke University Libraries] and [http://classicalstudies.duke.edu/ Duke University Classical Studies]. Published by [http://library.duke.edu/openaccess/journals/ Duke University Libraries], it [http://www.earlham.edu/~peters/fos/2009/06/oa-journal-drops-paper-edition.html converted] to OA sometime before 2009, though physical copies of the journals ceased to be published after June, 2009. As of 04/09/2012 the journal was still OA, publishing issues.
+
+*[http://www.tandfonline.com/loi/tgcl20#.VVNVvGZjBFU/ Green Chemistry Review and Letters]. Published by [ttp://www.taylorandfrancis.com/ Taylor&Francis], It converted to OA in 2013 and provides free access to a back archive through 2007. As of 2015, the journal was still OA, publishing issues.
+
+==H==
+* [http://www.hhrjournal.org/index.php/hhr Health and Human Rights]. Published by the [http://www.hsph.harvard.edu/fxbcenter/ François-Xavier Bagnoud Center for Health and Human Rights], it converted to OA on March, 2008. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [https://onlinelibrary.wiley.com/journal/13697625/ Health Expcetations]. Published open access by [https://onlinelibrary.wiley.com/ Wiley] since 2016. Still OA as of June 2018.  
+
+* [http://www.hccpjournal.com/ Hereditary Cancer in Clinical Practice]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA on June, 2008.
+
+* [http://hispania.revistas.csic.es/index.php/hispania Hispania]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears]to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [http://hispaniasacra.revistas.csic.es/index.php/hispaniasacra/issue/archive Hispania Sacra]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears]to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [http://ejournals.epublishing.ekt.gr/index.php/historein Historein]. Published by [http://www.snf.org/en/grants/grantees/c/cultural-and-intellectual-history-society/ Cultural and Intellectual History Society].
+
+* [http://library.queensu.ca/ojs/index.php/edu_hse-rhe/ Historical Studies in Education/Revue d'histoire de l'éducation]. Published by the [http://www.ache-chea.ca/eng/ Canadian History of Education Association/L'Association canadienne d’histoire de l’éducation], it converted to OA on January 1, 2011. As of 05/16/2011 the journal was still OA and publishing issues.
+
+* [http://www.homiletic.net/ Homiletic]. Published by [http://www.homiletics.org/ Academy of Homiletics], converted to OA in 2008. As of 8/9/2016 the journal was still OA publishing issues.
+
+* [http://www.hindawi.com/journals/hpb/ HPB Surgery]. Published by [http://www.hindawi.com/ Hindawi Publishing], converted to OA on November, 2007. As of 10/20/2008 the journal was still OA publishing issues.
+
+* [http://www.humgenomics.com/ Human Genomics]. Published by [http://www.biomedcentral.com/ BioMed Central]. It converted to OA in 2012
+
+==I==
+* [http://jr.ietejournals.org/ IETE Journal of Research], of the [http://www.iete.org/ Institution of Electronics and Telecommunications Engineers], converted to OA on October, 2008. Currently is published by [http://www.medknow.com/ Medknow]. 
+
+* [http://tr.ietejournals.org/ IETE Technical Review], of the [http://www.iete.org/ Institution of Electronics and Telecommunications Engineers], converted to OA on October, 2008. Currently is published by [http://www.medknow.com/ Medknow]. 
+
+* [http://je.ietejournals.org/ IETE Journal of Education], of the [http://www.iete.org/ Institution of Electronics and Telecommunications Engineers], converted to OA on October, 2008. Currently is published by [http://www.medknow.com/ Medknow]. 
+
+*[http://epubs.icar.org.in/ejournal/index.php/IJAgS Indian Journal of Agricultural Sciences]. Published by the [http://www.icar.org.in/ Indian Council of Agricultural Research], it [http://www.icar.org.in/openaccess/jlist.php converted] to OA in March, 2010. As of 04/09/2012 the journal was still OA, publishing issues.
+
+*[http://epubs.icar.org.in/ejournal/index.php/IJAnS Indian Journal of Animal Sciences]. Published by the [http://www.icar.org.in/ Indian Council of Agricultural Research], it [http://www.icar.org.in/openaccess/jlist.php converted] to OA in March, 2010. As of 04/09/2012 the journal was still OA, publishing issues.
+
+* [http://ijmi.org/index.php/ijmi Indian Journal of Medical Informatics] (IJMI). Published by the [http://www.iami.org.in/ Indian Association for Medical Informatics] (IAMI), it converted to OA on August, 2007. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [http://www.ijpmonline.org/ Indian Journal of Pathology and Microbiology]. Published by the [http://www.iapm.net.in/ Indian Association of Pathologists and Microbiologists], it converted to OA on April, 2008. As of 09/12/2008 the journal was still OA, publishing issues.
+
+*[http://journals.iupui.edu/index.php/IndianaLibraries Indiana Libraries], of the [http://www.ilfonline.org/ Indiana Library Federation]. Published by [http://journals.iupui.edu/ Indiana University - Purdue University Indianapolis (IUPUI) University Library], it [http://journals.iupui.edu/index.php/IndianaLibraries/announcement/view/2 converted] to OA in 2012. As of 04/04/2012 the journal was still OA, publishing issues.
+
+*[http://ineducation.ca/ in education (Indigenous Education)]. Published by [http://education.uregina.ca/ Faculty of Education at the University of Regina], it [http://ineducation.ca/about converted] to OA in December, 2009. As of 04/09/2012 the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/idog/ Infectious Diseases in Obstetrics and Gynecology]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February 2006. As of 09/15/2008 the journal was still OA, publishing issues.
+
+*[http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1750-2659/ Influenza and other Respiratory Viruses].  Published by the [http://onlinelibrary.wiley.com/ Wiley], it converted on October 1, 2013. As of 06/26/2015, the journal was still OA, publishing issues.  
+
+*[http://www.niso.org/publications/isq/ Information Standards Quarterly]. Published by the [http://www.niso.org/home/ National Information Standards Organization], it converted to OA in January, 2011. As of 04/25/2012 the journal was still OA, publishing issues.
+
+* [http://www.mitpressjournals.org/loi/itid?cookieSet=1 Information Technologies and International Development] (ITID). Published by the [http://mitpress.mit.edu/main/home/default.asp MIT Press], it converted to OA on October, 2006. As of 09/15/2008 the journal was still OA, publishing issues.
+
+* [http://ejournals.bc.edu/ojs/index.php/ital/index Information Technology and Libraries]. Published by [http://www.ala.org/lita/ Library and Information Technology Association], it converted to OA in January, 2012. As of 03/19/2012 the journal was still OA, publishing issues.
+
+* [http://insights.uksg.org/ Insights] published by [http://www.uksg.org/ United Kingdom Serials Group (UKSG)].
+
+* [http://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion Informes de la Construcción]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [http://intarch.ac.uk/ Internet Archaeology]. Published by [https://www.york.ac.uk/archaeology/ Department of Archaeology at the University of York].
+
+* [http://www.tandfonline.com/toc/tbsm21/current/ International Journal of Biodiversity Science, Ecosystem Service & Management]. Published by [http://www.tandfonline.com// Taylor and Francis], converted to OA on 09/26/2016. As of 03/14/2017 still OA publishing issues. 
+
+*[http://www.journals.elsevier.com/international-journal-of-infectious-diseases/ International Journal of Infectious Disease]. Published by [http://www.elsevier.com/ Elsevier],  the journal converted to OA on December 31, 2013. As of 2015, the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/ijmms/ International Journal of Mathematics and Mathematical Sciences]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February 2006. As of 09/15/2008 the journal was still OA,  publishing issues.
+
+*[http://ijnp.oxfordjournals.org/ International Journal of Neuropsychopharmacology]. Published by [http://www.oxfordjournals.org/en/ Oxford University Press], the journal converted to OA in 2015. It is the official journal of CINP (Collegium Internationale Neuro-Psychopharmacologicum).  As of 2015, the journal was still OA, publishing issues.
+
+*[http://www.ingentaconnect.com/content/brill/jpt International Journal of the Platonic Tradition]. Published by [http://www.brill.nl/ Brill] it [https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=LIS-E-RESOURCES;13ad4e5.1107 converted] to OA in January, 2012. As of 04/11/2012 the journal was still OA, publishing issues.
+
+*[http://www.ijqhw.net/index.php/qhw International Journal of Qualitative Studies on Health and Well-being]. Published by [http://www.co-action.net/ Co-Action Publishing], it [http://www.co-action.net/news/QHW_press_release.pdf converted] to OA on February 9, 2010. As of 04/09/2012 the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/ijrm/ International Journal of Rotating Machinery (The)]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February 2006. As of 09/15/2008 the journal was still OA, publishing issues.
+
+*[http://www.tandf.co.uk/journals/titles/19475411.asp International Journal of Smart and Nano Materials]. Published by [http://www.taylorandfrancisgroup.com/ Taylor & Francis], it [http://www.4-traders.com/INFORMA-PLC-4001140/news/INFORMA-PLC-Taylor-Francis-Group-widens-Open-Access-offerings-13864967/ converted] to OA in October, 2011 and has a free back archive through 2010. As of 2015, the journal was still OA, publishing issues. As of 04/11/2012 the journal was still OA, publishing issues.
+
+* [http://iovs.arvojournals.org/ Investigative Ophthalmology and Visual Science]. Published by [http://www.arvo.org/ Association for Research in Vision and Opthamology].
+
+* [http://www.irishvetjournal.org/ Irish Veterinary Journal]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA in February, 2011. As of 01/03/2011 the journal was still OA, publishing issues.
+
+* [http://isegoria.revistas.csic.es/index.php/isegoria Isegoria]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+*[http://www.nature.com/ismej/index.html ISME Journal], of the International Society for Microbial Ecology. Published by [http://www.nature.com/ Nature Publishing Group], as of 04/11/2012 the journal was still hybrid OA, publishing issues.
+
+==J==
+
+*[http://jamia.bmj.com/ JAMIA]. Published by the [http://www.amia.org/ American Medical Informatics Association], it [http://www.newswise.com/articles/top-ranked-informatics-journal-takes-new-direction began offering] delayed OA in January 2011. The embargo period is one year. As of 04/25/2012 the journal was still providing delayed OA.
+
+*[http://digitalcommons.library.unlv.edu/jice/ Journal for International Counselor Education], of the [http://digitalcommons.library.unlv.edu/ University of Nevada, Las Vegas Libraries]. Published by [http://digitalcommons.bepress.com/ Digital Commons], it [http://digitalcommons.library.unlv.edu/cgi/viewcontent.cgi?article=1013&context=jice converted] to OA in 2010. As of 04/09/2012 the journal was still OA, publishing issues.
+
+* [http://jneurodevdisorders.biomedcentral.com/ Journal of Neurodevelopmental Disorders]. Published by [https://www.springeropen.com/ SpringerOpen].
+
+* [http://www.journal-fuer-psychologie.de/jfp-1-2008.html Journal für Psychologie]. Published by the [http://www.zpid.de/index.php?wahl=zpid Zentrum für Psychologische Information und Dokumentation], it converted to OA on August, 2008. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [http://www.asas.org/ Journal of Animal Science] (JAS). Published by the [http://www.asas.org/ American Society of Animal Science] (ASAS), it converted to a hybrid OA journal on May, 2007. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/jam/ Journal of Applied Mathematics]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February, 2006. As of 09/15/2008 the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/jamds/ Journal of Applied Mathematics and Decision Sciences]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February, 2006. As of 09/15/2008 the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/jamsa/ Journal of Applied Mathematics and Stochastic Analysis]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February, 2006. As of 09/15/2008 the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/jammc/ Journal of Automated Methods and Management in Chemistry]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February, 2006. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [http://www.tandf.co.uk/journals/tjbd Journal of Biological Dynamics]. Published by [http://www.taylorandfrancisgroup.com/ Taylor & Francis], it converted to OA in January, 2012. As of 3/19/2012 the journal was still OA, publishing issues.
+
+* [http://www.jbiomedsci.com/ Journal of Biomedical Science]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA on [http://www.earlham.edu/~peters/fos/2008/10/biomed-journal-converts-to-oa-with-bmc.html October 20, 2008].
+
+* [http://www.hindawi.com/journals/jbb/ Journal of Biomedicine and Biotechnology]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on August, 2004. As of 09/12/2008 the journal was still OA, publishing issues.
+
+*[http://www.gylphi.co.uk/journals/InnovativePoetry/ Journal of British and Irish Innovative Poetry]. Publication of the journal will begin in 2015 by the [https://www.openlibhums.org/ Open Library of Humanities]. It converted to OA in 2015.  As of 06/26/2015 the journal was newly OA waiting to publish the first full journal OA. 
+
+* [http://jcmr-online.com/ Journal of Cardiovascular Magnetic Resonance]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA on Jan, 2008. As of 12/03/2008 the journal was still OA, publishing issues.
+
+* [http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291582-4934/ Journal of Cellular and Molecular Medicine]. Published by the [http://www.wiley.com/ Wiley], it converted to OA on September 12, 2012. As of 2015, the journal was still OA, publishing issues.
+
+* [http://www.jci.org/ Journal of Clinical Investigation]. Published by the [http://www.the-asci.org/ American Society for Clinical Investigation], it converted to OA on January, 1996. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/jcse/ Journal of Control Science and Engineering]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on April, 2006. As of 10/21/2008 the journal was still OA, publishing issues
+
+*[http://iopscience.iop.org/journal/1475-7516/ Journal of Cosmology and Astroparticle Physics]. Published jointly by [http://iopscience.iop.org/ IOP Publishing] and the [http://www.sissa.it/ International School for Advanced Studies (SISSA)]. Since 2014 the High-Energy Physics part of the journal is OA and funded SCOAP<sup>3</sup>.
+
+* [http://www.currentchineseaffairs.org/ Journal of Current Chinese Affairs-China aktuell] Published jointly by the [http://www.giga-hamburg.de/english/index.php?file=ias.html&folder=ias/ Institute of Asian Studies at the German Institute of Global and Area Studies GIGA] and the British [http://www.wreac.org/nics/ National Institute of Chinese Studies (NICS) of the White Rose East Asia Centre (WREAC)], it converted to OA in Summer 2009.
+
+* [http://www.currentsoutheastasianaffairs.org/ Journal of Current Southeast Asian Affairs] Published by the [http://www.giga-hamburg.de/english/index.php?file=ias.html&folder=ias/ Institute of Asian Studies at the German Institute of Global and Area Studies GIGA], it converted to OA in Summer 2009.
+
+*[http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)2040-1124/ Journal of Diabetes Investigation]. Published by the [http://onlinelibrary.wiley.com/ Wiley], it converted in 2014. As of 06/26/2015, the journal was still OA, publishing issues.  
+
+*[http://je-lks.maieutiche.economia.unitn.it/index.php/Je-LKS_EN/index Journal of e-Learning and Knowledge Society]. Published by the [http://www.sie-l.it/ Società Italiana di e-Learning], it [http://www.ergobservatory.info/ converted] to OA in April, 2010. As of 04/09/2012 the journal was still OA, publishing issues.
+
+*[http://www.aeaweb.org/jep/index.php Journal of Economic Perspectives]. Published by the [http://www.vanderbilt.edu/AEA/ American Economic Association], it converted to OA some time in 2010. As of 04/04/2012 the journal was still OA, publishing issues. 
+
+* [http://www.jfootankleres.com/ Journal of Foot and Ankle Research]. Published by [http://www.biomedcentral.com/ BioMed Central]. As of 12/03/2008 the journal was still OA, publishing issues. Under a new title, this journal continues (since July 2008) TA journals from the UK Society of Chiropodists and Podiatrists and the Australasian Podiatry Council.
+
+*[http://www.thejournalofheadacheandpain.com/ Journal of Headache and Pain]. Published by [http://www.springeropen.com/ SpringerOpen]. It converted to OA in 2013. It is the official journal of the European Headache Federation. 2000-2012 were published by [http://link.springer.com/journal/10194/ Springer]. As of 2015, the journal was still OA, publishing issues.
+
+*[http://link.springer.com/journal/13130/ Journal of High Energy Physics].  Published by [http://link.springer.com/ Springer] and owned by  the [http://www.sissa.it/ International School for Advanced Studies (SISSA)]. Since 2014 the journal is OA and funded by SCOAP<sup>3</sup>. As of 2016, the journal was still OA.
+
+*[http://www.pensoft.net/journal_home_page.php?journal_id=10&page=home&SESID=eec1b772313fae27f1dedae9d37dc64f Journal of Hymenoptera Research]. Published by [http://www.pensoft.net/index.php Pensoft], it [http://www.earlham.edu/~peters/fos/newsletter/03-02-11.htm converted] to OA in 2011. As of 04/16/2012 the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/jia/ Journal of Inequalities and Applications]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA in February 2006. As of 09/15/2008 the journal was still OA, publishing issues.
+
+*[http://nopr.niscair.res.in/handle/123456789/45 Journal of Intellectual Property Rights]. Published by [http://www.niscair.res.in/ National Institute of Science Communication and Information Resources], it [http://nipersasnagarlibrary.wordpress.com/2009/07/16/journal-of-intellectual-property-rights-joins-open-access-club/ converted] to OA in July, 2009. As of 04/09/2012 the journal was still OA, publishing issues.
+
+*[http://jkms.org/ Journal of Korean Medical Science]. Published by the [http://kams.or.kr/ Korean Academy of Medical Sciences], it [http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2800032/pdf/jkms-25-1.pdf converted] to OA in January, 2010. As of 04/09/2012 the journal was still OA, publishing issues.
+
+* [https://journal-of-micropalaeontology.net/index.html Journal of Micropalaeontology]. Formerly published by Geological Society of London Publications, it converted to OA in January 2018 with a switch in publisher to Copernicus Publications.
+
+* [http://quod.lib.umich.edu/j/jmmh/ Journal of Muslim Mental Health]. Published by [http://www.publishing.umich.edu/ Michigan Publishing] at the University of Michigan Library, it converted to OA in November 2011.
+
+* [http://www.jneurosci.org/ Journal of Neuroscience]. Published by the [http://www.sfn.org/ Society for Neuroscience], it converted to OA in January 2008. As of 10/20/2008 was still OA, publishing issues.
+
+* [http://www.journalofphysiotherapy.com/ Journal of Physiotherapy]. Published by the [https://www.physiotherapy.asn.au/ Austrailian Physiotherapy Association].
+
+* [http://www.jpla.org/ Journal of Politics in Latin America] Published by the [http://www.giga-hamburg.de/english/index.php?file=ilas.html&folder=ilas/ Institute of Latin American Studies at the GIGA German Institute of Global and Area Studies], it converted to OA in Summer 2009.
+
+* [http://www.journalotohns.com/ Journal of Otolaryngology - Head & Neck Surgery]. Published by [http://www.biomedcentral.com/ BioMed Central]. It [http://www.deckerpublishing.com/productdetails.aspx?bjid=10  converted] to OA, publishing from 2013. 
+
+* [https://jor.pensoft.net/ Journal of Orthoptera Research]. Currently (2018) published with Pensoft. I think it first converted to OA in 2017 with the change from BioOne to Pensoft. 
+
+* [http://www.jrre.psu.edu/ Journal of Research in Rural Education] (JRRE). Published by the [http://www.umaine.edu/edhd/index.htm University of Maine College of Education & Human Development], it converted to OA on September, 2004. As of 09/15/2008 the journal was still OA, publishing issues.
+
+* [http://scipolicy.net/ Journal of Science and Health Policy]. It converted on November, 2005. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [https://scholarworks.rit.edu/jsesd/ Journal of Science Education for Students with Disabilities]. It started publishing in 1998 as a print journal, then from volume 12 (2014) it went online and open access. Published with Rochester Institute of Technology Libraries.
+
+* [http://www.scientificexploration.org/journal-library Journal of Scientific Exploration]. Published by the Society for Scientific Exploration since 1987, it converted to a platinum open access model in 2018.
+
+*[http://www.journalsi.org/index.php/si Journal of Social Intervention: Theory and Practice]. Published by [http://www.uu.nl/university/library/EN/igitur/overview/Pages/default.aspx Igitur Publishing] of the [http://www.uu.nl/university/Library/EN/Pages/default.aspx Utrecht University Library], it [http://vedm.net/edm/archive_extended/index.jsp?l=LqEc converted] to OA in October, 2011. As of 04/04/2012 the journal was still OA, publishing issues.
+
+* [http://jamia.oxfordjournals.org/ Journal of the American Medical Informatics Association].  Owned by [https://www.amia.org/ American Medical Informatics Association].
+
+* [http://www.awwa.org/publications/journal-awwa.aspx Journal of the American Water Works Association]. Owned by the [http://www.awwa.org/ American Water Works Association].
+
+* [http://www.cda.org/page/Journal_of_the_California_Dental_Association Journal of the California Dental Association]. It converted to OA on November, 2007. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [http://pubs.nrc-cnrc.gc.ca/jchla/jchla.html Journal of the Canadian Health Libraries Association]. It converted to OA on June, 2006. As of 09/15/2008 the journal was still OA, publishing issues.
+
+* [http://jes.ecsdl.org/ Journal of The Electrochemical Society]. Published by [http://www.electrochem.org/ The Electrochemical Society], it converted to hybrid OA in February 2014.
+
+* [http://www.ncbi.nlm.nih.gov/pmc/journals/93/ Journal of the Medical Library Association]. Published by the [http://www.mlanet.org/ Medical Library Association].
+
+* [http://jwrd.iwaponline.com/ Journal of Water Reuse and Desalination]. Published by [http://iwaponline.com/ IWA Publishing], converted to OA in January, 2017.
+
+* [http://jrsm.rsmjournals.com/ Journal of the Royal Society of Medicine] (JRSM). Published by the [http://www.rsmjournals.com/ Royal Society of Medicine Press], it converted to OA on March, 2006. As of 10/21/2008 the journal was still OA, publishing issues.
+
+* [http://www.jucs.org/ Journal of Universal Computer Science] (J.UCS). Published by the [http://portal.tugraz.at/portal/page/portal/TU_Graz/ Graz University of Technology], it converted to OA in 2007. As of 03/20/2012 the journal was still OA, publishing issues.
+
+==K==
+* [http://www.krisis.eu/ Krisis]. Converted to OA on June, 2008. As of 09/12/2008 the journal was still OA, publishing issues.
+
+==L==
+* [http://www.sls.org/i4a/pages/index.cfm?pageid=1 Laparoscopy Today]. Published by the [http://www.sls.org/i4a/pages/index.cfm?pageid=1 Society of Laparoendoscopic Surgeons] (SLS), it converted to OA on September, 2007. As of 09/12/2008 the journal was still OA, publishing issues.
+
+==M==
+* [http://www.scielo.cl/scielo.php?script=sci_serial&pid=0718-221X&nrm=iso&lng=en MADERAS: Ciencia y Tecnologí­a]. Published by [http://www.scielo.br/scielo.php?lng=en SciELO], it converted to OA creating an online version on August, 2005 and has retained a TA print version. As of 10/22/2008 the journal was still OA, publishing issues.
+
+*[http://www.maritimestudiesjournal.com/ Maritime Studies]. Published by [http://www.springeropen.com/ SpringerOpen]. It converted to OA in 2012. As of 2015, the journal was still OA, publishing issues. 
+
+* [http://materconstrucc.revistas.csic.es/index.php/materconstrucc Materiales de Construcción]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/mpe/ Mathematical Problems in Engineering]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on May, 2005. As of 10/21/2008 the journal was still OA publishing issues.
+
+*[http://www.jkamprs.com/ Maxillofacial Plastic and Reconstructive Surgery]. Published by [http://www.springeropen.com/ SpringerOpen]. The journal is the official publication of the Korean Association of Maxillofacial Plastic and Reonstructive Surgeons. It converted to OA in 2015. As of 2015, the journal was still OA, publishing issues.
+
+* [http://www.hindawi.com/journals/mi/ Mediators of Inflammation]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February 2006. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [http://journals.lww.com/md-journal/Pages/default.aspx Medicine]. Published by [https://lrus.wolterskluwer.com/ Wolters Kluwer].
+
+*[http://www.schattauer.de/en/magazine/subject-areas/journals-a-z/methods.html Methods of Information in Medicine]. Published by [http://www.schattauer.de/en/home.html Schattauer], it [http://www.schattauer.de/de/magazine/uebersicht/zeitschriften-a-z/methods/contents/archive/issue/1013/manuscript/12539.html converted] to OA in 2010. As of 04/09/2012 the journal was still OA, publishing issues.
+
+*[http://quod.lib.umich.edu/m/mfr Michigan Family Review]. Published by [http://www.publishing.umich.edu/ Michigan Publishing], it [http://quod.lib.umich.edu/m/mfr/?page=about converted] to OA in 2004. As of 10/18/2013, the journal was still OA, publishing issues (one per year). 
+
+* [http://www.microbecolhealthdis.net/index.php/mehd Microbial Ecology in Health and Disease]. Published by [http://www.co-action.net/ Co-Action Publishing].
+
+*[http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1751-7915 Microbial Biotechnology]. Published by the [http://www.wiley.com/ Wiley], it converted to OA on October 30, 2012. The journal is jointly published with the [http://www.sfam.org.uk/ Society for Applied Microbiology].  As of 2015, the journal was still OA, publishing issues.
+
+*[http://www.microbecolhealthdis.net/index.php/mehd Microbial Ecology in Health and Disease]. Published by [http://www.co-action.net/ Co-Action Publishing] it [http://www.co-action.net/news/mehd_press_release.pdf converted] to OA in June, 2011. As of 04/12/2012 the journal was still OA, publishing issues.
+
+*[http://www.mecp.springeropen.com/ Middle East Current Psychiatry]. Published initially by [https://wolterskluwer.com/ Wolters Kluwer] until May 2019, now published by [https://www.springeropen.com/  Springer Open].
+
+*[http://www.univie.ac.at/voeb/publikationen/online-mitteilungen/ Mitteilungen der Vereinigung Österreichischer Bibliothekarinnen & Bibliothekare]. Published by [http://www.univie.ac.at/voeb/ Vereinigung Österreichischer Bibliothekarinnen & Bibliothekare], it [http://www.univie.ac.at/voeb/fileadmin/Dateien/Publikationen/VOB-Mitteilungen/vm63201023_4.pdf converted] to OA in 2010. As of 04/25/2012 the journal was still OA, publishing issues.
+
+*[http://www.cdc.gov/mmwr/index2015.html Morbidity and Mortality Weekly Report]. Published by the [http://www.cdc.gov/ Centers for Disease Control].
+
+*[http://febs.onlinelibrary.wiley.com/hub/journal/10.1002/(ISSN)1878-0261 Molecular Oncology]. Published by [http://febs.onlinelibrary.wiley.com/hub FEBS Press/Wiley] converted to OA January 2017.
+
+*[http://www.mdpi.com/journal/molecules Molecules]. Published by [http://www.mdpi.org/  Molecular Diversity Preservation International (MDPI)].
+
+*[http://www.mrmjournal.com/ Multidisciplinary Respiratory Medicine]. Published by [http://www.biomedcentral.com/ BioMed Central], it [http://blogs.openaccesscentral.com/blogs/bmcblog/entry/multidisciplinary_respiratory_medicine_joins_biomed converted] to OA in June 2012.
+
+==N==
+*[http://www.nanoscalereslett.com/ Nanoscale Research Letters]. Published by [http://www.springeropen.com/ SpringerOpen]. It converted to OA in 2012. As of 2015, the journal was still OA, publishing issues.
+
+*[https://escholarship.org/uc/uclalaw_nblj National Black Law Review]. Published by [https://bunchecenter.ucla.edu/ The Ralph J. Bunche Center for African American Studies] (then called the Center for Afro-American Studies). It converted to OA in 2015. As of August 3, 2018, the journal was still OA, publishing issues.
+
+*[http://www.nature.com/ncomms/index.html/ Nature Communications].  Published by [http://www.nature.com/ Nature] it converted to OA on October 20, 2014. Prior to that, the journal was hybrid OA and articles could be OA or subscription. As of 2015, the journal was still full OA, publishing issues.
+
+* [http://www.njmonline.nl/ Netherlands Journal of Medicine]. It converted to OA on July, 2005.
+
+* [http://www.hindawi.com/journals/np/ Neural Plasticity]. Published by [http://www.hindawi.com/ Hindawi Publishing], converted to OA on May, 2006. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [https://crossworks.holycross.edu/necj/ New England Classical Journal]. Published since 1973, it converted to OA with the Fall 2019 issue.
+
+*[http://www.kitlv-journals.nl/index.php/nwig New West Indian Guide]. Published by [http://www.uu.nl/university/library/EN/igitur/overview/Pages/default.aspx Igitur Publishing] of the [http://www.uu.nl/university/Library/EN/Pages/default.aspx Utrecht University Library], it [http://vedm.net/edm/archive_extended/index.jsp?l=LqEc converted] to OA in October, 2011. As of 04/11/2012 the journal was still OA, publishing issues.
+
+* [http://newtheologyreview.com/index.php/ntr New Theology Review]. Funded by the [http://www.ctu.edu/ Catholic Theological Union].
+
+* [http://www.scionresearch.com/general/publications/nzjfs New Zealand Journal of Forestry Science ]. Published by [http://www.scionresearch.com/ Scion].
+
+* [http://www2.hu-berlin.de/skan/publ/publikationsreihen/nofo/english/start_reload.htm Nordeuropa Forum]. It coverted to OA on January, 2006. As of 10/25/2008 the journal was still OA, publishing issues.
+
+* [http://nl.pensoft.net/ Nota Lepidopterologica]. Owned by [http://www.soceurlep.eu/ Societas Europaea Lepidopterologica (SEL)].
+
+*[http://www.journals.elsevier.com/nuclear-physics-b/ Nuclear Physics B]. Published by [http://www.elsevier.com/ Elsevier]. Since 2014 the journal is OA and funded by SCOAP<sup>3</sup>. As of 2016, the journal was still OA.
+
+*[http://nar.oxfordjournals.org/  Nucleic Acid Research]. Published by [http://www.oxfordjournals.org/en/ Oxford University Press], the journal converted to OA in 2005. The journal has an online archive through 1996, which are freely available. Prior to 1996, articles are in PMC. As of 2015, the journal was still OA, publishing issues.
+
+==O==
+
+* [http://www.ohiosci.org/the-ohio-journal-of-science Ohio Journal of Science]. [http://www.ohiosci.org/ Owned by The The Ohio Academy of Science] published in print since 1900, an online version in 2014 and finally a conversion to OA [http://www.ohiosci.org/s/OJS-Announcement.pdf announced in December, 2018].
+
+*[http://www.degruyter.com/view/j/chem?rskey=Y39Lfo&result=1 Open Chemistry]. Published by the [http://www.degruyteropen.com/ De Gruyter Open], it converted to OA on January, 2014. The journal changed names in 2014 from the ''Central European Journal of Chemistry (CEJC)'' to ''Open Chemistry''. As of 05/12/2015, the journal was still OA, publishing issues.
+
+*[http://www.degruyter.com/view/j/eng Open Engineering]. Published by the [http://www.degruyteropen.com/ De Gruyter Open], it converted to OA on November, 2014. The journal changed names in 2014 from the ''Central European Journal of Engineering (CEJE)'' to ''Open Engineering''. As of 06/08/2015, the journal was still OA, publishing issues.
+
+*[http://www.degruyter.com/view/j/biol?rskey=wmBFUa&result=2 Open Life Sciences]. Published by the [http://www.degruyteropen.com/ De Gruyter Open], it converted to OA in 2014. The journal changed names in 2014 from the ''Central European Journal of Biology'' to ''Open Life Sciences'' and has an online archive through 2006.  As of 2015, the journal was still OA, publishing issues.
+
+*[http://www.degruyter.com/view/j/math?rskey=zxqB2C&result=2 Open Mathematics]. Published by the [http://www.degruyteropen.com/ De Gruyter Open], it converted to OA in 2014. The journal changed names in 2014 from the ''Central European Journal of Mathematics'' to ''Open Mathematics.”  As of 2015, the journal was still OA, publishing issues.
+
+*[http://www.degruyter.com/view/j/med?rskey=6wxepI&result=1 Open Medicine]. Published by the [http://www.degruyteropen.com/ De Gruyter Open], it converted to OA in 2014. The journal changed names in 2014 from the ''Central European Journal of Medicine'' to ''Open Medicine.”  As of 2015, the journal was still OA, publishing issues.
+
+*[http://www.degruyter.com/view/j/phys?rskey=QJKbX5&result=1 Open Physics]. Published by the [http://www.degruyteropen.com/ De Gruyter Open], it converted to OA in 2014. The journal changed names in 2014 from the ''Central European Journal of Physics'' to ''Open Physics” and has an online archive through 2003.  As of 2015, the journal was still OA, publishing issues.
+
+* [http://journal.oraltradition.org/ Oral Tradition]. Published by the [http://oraltradition.org/ Center for Studies in Oral Tradition], it converted to OA on October, 2007. As of 09/12/2008 the journal was still OA, publishing issues.
+
+*[http://www.lingfil.uu.se/inst/publikationsserier/orientalia_suecana/ Orientalia Suecana]. Published by the [http://www.lingfil.uu.se/ Department of Linguistics and Philology Uppsala University], it [http://ancientworldonline.blogspot.com/2010/11/coming-soon-in-open-access-orientalia.html converted] to OA in January 2010. As of 04/04/2012 the journal was still OA, publishing issues.
+
+==P==
+*[http://www.pakistaniaat.org/index Pakistaniaat]. Published by the [http://english.unt.edu/ Department of English, University of North Texas], it converted from [http://www.pakistaniaat.net/2010/11/03/pakistaniaat-moving-to-delayed-open-access/ delayed OA] to [http://www.pakistaniaat.net/2011/02/05/pakistaniaat-back-to-full-open-access/ immediate OA] in February, 2011. As of 04/04/2012 the journal was still OA, publishing issues.
+
+*[http://www.degruyter.com/view/j/pjbr Paladyn: Journal of Behavioral Robotics]. Published by [https://www.degruyter.com/  De Gruyter].
+
+*[http://www.palgrave-journals.com/palgraveopen/index.html Palgrave Open]. The publisher [http://www.palgrave.com/ Palgrave Macmillan] [http://www.infotoday.eu/Articles/News/Featured-News/Palgrave-Macmillan-launches-Open-Palgrave-76313.aspx launched] an OA option for [http://www.palgrave-journals.com/palgraveopen/open_access_faqs.html#what-is 19 of its journals] in June 2011. As of 04/25/2012 the program was still operating, publishing articles.
+
+*[https://escholarship.org/uc/psf Parks Stewardship Forum]. Established as The George Wright Forum, in 1981 and published under that name through until 2018. It converted to OA on the California eScholarship platform in 2020 (volume 36) under the new name 'Parks Stewardship Forum'.
+
+*[https://www.frontiersin.org/journals/pathology-and-oncology-research Pathology and Oncology Research]. Official Journal of the Arányi Lajos Foundation. Launched in 1995 and published with Springer immediately prior to conversion to OA. It converted to OA on 2020-07-02 changing publisher from Springer to Frontiers.
+
+*[http://www.springer.com/physics/optics+%26+lasers/journal/13320 Photonic Sensors]. Published by [http://www.oice.uestc.edu.cn/en/ University of Electronic Science and Technology of China] and [http://www.springeropen.com/ Springer Open], it converted to OA in 2011. As of 04/16/2012 the journal was still OA, publishing issues.
+
+*[http://www.journals.elsevier.com/physics-letters-b/ Physics Letter B]. Published by [http://www.elsevier.com/ Elsevier]. Since 2014 the journal is OA and funded by SCOAP<sup>3</sup>. As of 2016, the journal was still OA.
+
+* [http://pirineos.revistas.csic.es/index.php/pirineos Pirineos]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+*[http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291467-7652 Plant Biotechnology Journal]. Published by [https://www.sebiology.org/ Society for Experimental Biology], [http://www.aab.org.uk/ Association of Applied Biologists] and [http://www.wiley.com/WileyCDA/ John Wiley & Sons Ltd].
+
+*[http://www.polarresearch.net/index.php/polar Polar Research], of the [http://www.npolar.no/en/ Norwegian Polar Institute]. Published by [http://www.co-action.net/ Co-Action Publishing], it [http://www.iwr.co.uk/academic-and-humanites/3010610/Peer-reviewed-journal-Polar-Research-goes-open-access converted] to OA in January, 2011. As of 04/25/2012 the journal was still OA, publishing issues.
+
+*[http://www.press.jhu.edu/journals/portal_libraries_and_the_academy/ portal: Libraries and the Academy], of the [http://www.press.jhu.edu/index.html Johns Hopkins University Press]. Published by [http://muse.jhu.edu/ Project MUSE], it [http://www.press.jhu.edu/journals/press_releases/summaries/PLA_access.pdf provided] OA versions of "copy-edited versions of all accepted articles" as of April, 2010. As of 04/09/2012 the journal was still providing these preprints OA.
+
+*[http://ptp.oxfordjournals.org/ Progress of Theoretical and Experimental Physics]. Published by [http://www.oxfordjournals.org/en/ Oxford University Press] and the [http://www.jps.or.jp/english/ Physical Society of Japan] the journal converted to OA in 2013. This journal succeeds the journal Progress of Theoretical Physics. Since 2014 all High-Energy Physics articles are funded by SCOAP<sup>3</sup>. As of 2016, the journal was still OA.
+
+* [http://www.pulmononline.org/ Pulmon: The Journal of Respiratory Sciences]. Published by the [http://www.calicutmedicalcollege.ac.in/ Calicut Medical College], it converted to OA on March, 2006. As of 09/15/2008 the journal was still OA,  publishing issues.
+
+==R==
+* [http://www.ub.uit.no/baser/rangifer/index.php Rangifer]. Published by the [http://www.rangifer.no/eng/about-nor.html Nordic Council for Reindeer Husbandry Research], it converted to OA on July, 2008. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [http://www.researchinlearningtechnology.net/index.php/rlt Research in Learning Technology]. Published by [http://www.co-action.net/ Co-Action Publishing] for the [http://www.alt.ac.uk/ Association for Learning Technology]. It converted to OA on 1/1/2012 as described [http://www.alt.ac.uk/researchinlearningtechnology2012 here], switching publishers from Taylor and Francis. All back issues became OA as well.
+
+* [http://www.veterinaria.org/revistas/recvet/ RECVET Revista Electronica de Clinica Veterinaria]. Published by the [http://www.veterinaria.org/ Veterinaria.org]- (Veterinaria Organización), it converted to OA on Enero, 2006. As of 22/12/2008 the journal was still OA, publishing issues.
+
+* [http://www.veterinaria.org/revistas/redvet/ REDVET Revista Electronica de Veterinaria]. Published by the [http://www.veterinaria.org/ Veterinaria.org]- (Veterinaria Organización), it converted to OA on Mayo, 1996. As of 22/12/2008 the journal was still OA, publishing issues.
+ 
+* [http://www.scielo.cl/scielo.php?script=sci_serial&pid=0718-2295&nrm=iso&lng=en Revista Chilena de Literatura (La)]. Published by [http://www.scielo.br/scielo.php?lng=en SciELO], it converted to OA creating an online version on August, 2005 and has retained a TA print version. As of 10/22/2008 the journal was still OA, publishing issues.
+
+* [http://rdtp.revistas.csic.es/index.php/rdtp Revista de Dialectología y Tradiciones Populares](RDTP). Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears]to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [http://revistadeindias.revistas.csic.es/index.php/revistadeindias Revista de Indias]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears]to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [http://revistadeliteratura.revistas.csic.es/index.php/revistadeliteratura Revista de literatura]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears]to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [http://revistademetalurgia.revistas.csic.es/index.php/revistademetalurgia Revista de Metalurgia]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears]to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [http://redc.revistas.csic.es/index.php/redc Revista española de Documentación Científica]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears]to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+* [http://revintsociologia.revistas.csic.es/index.php/revintsociologia Revista Internacional de Sociología]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears]to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+*[http://www.thericejournal.com/ Rice]. Published by [http://www.springeropen.com/ SpringerOpen]. It converted to OA in 2012. As of 2015, the journal was still OA, publishing issues.
+
+==S==
+* [http://www.hindawi.com/journals/srcm/ Sarcoma]. Published by [http://www.hindawi.com/ Hindawi Publishing], it converted to OA on February 2006. As of 09/15/2008 the journal was still OA, publishing issues.
+
+* [http://www.sjtrem.com/ Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA on July, 2008. As of 09/12/2008 the journal was still OA, publishing issues.
+
+* [http://www.iop.org/EJ/journal/stam Science and Technology of Advanced Materials]. Published by Japan's [http://www.nims.go.jp/eng/ National Institute for Materials Science], it converted to OA on January, 2008. As of 10/20/2008 the journal was still OA, publishing issues.
+
+*[http://www.springer.com/life+sciences/journal/11427 Science China Life Sciences]. Published by [http://www.scichina.com/english/ Science China Press] and [http://www.springeropen.com/ Springer Open], it [http://www.eurekalert.org/pub_releases/2011-02/s-sji022211.php converted] to OA in 2011. As of 04/16/2012 the journal was still OA, publishing issues.
+
+* [http://scientiamarina.revistas.csic.es/index.php/scientiamarina Scientia Marina]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+*[http://ojs.abo.fi/index.php/scripta Scripta Instituti Donneriani Aboensis] Published by [https://openlibrary.org/publishers/Donner_Institute_for_Research_in_Religious_and_Cultural_History Donner Institute for Research in Religious and Cultural History].
+
+* [http://sefarad.revistas.csic.es/index.php/sefarad Sefarad]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+*[http://www.las.org.sg/wp/resources/publications/sjlim1/ Singapore Journal of Library & Information Management]. Published by the [http://www.las.org.sg/wp/ Library Association of Singapore] it [http://blogs.uct.ac.za/blog/celias/2009/08/07/singapore-journal-of-library-and-information-management converted] to OA in July, 2009. As of 04/09/2012 the journal was still OA, publishing issues.
+
+*[https://sajbm.org/index.php/sajbm/ South African Journal of Business Management]. Published by the [https://www.usb.ac.za/ Stellenbosch University Business School] converted to OA in April 2018. 
+
+*[http://www.journals.elsevier.com/stem-cell-research/ Stem Cell Research]. Published by [http://www.elsevier.com/ Elsevier], it converted to OA in 2007. As of 05/13/2015, the journal was still OA, publishing issues.
+
+*[http://www.sibios-issb.org/publications-2/subterranean-biology/ Subterranean Biology]. Originally published by the International Society for Subterranean Biology, it [http://www.pensoft.net/news.php?n=244 converted to OA] in April, 2013 and is now [http://www.pensoft.net/journals/subtbiol/ published by Pensoft] on behalf of the society. As of 04/05/2015, the journal was still OA, publishing issues.
+
+*[http://www.http://sjes.springeropen.com/ Swiss Journal of Economics and Statistics]. Originally published by the Swiss Society of Economics and Statistics, it converted to OA in 2017 and is now published by [https://www.springeropen.com/ Springer Open] on behalf of the society. As of 24/07/2017, the journal was still OA, publishing issues.
+
+==T==
+* [http://tp.revistas.csic.es/index.php/tp Trabajos de Prehistoria]. Published by the [http://www.csic.es/ Consejo Superior de Investigaciones Científicas]- (Spanish National Research Council, CSIC), it [http://www.earlham.edu/~peters/fos/2007/06/spanish-research-council-converts-12.html appears] to have converted to OA sometime after 2006. As of 10/20/2008 the journal was still OA, publishing issues.
+
+*[http://www.tellusa.net/index.php/tellusa/index Tellus A/B]. Owned by the [http://www.misu.su.se/imi/imi.html International Meteorological Institute in Stockholm] and published by [http://www.co-action.net/ Co-Action Publishing], it [http://www.tellusa.net/index.php/tellusa/article/view/16068 converted] to OA as of January 1, 2012. As of 2/8/2012 the journal was still OA, publishing issues.
+
+*[http://pi.library.yorku.ca/ojs/index.php/tessera Tessera]. Published by [http://pi.library.yorku.ca/ojs/index.php/ydj York University Libraries], it [http://www.yorku.ca/yul/news/?p=1690 converted] to OA in January 2011. As of 4/4/2012 the journal was still OA; the entire archive is available for the duration of publication, from its inception in 1984 to the final issue in 2005.
+
+*[http://onlinelibrary.wiley.com/journal/10.1111/%28ISSN%291759-7714/ Thoracic Cancer]. Published by the [http://www.wiley.com/ Wiley], it converted to OA on November 15, 2015. The journal is the official publication of the Chinese Society of Lung Cancer and the International Chinese Society of Thoracic Surgery.  It is endorsed by the Korean Association for the Study of Lung Cancer and the Hong Kong Cancer Therapy Society. As of 2015, the journal was still OA, publishing issues.
+
+*[https://tilburglawreview.com Tilburg Law Review]. Formerly published by Brill, it [https://journaltransfer.issn.org/TID/1547 converted] to being fully OA with a change in publisher to Ubiquity Press in mid-2018.
+
+*[http://triquarterly.org/ TriQuarterly Online]. Published by [http://www.scs.northwestern.edu/grad/cw/ Northwestern University School of Continuing Studies], it [http://chronicle.com/article/Literary-Circles-Reel-at/48612/ converted] to OA in September, 2009. As of 4/9/2012 the journal was still OA, publishing issues.
+
+*[http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?reload=true&punumber=5971803 Tsinghua Science and Technology Journal]. Owned by [http://www.tsinghua.edu.cn/publish/newthuen/ Tsinghua University].
+
+==V==
+* [https://dl.sciencesocieties.org/publications/vzj Vadose Zone Journal]. Published by ACSESS Digital Library, it converted to OA in January, 2018.
+* [http://www.veterinaryresearch.org/ Veterinary Research]. Published by [http://www.biomedcentral.com/ BioMed Central], it converted to OA in January, 2011. As of 01/01/2011 the journal was still OA, publishing issues.
+
+==W==
+*[http://www.waojournal.org World Allergy Organization Journal (WAO Journal)]. Published by [http://www.biomedcentral.com BioMed Central], it [http://journals.lww.com/waojournal/pages/default.aspx converted] to OA from [http://www.lww.co.uk/ Lippincott Williams & Wilkins], publishing with BioMed Central from 2013.
+
+==Z==
+*[http://www.naturkundemuseum-berlin.de/en/institution/publikationen/zoosystematics-and-evolution/ Zoosystematics and Evolution]. Originally [http://onlinelibrary.wiley.com/journal/10.1002/%28ISSN%291860-0743a published by Wiley], it [http://www.naturkundemuseum-berlin.de/en/whats-on/news/neueste-nachrichten/?tx_ttnews%5Btt_news%5D=347 converted to OA] in January, 2014 and is now [http://www.pensoft.net/journals/zse/ published by Pensoft]. As of 04/05/2015, the journal was still OA, publishing issues.
+
+==See also==
+* [https://w.wiki/BdV List of journals flipped to open access] in Wikidata.
