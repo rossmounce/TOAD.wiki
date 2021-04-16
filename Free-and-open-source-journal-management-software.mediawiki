@@ -1,0 +1,45 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* This is a list of free and open-source journal management software.  When possible, include the name of the individual or organization behind it.
+
+* Alphabetical.
+
+* Related lists on OAD: (1) [[Free and  open-source repository software]], (2) [[Free and open-source tools for OA]], (3) [[OA journal business models]], (3) [[OA journal launch services]].
+
+[[Category:Lists about journals]] [[Category:Lists about software]] [[Category:Tools for OA]]
+
+
+----
+
+
+* [http://www.ambraproject.org/ Ambra].  Formerly part of Topaz (below), but forked.
+
+* [http://annotum.org/ Annotum]. A WordPress theme for a JATS-based workflow.
+
+* [http://cleo.cnrs.fr/ CLEO] Various tools related to revues.org and Lodel (see Lodel below) can be found in this site. In French.
+
+* [http://www.diva-portal.org/about.xsql DiVA].  From the the [http://epc.ub.uu.se/ Electronic Publishing Centre] at Uppsala University Library.
+
+* [http://dpubs.org/ DPubS].  From Cornell University Library and Pennsylvania State University Libraries and Press.
+
+* [http://drupal.org/project/ejournal E-Journal].  From [http://drupal.org/ Drupal].
+
+* [https://dev.livingreviews.org/projects/epubtk/ ePublishing Toolkit].  From the [http://www.mpg.de/ Max Planck Gesellschaft].
+
+* [http://developer.berlios.de/projects/gapworks/ GAPworks].  From [http://www.sub.uni-hamburg.de/gap/ German Academic Publishers] (GAP).
+
+* [http://www.hjournal.org/download HyperJournal].  From the University of Pisa.
+
+* [https://janeway.systems/ Janeway]. Janeway is a journal management system developed by the [https://ctp.bbk.ac.uk/ Centre for Technology and Publishing] and the [https://www.openlibhums.org/ Open Library of Humanities] at [https://www.bbk.ac.uk/ Birkbeck, University of London].
+
+* [http://www.lodel.org/ Lodel].  Lodel is the publishing software behind [http://revues.org Revues.org].
+
+* [http://openacs.org/ OpenACS]
+
+* [http://pkp.sfu.ca/ojs/ Open Journal Systems].  From the [http://pkp.sfu.ca/ Public Knowledge Project].
+
+* [https://peerlibrary.org PeerLibrary]. UC Berkeley
+
+* [http://www.scix.net/sops.htm SOPS].  From [http://www.scix.net/ SciX].
+
+* [http://www.topazproject.org/trac/wiki Topaz].  From the [http://www.plos.org/ Public Library of Science].  Also see Ambra, above.
