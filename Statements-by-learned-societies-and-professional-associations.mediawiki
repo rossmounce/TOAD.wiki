@@ -1,0 +1,51 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* This list is a public statements, not operational policies.  It may include statements by learned societies and professional associations in any language, whether they are favorable or unfavorable to open access. 
+* For publisher ''policies'' on OA, including those of society publishers, see the [http://www.sherpa.ac.uk/romeo.php SHERPA RoMEO database].  For funder policies, see the [http://www.sherpa.ac.uk/juliet/ SHERPA Juliet database], the [http://www.biomedcentral.com/info/authors/funderpolicies BioMed Central table], or the [http://www.eprints.org/openaccess/policysignup/ ROARMAP list].
+* When possible, please include the date of adoption or publication.
+* When a statement is long, please include pointers to the section(s) most relevant to OA.
+* Alphabetical by organization. 
+* Related list in OAD:  [[Declarations in support of OA]].
+
+[[Category:Lists about institutions]] [[Category:Lists about policies]]
+
+----
+
+* [http://www.apa.org/journals/ American Psychological Association]. See its policy, [http://www.apa.org/journals/authors/posting.html Posting Articles on the Internet], June 1, 2001; updated June 1, 2002.
+
+* [http://www.alpsp.org/ Association of Learned and Professional Society Publishers]. 
+** See the [http://www.alpsp.org/grantli.pdf model "license to publish"] that it recommends for use by society journals. 
+** See its [http://www.alpsp.org/news/openaccpositionstatementoct03.pdf public statement] on open access. (It is dated August 27, 2003, apparently the date the ALPSP board adopted it, but it was not released until October 27, 2003.) It encourages society publishers to experiment with open access. 
+
+* [http://www.bcla.bc.ca/ British Columbia Library Association].  See its [http://www.bcla.bc.ca/ipc/Resolutions/2004-openaccess-passed.pdf Resolution on Open Access], April 2004. 
+
+* [http://www.cla.ca/ Canadian Library Association]
+
+** [http://www.cla.ca/AM/Template.cfm?Section=Position_Statements&Template=/CM/ContentDisplay.cfm&ContentID=5306 CLA Position Statement on Open Access for Canadian Libraries], adopted May 21, 2008. (link to be updated when posted on CLA website)
+
+* [http://www.fedcan.ca/ Canadian Federation for the Humanities and the Social Sciences].  See its [http://www.fedcan.ca/english/pdf/advocacy/OpenAccessPosition-e.pdf Position on Open Access], adopted March 25, 2006.
+
+* [http://www.caul.edu.au/ CAUL (Council of Australian University Librarians)] [http://www.caul.edu.au/content/upload/files/scholcomm/OpenScholarship2010.doc Statement on Open Scholarship].  Adopted 17 September, 2010. 
+
+* [http://www.chemistswithoutborders.org/ Chemists Without Borders]. See its [http://chemistswithoutborders.blogspot.com/2006/10/open-chemistry-position-statement.html Open Chemistry Position Statement], October 12, 2006.
+
+* [http://www.ercim.org/ European Research Consortium for Informatics and Mathematics] (ERCIM). See its [http://www.ercim.org/publication/Ercim_News/enw64/ercim-oa.html Statement on Open Access], January 2006.
+
+* [http://www.mathunion.org/ International Mathematical Union]
+** See its [http://www.mathunion.org/IMU_Committees/call_authors.html endorsement] of "open access" as a goal for all mathematical literature, May 15, 2001. 
+** Also see its [http://www.maths.qmw.ac.uk/~wilfrid/copyrightdoc.pdf copyright advice] for mathematicians; see especially point 3.c from the Executive Summary. Also see the IMU's [http://www.mathunion.org/IMU_Committees/want_pub.html short version] of the Hodges checklist. 
+
+* [http://www.iupap.org/index.html International Union of Pure and Applied Physics]
+** See the [http://www.iupap.org/finalrep.html Report of an IUPAP working group on scholarly communication], July 2001, which made recommendations. Also see the [http://publish.aps.org/reports/ltaddp_report.html report] on a subsequent November 2001 meeting which adopted steps toward the realization of the July recommendations. 
+
+* [http://wwwsoc.nii.ac.jp/anul/index-e.html Japan Association of National University Libraries]. See its [http://wwwsoc.nii.ac.jp/anul/j/operations/requests/statement_09_03_16_e.pdf JANUL Statement on Open Access -Pursuing New Scholarly Communication-], March 16, 2009.
+
+* [http://www.mlanet.org/ Medical Library Association]. See its [http://www.mlanet.org/government/info_access/openaccess_statement.html Statement on Open Access], October 7, 2003. 
+
+* [http://www.riha-institutes.org/ Research Institutes in the History of Art].  See its [https://web.archive.org/web/20110727221051/http://www.riha-institutes.org/resolutioncopyright.html Resolution on Copyright], November 8, 2008.
+
+* [http://www.knaw.nl/ Royal Netherlands Academy of Arts and Science - KNAW].  See its policy on open access and digital preservation of publications and research data [http://www.knaw.nl/en/openaccess in English] or [http://www.knaw.nl/openaccess in Dutch], February 2011.
+
+* [http://brain.bio.msu.ru/cpbr8/robp.htm Russian Society of BioPsychiatry].  Until we can find the actual text of its statement on OA, here's a [http://www.biomedcentral.com/openaccess/news/?issue=6 news account] of it.
+
+* [http://www.electrochem.org/ The Electrochemical Society (ECS)]. [http://ecsdl.org/site/misc/oa.xhtml Plan for Open Access] and initiative to [http://www.electrochem.org/free-the-science Free the Science]. Officially unveiled at the 229th ECS Meeting in San Diego, CA, May 29-June 2, 2016.
