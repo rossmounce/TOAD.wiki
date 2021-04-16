@@ -1,0 +1,61 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* This is a list of online services to help repository managers share experiences, ideas, tips, solutions, and best practices.
+
+* Related lists on OAD:  (1) [[Discussion forums]], (2) [[Free and open-source repository software]], (3) [[Wikis about OA]].
+
+[[Category:Lists about repositories]] [[Category:Working for OA]]
+
+----
+
+* [http://leven.comp.utas.edu.au/AuseAccess/ AuseAccess wiki]. Launched by Arthur Sale.  For repository managers in the Australasian region.
+
+* [http://clobridgeconsulting.squarespace.com/BDRPWLR Building a Digital Repository Program with Limited Resources].  A TA book by Abby Clobridge, Chandos Publishing, 2010.
+
+* [http://cairss.caul.edu.au/ CAUL Australian Institutional Repository Support Service] (CAIRSS).  From the [http://www.caul.edu.au/ Council of Australian University Librarians] (CAUL).
+
+* [http://coar-repositories.org/ Confederation of Open Access Repositories] (COAR).  An international outgrowth of DRIVER.
+
+* [https://core.ac.uk/ CORE]. An worldwide aggregation service. 
+:* [https://core.ac.uk/intro/dashboard CORE Repositories Dashboard]. Allows repository managers take control over the harvested content.
+:* [https://core.ac.uk/intro/plugin CORE Recommender]. A repositories plug-in offering semantically similar documents. 
+:* [https://core.ac.uk/applications# CORE API]. Provides access to millions of open access research papers.
+
+* [http://www.dini.de/ag/e-pub/ DINI Working Group Electronic Publishing] brings together experts for repository-related issues and maintains an array of services such as the [http://www.dini.de/dini-zertifikat/ DINI Certificate for Document and Publication Services] or [http://www.dini.de/projekte/oa-netzwerk/ OA Network] which supports repositories in the certification process
+
+* [http://open-access.net/de_en/homepage/ German Information Platform Open Access.net] The platforms collects information, news and support material for several stakeholder groups of OA, including repository operators.
+
+* [http://drf.lib.hokudai.ac.jp/drf/index.php?Digital%20Repository%20Federation%20(in%20English)/ Digital Repository Federation in Japan (partly in English)] (DRF). 
+
+* Discussion lists:
+** [http://www.dspace.org/feedback/mailing.html#general DSpace-General].  From [http://dspace.org/ DSpace].  Discussions about non-technical aspects of building and running a DSpace repository.
+** [http://www.lsoft.com/SCRIPTS/WL.EXE?SL1=REPOMAN-L&H=LISTSERV.INDIANA.EDU REPOMAN-L]. A list for repository managers.
+
+* [http://www.driver-support.eu/pmwiki/index.php DRIVER Wiki].  From [http://www.driver-repository.eu/ DRIVER] (Digital Repository Infrastructure Vision for European Research). DRIVER also hosts the [http://www.driver-support.eu/mentor.html Mentor] program.
+
+* [http://www.eprints.org/community/ EPrints Community].  From [http://www.eprints.org/ EPrints].
+
+* [http://www.fedora.info/wiki Fedora Wiki].  From [http://www.fedora-commons.org/ Fedora Commons].
+
+* [http://www.ir-africa.info/ Institutional Repository Communication Platform] (IRCP).  From the [http://www.kit.nl/ Royal Tropical Institute] (KIT) and the [http://www.aau.org/ Association of African Universities] (AAU).
+
+* [http://groups.google.com/group/institutionalrepositoriescommunity-anz Institutional Repository Community - ANZ].  Launched by Alison Hunter.  Primarily for repository managers in Australia and New Zealand.
+
+* [http://repinf.pbwiki.com/ International Repositories Infrastructure wiki].
+
+* From [http://www.jisc.ac.uk/ JISC]:
+** [http://www.rsp.ac.uk/index Repositories Support Project].  
+*** Also see RSP's repository manager [https://arl.org/Lists/SPARC-OAForum/Message/5458.html buddying scheme].
+*** Also see the RSP [http://www.rsp.ac.uk/pmwiki/index.php wiki], for example, its [http://www.rsp.ac.uk/issueswiki/ list] of "objections or issues that are commonly raised with respect to depositing publications in institutional repositories [along with] some possible arguments for overcoming these objections."
+** [http://www.jiscinfonet.ac.uk/infokits/repositories/index_html Digital Repositories InfoKit].  Launched February 2010.
+** [http://www.rsp.ac.uk/grow/embedding/RTE-Projects/ JISCrte project].  "The JISC Repositories: take-up and embedding projects (#JISCrte) aim to improve institutional services that rely on the repository by enabling take-up of the lessons and benefits from the most successful repository applications, tools and good practice."
+
+* [http://www.vads.ac.uk/kultur2group/index.html Kultur II Group].  "Researchers and repository managers engaging with arts research deposit."  From the [http://www.vads.ac.uk/ Visual Arts Data Service] (VADS), a Research Centre at the [http://www.ucreative.ac.uk/ University for the Creative Arts].
+
+* From [http://www.sherpa.ac.uk/ SHERPA]:
+** [http://www.sherpa.ac.uk/advice/index.html Advice] 
+** [http://www.sherpa.ac.uk/guidance/partner-materials.html Guidance & Advocacy Materials from SHERPA's Partners & Affiliates]
+** [http://www.sherpa.ac.uk/news/staffandskillssecondrevision.html Repository Staff and Skills Set]
+** [http://www.ukcorr.org/ UKCoRR] (UK Council of Research Repositories). 
+
+* [http://www.lse.ac.uk/library/vif Version Identification Framework]. A framework of solutions for repository managers to version identification problems concerning most object types in repositories.  From [http://www.jisc.ac.uk/ JISC].
