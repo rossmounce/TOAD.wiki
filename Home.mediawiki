@@ -24,8 +24,6 @@ OAD is a wiki and we count on our users to keep these lists accurate, comprehens
 | '''Add or update content''': If you would like to edit this github hosted copy of the Open Access Directory, please contact Ross Mounce at: ross.mounce@gmail.com , give him your github username and he will give you edit access to this repo/wiki. Editors welcome.  
 |-
 |'''New to wikis?''': Use the following links to get started: 
-:* [http://web.simmons.edu/~gslislab/tutorials/request_account/request_account.htm OAD wiki tutorial - how to create an OAD account]
-:* [http://web.simmons.edu/~gslislab/tutorials/add_new_item/add_new_item.htm OAD wiki tutorial - how to edit content at the OAD]
 :* [https://www.youtube.com/watch?v=-dnL00TdmLY Wikis in plain english] 
 :* [https://www.mediawiki.org/wiki/Help:Formatting Formatting wiki pages]
 :* [http://en.wikipedia.org/wiki/Wikipedia:Tutorial Insert content]
