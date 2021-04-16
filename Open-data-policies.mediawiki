@@ -1,0 +1,44 @@
+*Articles and resources on open data policies
+*Funders with open data policies
+*Institutions / projects with open data policies
+*Journals with open data policies
+
+
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory]. 
+
+* This is a list in progress of information about open data policies, including case studies and guidelines, links to institutional open data policies, such as those at colleges and universities and government organizations, as well as journals with open data policies. These policies set guidelines and rules to allow transparent public access to institutional and organizational information.
+
+* The Freedom of Information Act broke ground for more transparent government information in the United States. "For a long time now, there's been too much secrecy in this city... The old rules said that if there was a defensible argument for not disclosing something to the American people, then it should not be disclosed. That era is now over." --President Obama on the Freedom of Information Act, January 21, 2009
+
+
+
+
+[[Category:Lists about data]]  
+
+----
+{| align="right"
+  | __TOC__
+  |}
+
+==Open Data Information==
+* [http://www.rcfp.org/federal-open-government-guide United States Federal Open Government Guide] Freedom of Information Act
+* [http://opengovernmentinitiative.org/ Open Government Initiative] Model Open Government Policies
+* [http://wiki.civiccommons.org/Open_Data_Guidelines Open Data Guidelines] List of Links to Resources on Guidelines
+* [http://www.cam.ac.uk/research/features/open-and-transparent/ Open Knowledge Foundation (OKF)] Cambridge University
+
+==Institutional Open Data Policies==
+===Government===
+* [http://www.whitehouse.gov/open/documents/open-government-directive United States] United States Federal Government
+
+===Higher Education===
+* [http://yoda.yale.edu/ Yale University] Yale University Open Data Access (YODA) Project
+
+==Open Data Initiatives==
+* [http://sf.streetsblog.org/2009/12/16/new-website-prompts-transit-agencies-to-open-data-to-the-public/ City Transit] New Website Prompts Transit Agencies to Open Data to the Public
+* [http://2011.nycbigapps.com/ Big Apps] NYC Big Apps 3.0
+* [http://www.citygoround.org/apps/ City Go Round] City Transit Apps
+* [https://data.sfgov.org/ San Francisco Data] Open data on city department activity
+* [http://sf.streetsblog.org/2010/01/05/how-google-and-portlands-trimet-set-the-standard-for-open-transit-data/ Portland, OR Transit]  How Google and Portland’s TriMet Set the Standard for Open Transit Data
+
+==See also==
+* Wikidata: [https://www.wikidata.org/wiki/Q50184999 open data policy (Q50184999)]
