@@ -1,0 +1,98 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* This is a list of materials for teaching, explaining or marketing open access.  One purpose is to identify materials that individuals can mine for ideas for their own presentations about open access (with attribution to the original authors of course). So please don't add any materials to the list that you aren't willing to share. 
+
+* Please indicate file formats so that users can judge whether items can be edited or mashed up. When making your own materials, please use editable formats (HTML, Word, ODF, PPT) instead of non-editable PDF whenever possible!
+
+* Adding information to the OAD is easy. See our [[Help|help]] section and [[Contact OAD|contact us]] if you still have questions. 
+
+* Related lists in OAD: (1) [[Audio about OA]], (2) [[Events celebrating Open Access Day]], (3) [[Events celebrating Open Access Week]], (4) [[Video about OA]].
+
+[[Category:Advocacy for OA]]
+
+----
+
+{| align="right"
+  | __TOC__
+  |}
+
+== Open Access Day (2008)==
+
+* [http://openaccessday.org Open Access Day home page].  From [http://www.plos.org/ PLoS], [http://www.arl.org/sparc SPARC], and [http://freeculture.org/ Students for Free Culture].
+
+* [http://openaccessday.org/2008/09/12/548/ We support OA Day] by [http://www.arl.org/sparc SPARC] (PDF)
+
+* [http://openaccessday.org/wp-content/uploads/oa-day-backdrop.ppt OA Day PowerPoint template] (PPT)
+
+* [http://openaccessday.org/wp-content/uploads/open-access-day-bookmark.pdf OA Day bookmark] by a librarian at UC-Berkeley (PDF)
+
+* [http://openaccessday.org/wp-content/uploads/final-oa-button.pdf Open Access button design] (PDF)
+
+* [http://openaccessday.org/wp-content/uploads/oa-day-word.doc OA Day stationery template] (Word)
+
+* [http://openaccessday.org/wp-content/uploads/we-support-oa-flyer.pdf We Support Open Access flyer] (PDF)
+
+== Open Access Week Programming Guides (2009) ==
+
+* [http://www.lib.umich.edu/copyright/open-access-week-2009-university-library Open Access Week 2009 at the University of Michigan Library]
+  
+* [http://www.openaccessweek.org/sample-program-tracks/ Sample tracks from Open Access Week 2009 organizers]
+
+== Slideshows ==
+
+* [http://digital.library.wisc.edu/1793/7206 What's Driving Open Access?] by Dorothea Salo (Keynote, PPT, PDF) (CC-BY)
+
+== Printable materials ==
+
+=== Booklets ===
+
+* [http://www.arl.org/sparc/bm%7Edoc/rr2008_pages.pdf The Right to Research] from SPARC (PDF)
+
+* [http://www.arl.org/createchange/bm~doc/createchange2003.pdf Create Change] from SPARC (PDF)
+
+* [http://www.arl.org/sparc/bm%7Edoc/SPARC_AuthorRights_Poster2006.pdf Author Rights] from SPARC (PDF)
+
+* [http://www.arl.org/sparc/bm%7Edoc/OpenAccess.pdf Open Access] from SPARC (PDF)
+
+=== Flyers and posters ===
+
+* [http://blog.openaccessanthropology.org/2008/02/06/self-archiving-made-easy-for-anthropologists/ Self Archiving Made Easy for Anthropologists] by Kerim Friedman (PDF, MS Word, plain text)
+
+* [http://www.arl.org/sparc/bm~doc/SPARC_AuthorRights_Poster2006.pdf Author Rights] from SPARC (PDF)
+
+* Caring for Digital Works flyer by Dorothea Salo ([http://uwdcc.library.wisc.edu/minds/documents/flyer1.pdf grayscale PDF], [http://uwdcc.library.wisc.edu/minds/documents/flyer1.png grayscale PNG], [http://uwdcc.library.wisc.edu/minds/documents/flyer1color.pdf color PDF], [http://uwdcc.library.wisc.edu/minds/documents/flyer1color.png color PNG])
+
+* E-reserves flyer by Dorothea Salo ([http://uwdcc.library.wisc.edu/minds/documents/ereserves.pdf color PDF], [http://uwdcc.library.wisc.edu/minds/documents/ereserves.png color PNG])
+
+* [http://open-access.net/fileadmin/downloads/Informationsflyer_zu_OA_en.pdf Flyer on Open Access] from the [http://open-access.net/de_en/homepage/ information platform open-access].
+
+=== Printable bookmarks ===
+
+* [http://www.createchange.org/about/downloads.shtml Create Change bookmarks] by SPARC (Word, PDF)
+
+== Web pages and linklists ==
+
+* [http://osc.hul.harvard.edu/links.html Harvard University Library Office for Scholarly Communication links page]
+* [http://www.developing-oa-journals.org/resources.php Annotated links to useful resources for open access projects.  Organized by David Solomon]
+
+== Other ==
+
+* [http://www.arl.org/sc/brownbag/index.shtml Brownbag Discussion Guide Series] by SPARC
+
+* [http://www.earlham.edu/~peters/fos/overview.htm Open Access Overview] by Peter Suber
+
+* [http://www.earlham.edu/~peters/fos/brief.htm A Very Brief Introduction to Open Access] by Peter Suber (includes links to translations in 15 languages)
+
+* [http://www.slais.ubc.ca/COURSES/syllabi/07-08-st1/l559k.htm Open Access Class Syllabus] by Heather Morrison [http://weblogs.elearning.ubc.ca/slais2008/ OA Class 2008 Student Blogs & Wikis]
+
+* [http://weblogs.elearning.ubc.ca/LIBR559L/ Topics in Scholarly Communications class LIBR 559L blog] by Heather Morrison [http://www.slais.ubc.ca/COURSES/syllabi/07-08-wt2/l559L.htm LIBR 559L Syllabus] [http://ojs.library.ubc.ca/index.php/libr559l Student sample journal]
+
+* [http://www.eln.bc.ca/view.php?id=1651 Open Access and Free Journals in OutLook OnLine] Links to 5 shareable learning objects on how to find open access and free journals from a provincial union database.  Links to free MARC records for over 5,000 open access and free journals.
+
+*[http://www.mdpi.com/1420-3049/11/7/496/  Delayed Open Access or Permanent Non-Open Access]
+
+*[http://www.tilburguniversity.nl/services/lis/ticer/09carte/publicat/17Swan_paper.pdf Open Access Advocacy: A Checklist for Research Libraries] By Swan, Alma. - In: Digital Libraries à la Carte : 28 July - 5 August 2009 / ed. Jola G.B. Prinsen. - Tilburg: Ticer, 2009. ISSN 1877-1343
+
+*[http://duraspace.org/oaweek.php Open Technologies in Support of Open Access] By [http://www.duraspace.org DuraSpace]
+
+*[http://libra.virginia.edu/catalog/libra-oa:7360 Increasing Faculty Awareness of Open Access in 5 Minutes or Less] by Ellen Ramsey, University of Virginia
