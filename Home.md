@@ -1,4 +1,4 @@
-[[Image:Oad2.jpeg‎|180px|left]] 
+[[Image:Oad2.jpeg‎|left]] 
 
 <H1> <font color="steelblue" face="arial">  '''Open Access Directory''' </font> </H1> 
 
