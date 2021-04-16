@@ -222,7 +222,7 @@
 
 |-
 | [https://opensciencemooc.eu/ Open Science MOOC] ([https://perma.cc/HGX5-PJ2W perma.cc])
-| Jon Tenant
+| Jon Tennant
 | English
 | 2017
 | Developed by [https://opensciencemooc.eu/people/ volunteers].
