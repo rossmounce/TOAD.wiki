@@ -1,6 +1,9 @@
-This list is part of the [[http://oad.simmons.edu Open Access Directory]].
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
 
 ----
+{| align="right"
+  | __TOC__
+  |}
 
 * This is a list of organizations which make OA advocacy a significant part of their mission.  For this purpose, advocacy goes beyond ''providing'' OA to other forms of ''promoting'' OA.  
 <!-- ** Providing OA is a primary way of promoting OA.  However, many organizations provide OA and the purpose of this list is to identify the smaller number of organizations that promote OA in other ways. -->
