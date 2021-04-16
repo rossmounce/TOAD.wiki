@@ -1,0 +1,220 @@
+[[File:oad2.jpeg|60px]] This list is part of the [[Main Page | Open Access Directory]].
+
+----
+{| align="right"
+  | __TOC__
+  |}
+
+
+* This is a list of active (currently published), full (non-hybrid) open-access journals published or hosted by libraries. Please note connections to scholarly societies or other outside organizations when applicable.
+
+* Related lists:
+** [https://pkp.sfu.ca/ojs/ojs-usage/ojs-map/ Journals using Open Journal Systems], from the [https://pkp.sfu.ca/ Public Knowledge Project]. 
+** [https://librarypublishing.org/directory-year/directory-2018/ Library Publishing Directory 2018], from the [https://librarypublishing.org/ Library Publishing Coalition].
+** [https://docs.google.com/spreadsheets/d/1A52hoXkXwvhQGpmVi1z2zcDRTTOZqEPdY_PHV9nY6kc/edit#gid=1 Open-access journals published by scholarly societies], from the [https://cyber.harvard.edu/hoap/Societies_and_Open_Access_Research Societies and Open Access Research (SOAR) project].
+* Queries on Wikidata:
+** [https://w.wiki/Bam OA journals powered by OJS] and [https://w.wiki/Bao Open access journals powered by free software] on Wikidata, mostly from DOAJ data.
+** [https://w.wiki/Bap Universities which are also open access publishers] on Wikidata, mostly from DOAJ and SOAR data ([https://w.wiki/BfS see on a map]).
+** [https://w.wiki/Baq Open access journals which are also society journals] on Wikidata, mostly from SOAR data.
+** [https://w.wiki/Bsy Open access journals which are owned by a non-profit entity] or [https://w.wiki/Bsz are published by one] on Wikidata, mostly from SOAR data.
+** [https://w.wiki/Bb5 APC-free open access journals under a free/libre copyright license] on Wikidata, mostly from SOAR data.
+
+* For real-time updates on library-based OA publishing, some not yet reflected here, follow the [http://tagteam.harvard.edu/hubs/oatp/tag/oa.libpub oa.libpub] tag of the [http://cyber.law.harvard.edu/hoap/Open_Access_Tracking_Project Open Access Tracking Project].
+
+[[Category:Lists about journals]] [[Category:Lists about publishers]] 
+
+==A==
+* [https://popups.uliege.be/0351-580X/index.php Acta stereologica]. Published by the Institute of Anatomy of the Slovenian Society for Stereology; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://escholarship.org/uc/alephucla Aleph, UCLA Undergraduate Research Journal for the Humanities and Social Sciences ]. Published on eScholarship, University of California.
+* [https://orb.binghamton.edu/alpenglowjournal/ Alpenglow: Binghamton University Undergraduate Journal of Research and Creative Activity]. Published by Binghampton University Library.
+* [http://ojs.unica.it/index.php/cisap América Crítica]. Published by University of Cagliari Library. 
+* [https://journals.library.unt.edu/index.php/indicstudies American Journal of Indic Studies (AJIS)]. Hosted by University of North Texas Libraries and published by the American Academy of Indic Studies (AAIS).
+* [https://andererseits.library.duke.edu/ andererseits : Yearbook of Transatlantic German Studies]. Published by Duke University Libraries.
+* [https://popups.uliege.be/0037-9395/index.php Annales de la Société géologique de Belgique ]. Published by the Société géologique de Belgique; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://popups.uliege.be/2034-8517/index.php AnthropoChildren: ethnographic perspectives in children & childhood ]. Published by Université de Liège; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [http://ojs.unica.it/index.php/anuac Anuac]. Published by University of Cagliari Library.
+* [https://ojs.aut.ac.nz/applied-finance-letters/ Applied Finance Letters]. Published by Auckland University of Technology Library.
+* [https://escholarship.org/uc/uclalaw_apalj Asian Pacific American Law Journal ]. Published on eScholarship, University of California.
+
+==B==
+* [https://escholarship.org/uc/backbone BackBone ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/bling_formal_linguistics Berkeley Papers in Formal Linguistics ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucb_crp_bpj Berkeley Planning Journal ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucbgse_bre Berkeley Review of Education ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/our_bsj Berkeley Scientific Journal ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/our_buj Berkeley Undergraduate Journal ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucbclassics_bujc Berkeley Undergraduate Journal of Classics ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/biogeographia Biogeographia – The Journal of Integrative Biogeography ]. Published on eScholarship, University of California.
+* [https://popups.uliege.be/1780-4507/ Biotechnologie, Agronomie, Société et Environnement (BASE)]. Published by Université de Liège. Gembloux Agro-Bio Tech; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://popups.uliege.be/1782-2041/ Bulletin d'analyse phénoménologique ]. Published by Université de Liège. UR "Phénoménologies"; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://popups.uliege.be/0770-7576/ Bulletin de la Société géographique de Liège ]. Published by the Société Géographique de Liège; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://popups.uliege.be/0037-9565/index.php Bulletin de la Société royale des sciences de Liège ]. Published by the Société royale des sciences de Liège; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://vivliofika.library.duke.edu/ ВИВЛIОθИКА: E-Journal of Eighteenth-Century Russian Studies]. Published by Duke University Libraries.
+* [https://journals.unibo.it/riviste/ 40+ journals on journals.unibo.it] University of Bologna.
+
+==C==
+* [https://popups.uliege.be/1370-2262/index.php C@hiers du CRHIDI ]. Published by Université Saint-Louis. Centre de Recherches en Histoire du Droit et des Institutions; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://popups.uliege.be/1784-6390/index.php Cahiers de Sciences politiques de l'ULg ]. Published by Université de Liège. Département de science politique; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://popups.uliege.be/2295-0311/index.php Cahiers Mémoire et Politique ]. Published by Université de Liège. Mémoire et Politique; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://escholarship.org/uc/anrcs_californiaagriculture California Agriculture ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ismrg_cisj California Italian Studies ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/cjpp California Journal of Politics and Policy ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/italian_ucla_carteitaliane Carte Italiane ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/uclalaw_cllr Chicana/o Latina/o Law Review ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/uciem_cpcem Clinical Practice and Cases in Emergency Medicine ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/irows_cliodynamics Cliodynamics ]. Published on eScholarship, University of California.
+* [https://collective-dynamics.eu Collective Dynamics]. Published by the Central Library of Forschungszentrum Jülich.
+* [https://ejournals.bc.edu/ojs/index.php/colloquium/ Colloquium: The Political Science Journal of Boston College]. Published by Boston College Library.
+* [https://digitalcommons.acu.edu/conversations Conversations: A Graduate Student Journal of the Humanities, Social Sciences, and Theology ]. Published by the ACU Library, Abilene Christian University.
+* [https://scholarship.sha.cornell.edu/crer/ Cornell Real Estate Review]. Published by Cornell University Library. Founded in 2002. A student-managed publication.
+* [https://scholar.lib.vt.edu/ejournals/CTETE/ Council on Technology and Engineering Teacher Education Research Monograph Series ]. Published by the University Libraries at Virginia Tech.
+* [https://escholarship.org/uc/uclaspa_criticalplanning Critical Planning ]. Published on eScholarship, University of California.
+* [https://culanth.org/ Cultural Anthropology]. Published by Duke University Libraries, on behalf of the Society for Cultural Anthropology, a section of the American Anthropological Association (AAA).
+* [http://ojs.unica.it/ ~10 journals in ojs.unica.it] University of Cagliari.
+
+==D==
+* [https://escholarship.org/uc/dmj Dance Major Journal ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/doj Dermatology Online Journal ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/diagonal Diagonal: An Ibero-American Music Review ]. Published on eScholarship, University of California.
+* [https://digitalcommons.acu.edu/dialogue/ Dialogue & Nexus ]. Published by the ACU Library, Abilene Christian University.
+* [https://ejournals.bc.edu/ojs/index.php/dianoia/index Dianoia: The Undergraduate Philosophy Journal of Boston College]. Published by Boston College Library.
+* [http://digitalia.sbn.it/ DigItalia]. Published by the [[wikisource:w:MIBACT|MIBACT]] institute for the central catalog (national library system).
+* [https://digitalcommons.acu.edu/discernment Discernment: Theology and the Practice of Ministry]. Pubilshed by the ACU Library, Abilene Christian University.
+* [https://popups.uliege.be/2031-4981/index.php Dissensus ]. Published by Université de Liège. Département de philosophie; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+
+==E==
+* [https://escholarship.org/uc/uclalib_egj Electronic Green Journal ]. Published on eScholarship, University of California.
+* [https://ejournals.bc.edu/ojs/index.php/elements Elements]. A biannual undergraduate research journal which showcases original research completed by Boston College students in any discipline. Published by Boston College Library.
+* [https://popups.uliege.be/2030-6318/index.php Entomologie Faunistique - Faunistic Entomology ]. Published by Université de Liège. Gembloux Agro-Bio Tech; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+
+==F==
+* [https://popups.uliege.be/1374-3864/index.php Fédéralisme Régionalisme ]. Published by Université de Liège. Département de science politique; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://journals.le.ac.uk/ojs1/index.php/4edialog for(e)dialogue]. Published by University of Leicester Open Journals. 
+* [https://escholarship.org/uc/fb Frontiers of Biogeography ]. Published on eScholarship, University of California.
+
+==G==
+* [https://popups.uliege.be/1374-8505/index.php Geologica Belgica ]. Published by Geologica Belgica; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://popups.uliege.be/2593-6670/index.php Geologica Belgica Conference Proceedings ]. Published by Geologica Belgica; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://escholarship.org/uc/gis_globalsocieties Global Societies Journal ]. Published on eScholarship, University of California.
+* [https://orb.binghamton.edu/gobernar/ Gobernar: The Journal of Latin American Public Policy and Governance]. Published by Binghamton University Libraries.
+* [https://grbs.library.duke.edu/ Greek, Roman, and Byzantine Studies]. Published by Duke University Libraries.
+
+==H==
+* [https://escholarship.org/uc/uciart_hauntjournal HAUNT Journal of Art ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/himalayanlinguistics Himalayan Linguistics ]. Published on eScholarship, University of California.
+
+==I==
+* [https://ejournals.bc.edu/ojs/index.php/ital Information Technology and Libraries]. Published by Boston College Library.
+* [https://escholarship.org/uc/gseis_interactions InterActions: UCLA Journal of Education and Information Studies ]. Published on eScholarship, University of California.
+* [https://ejournals.bc.edu/ojs/index.php/ijahe International Journal of African Higher Education]. Published by Boston College Library. 
+* [https://escholarship.org/uc/uclapsych_ijcp International Journal of Comparative Psychology ]. Published on eScholarship, University of California.
+* [https://www.crimejusticejournal.com/index International Journal of Crime, Justice and Social Democracy]. Hosted by Queensland University of Technology (QUT) Library.
+* [https://ijcis.qut.edu.au/ International Journal of Critical Indigenous Studies]. Hosted by Queensland University of Technology (QUT) Library.
+* [https://ejournals.bc.edu/ojs/index.php/ihe International Higher Education]. Published by Boston College Library.
+* [https://escholarship.org/uc/sio_iod_issfs International Symposium on Stratified Flows ]. Published on eScholarship, University of California.
+
+==J==
+* [https://escholarship.org/uc/class_lta Journal for Learning through the Arts ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/jac Journal of Astronomy in Culture ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucmercedlibrary_jcgba Journal of California and Great Basin Anthropology ]. Published on eScholarship, University of California.
+* [https://journalcte.org/ Journal of Career and Technical Education ]. Hosted by the University Libraries at Virginia Tech.
+* [https://escholarship.org/uc/iocv_journalcitruspathology Journal of Citrus Pathology ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucsb_soc_jcmrs Journal of Critical Mixed Race Studies ]. Published on eScholarship, University of California.
+* [https://digitalcommons.acu.edu/jccfs Journal of Cross-Cultural Family Studies ]. Published by the ACU Library, Abilene Christian University.  Associated with the [https://www.figt.org/ Families in Global Transition (FIGT) Research Network ].
+* [https://escholarship.org/uc/uciem_jetem Journal of Education and Teaching in Emergency Medicine ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/uclalaw_jinel Journal of Islamic and Near Eastern Law ]. Published on eScholarship, University of California
+* [https://jlsrf.org/ Journal of large-scale research facilities (JLSRF)]. Published by the Central Library of Forschungszentrum Jülich.
+* [https://journals.le.ac.uk/ojs1/index.php/jlthe Journal of Learning and Teaching in Higher Education (JLTHE)]. Published by University of Leicester Open Journals.
+* [http://jpe.library.arizona.edu Journal of Political Ecology]. Published by University of Arizona Library since 1994. 
+* [https://scholar.lib.vt.edu/ejournals/JTE/ Journal of Technology Education ]. Hosted by the University Libraries at Virginia Tech.
+* [https://scholar.lib.vt.edu/ejournals/JOTS/ Journal of Technology Studies ]. Hosted by the University Libraries at Virginia Tech.
+* [https://escholarship.org/uc/acgcc_jtas Journal of Transnational American Studies ]. Published on eScholarship, University of California.
+* [https://journal-veterans-studies.org/ Journal of Veterans Studies ]. Published by the University Libraries at Virginia Tech.
+* [https://www.jlis.it/ JLIS (Italian Journal of Library, Archives, and Information Science)]. Published by University of Florence.
+
+==L==
+* [https://escholarship.org/uc/uccllt_l2 L2 Journal ]. Published on eScholarship, University of California.
+* [https://popups.uliege.be/2593-4228/index.php La Thérésienne : Revue de l’Académie royale de Belgique ]. Published by Académie royale des Sciences, des Lettres et des Beaux-Arts de Belgique; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://escholarship.org/uc/languagesofcaucasus Languages of the Caucasus ]. Published on eScholarship, University of California.
+* [https://popups.uliege.be/0457-4184/index.php Lejeunia, Revue de Botanique ]. Published by the Société Botanique de Liège; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://popups.uliege.be/2406-7202/index.php Les Cahiers de Muséologie ]. Published by Université de Liège. Séminaire de muséologie; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://journals.dartmouth.edu/cgi-bin/WebObjects/Journals.woa/1/xmlpage/1/issue Linguistic Discovery]. Published by Dartmouth College Library.
+* [https://escholarship.org/uc/sp_ptg_ucb_lucero Lucero ]. Published on eScholarship, University of California.
+
+==M==
+* [https://popups.uliege.be/0369-1799/index.php Mémoires de la Société Royale des Sciences de Liège ]. Published by the Société royale des sciences de Liège; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://escholarship.org/uc/ucla_spanport_mester Mester ]. Published on eScholarship, University of California.
+* [https://popups.uliege.be/2030-1456/index.php MethIS - Méthodes et Interdisciplinarité en Sciences humaines ]. Published by Université de Liège; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://riviste.unimi.it/ 40+ journals in riviste.unimi.it] University of Milan.
+* [https://journals.le.ac.uk/ojs1/index.php/mas Museum and Society]. Published by University of Leicester Open Journals for the School of Museum Studies.
+
+==N==
+* [https://escholarship.org/uc/uclalaw_nblj National Black Law Journal ]. Published on eScholarship, University of California.
+* [https://journals.le.ac.uk/ojs1/index.php/new-directions New Directions in the Teaching of Physical Sciences]. Published by University of Leicester Open Journals.
+* [https://escholarship.org/uc/germanic_newgermanreview New German Review: A Journal of Germanic Studies ]. Published on eScholarship, University of California.
+* [https://journals.le.ac.uk/ojs1/index.php/nmes New Middle Eastern Studies]. Published by University of Leicester Open Journals.  
+* [https://escholarship.org/uc/ucb_es_nsn nineteen sixty nine: an ethnic studies journal ]. Published on eScholarship, University of California.
+* [https://orb.binghamton.edu/nejcs/ Northeast Journal of Complex Systems]. Published by Binghamton University Libraries.
+* [https://escholarship.org/uc/uclabiolchem_nutritionbytes Nutrition Bytes ]. Published on eScholarship, University of California.
+
+==P==
+* [https://escholarship.org/uc/uclalaw_pblj Pacific Basin Law Journal ]. Published on eScholarship, University of California.
+* [https://ojs.aut.ac.nz/pacific-health/index.php/pacifichealth/index Pacific Health]. Published by Auckland University of Technology Library.
+* [https://ojs.aut.ac.nz/pacific-journalism-review/ Pacific Journalism Review]. Published by Auckland University of Technology Library.
+* [https://escholarship.org/uc/ucmp_paleobios PaleoBios ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucla_french_pg Paroles gelées ]. Published on eScholarship, University of California.
+* [https://popups.uliege.be/0774-7136/index.php Phantasia ]. Published by Université Saint-Louis. Centre Prospéro - Langage, image et connaissance; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://escholarship.org/uc/bling_proceedings Proceedings of the Annual Meeting of the Berkeley Linguistics Society ]. Published on eScholarship, University of California.
+
+==Q==
+* [https://escholarship.org/uc/queercatsjournal Queer Cats Journal of LGBTQ Studies ]. Published on eScholarship, University of California.
+
+==R==
+* [https://escholarship.org/uc/crg_raceandyoga Race and Yoga ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/regeneracion_tlacuilolli Regeneración Tlacuilolli: UCLA Raza Studies Journal ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ccs_ucsb_revista rEvista: A Multi-media, Multi-genre e-Journal for Social Justice ]. Published on eScholarship, University of California.
+* [https://popups.uliege.be/1371-6735/index.php Revue de la Société liégeoise de Musicologie ]. Published by the  Société liégeoise de musicologie; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://escholarship.org/uc/ucbarchitecture_rm1000 Room One Thousand ]. Published on eScholarship, University of California.
+* [https://ojs.uniroma1.it/ ~20 journals in ojs.uniroma1.it] University of Rome-Sapienza.
+
+==S==
+* [https://escholarship.org/uc/jmie_sfews San Francisco Estuary and Watershed Science ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucdavislibrary_streetnotes Streetnotes ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/imbs_socdyn_sdeas Structure and Dynamics ]. Published on eScholarship, University of California.
+* [https://studentsuccessjournal.org/index Student Success]. Hosted by Queensland University of Technology (QUT) Library.
+* [https://www.seejournal.org/ Studies in Engineering Education ]. Published by the University Libraries at Virginia Tech.
+
+==T==
+* [https://ojs.aut.ac.nz/new-zealand-criminal-law-review/index.php/tewharenga Te Wharenga: New Zealand Criminal Law Review]. Published by Auckland University of Technology Library.
+* [https://www.tekaharoa.com/index.php/tekaharoa Te Kaharoa: The Ejournal on Indigenous Pacific Issues]. Published by Auckland University of Technology Library.
+* [https://escholarship.org/uc/uclastat_cts_tise Technology Innovations in Statistics Education ]. Published on eScholarship, University of California.
+* [https://place.asburyseminary.edu/asburyjournal/ The Asbury Journal]. Published by the [https://asburyseminary.edu/ Asbury Theological Seminary].
+* [https://escholarship.org/uc/equilibrium The Equilibrium ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/uclalaw_ipjlcr The Indigenous Peoples’ Journal of Law, Culture & Resistance ]. Published on eScholarship, University of California.
+* [https://place.asburyseminary.edu/jibs/ The Journal of Inductive Biblical Studies]. Published by the Asbury Theological Seminary.
+* [https://popups.uliege.be/2593-9483/index.php The Journal of Cross-Regional Dialogues/La Revue de dialogues inter-régionaux]. Published by the Presses Universitaires de Liège; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [https://escholarship.org/uc/ssha_uhj The Undergraduate Historical Journal at UC Merced ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucm_mwp_thevernalpool The Vernal Pool ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucbgerman_transit TRANSIT ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucsbspanport_tsj Translation Studies Journal ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ssha_transmodernity TRANSMODERNITY: Journal of Peripheral Cultural Production of the Luso-Hispanic World ]. Published on eScholarship, University of California.
+* [https://popups.uliege.be/2295-8010/index.php Tropicultura ]. Published by AGRI‐OVERSEAS; hosted on [https://popups.uliege.be/index.php PoPuPS] (ULiège Library)
+* [http://www.ojs.unito.it/ 20+ journals in ojs.unito.it]. University of Turin.
+
+==U==
+* [https://escholarship.org/uc/bling_reports UC Berkeley PhonLab Annual Report ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucm_mwp_ucmurj UC Merced Undergraduate Research Journal ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucr_undergrad_research_journal UC Riverside Undergraduate Research Journal ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/uclalaw_cjlr UCLA Criminal Justice Law Review ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/uclalaw_elr UCLA Entertainment Law Review ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/ucla_history_historyjournal UCLA Historical Journal ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/uclalaw_jelp UCLA Journal of Environmental Law and Policy ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/uclalaw_wlj UCLA Women's Law Journal ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/international_asc_ufahamu Ufahamu: A Journal of African Studies ]. Published on eScholarship, University of California.
+
+==V==
+* [https://virginialibrariesjournal.org/ Virginia Libraries ]. Hosted by the University Libraries at Virginia Tech.
+
+==W==
+* [https://escholarship.org/uc/uciem_westjem Western Journal of Emergency Medicine: Integrating Emergency Care with Population Health ]. Published on eScholarship, University of California.
+* [https://escholarship.org/uc/wc_worldcultures World Cultures eJournal ]. Published on eScholarship, University of California
