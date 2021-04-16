@@ -1,0 +1,566 @@
+[[File:oad2.jpeg|60px]] This list is part of the [http://oad.simmons.edu Open Access Directory].
+
+* This is a list of video recordings about open access, not recordings which happen to be open access.
+* Videos from a particular event, such as a conference, should be listed together. But if the speaker was a solo performance, such as an interview or lecture, then it should be listed by speaker. However, a video should only be listed in one category. 
+* We were not able to find all of the metadata for some of these videos, such as the date, duration, format, or occasion of the recording. Please add this information when you can. 
+* We prefer full presentations to short clips.  But it's better to include short clips, with an annotation, than to exclude them. 
+* Adding information to the OAD is easy. See our [[Help|help]] section and [[Contact OAD|contact us]] if you still have questions.
+* Chronological by event and alphabetical by speaker. 
+* Related lists in OAD:  (1) [[Audio about OA]], (2) [[Educational materials about OA]], (3) [[Events celebrating Open Access Day]].
+* For real-time updates, some not yet reflected here, follow the [http://tagteam.harvard.edu/hubs/oatp/tag/oa.video oa.video] tag of the [http://cyber.law.harvard.edu/hoap/Open_Access_Tracking_Project Open Access Tracking Project].
+
+
+{| align="right"
+  | __TOC__
+  |}
+
+==Generic==
+
+* [http://www.youtube.com/watch?v=7_UAGireJpQ: Education of a Scientist] Xtranormal uploaded on Youtube February 7. 2012, 5 minutes video.  
+
+==By event==
+===2012===
+* [http://www.clacso.org.ar/conferencia2012/conferencia/videos/viernes9_2.html/ Acceso abierto a las ciencias sociales de América Latina y el Caribe (Open access to Latin America and the Caribbean social sciences)] Panel at CLACSO-UNESCO Conference,México D.F.,9 Nov.2012,130 minutes video in Spanish, with presentations from Latindex,Scielo, Redalyc,Clacso,Unesco,PKP,Jean-Claude Guédon,Gustavo Fischman,Antonio Sánchez Pereyra, Eduardo Aguado-López, Dominique Babini, José Miguel Alvarez 
+* [http://reganmian.net/blog/2012/04/17/api-to-check-if-a-publication-is-open-access/ API to check if a publication is “Open Access”]. April 15, 2012. 4 minutes video.
+
+* [https://www.coliibri.com/projects/coliibri-tutorial-video-v2 Coliibri 2]. January 14, 2012, 8 minutes video.
+
+* [http://microblogging.infodocs.eu/?p=1100 De l’open access au freemium]. February 19, 2012, 104 minutes video. 
+
+* [http://www.youtube.com/watch?v=c9M2jEgpSSc Dryad: Scalable Infrastructure for coupling Research Data to Publications in the Life Sciences ]. February 8, 2012, 31 minutes video. 
+
+* [http://vimeo.com/39241330 Journal Article Publishing: The Review Process, Ethics, Publishing Contracts, Open Access, and the Kitchen Sink]. March 28, 2012. 60 minutes video.
+
+* [http://vimeo.com/38409245 Introduction to the Altmetric Explorer]. March 12, 2012, 1 minute video.
+
+* [http://openbiblio.net/2012/03/01/linked-open-data-as-explained-by-europeana/ Linked Open Data as explained by Europeana]. March 1, 2012, 4 minutes video. 
+
+* [http://www.youtube.com/watch?v=_P-bQB8zUSo&feature=youtu.be Meet Creative Commons]. March 28, 2012, 3 minutes video.
+
+* [https://atmire.com/website/?q=content%2Ffaces-dspace Meet the people behind DSpace repositories]. April 24, 2012. 2 minutes video.
+
+* [http://www.youtube.com/watch?v=VBhSCoOBugg Open Access explained by Mexican musicians] A video from redalyc.org, the Iberoamerican peer-review journal portal 
+
+* [http://www.youtube.com/playlist?list=PL84A4E62C3C72863D OSDD Malaria Meeting, University of Sydney February 2012]. 5 videos. 144 minutes videos.
+
+* [http://www.mssrfnva.in/Events/EPT-Award-function-at-MSSRF/21552958_nSdsMP#!i=1718491385&k=32CgbfH Presentation of the Inaugural Award for Advancing Open Access]. February 14, 2012. 
+
+* [http://www.youtube.com/watch?v=5FoYxzPZDuw President Obama: Make Publicly Funded Research Freely Available!]. May 22, 2012. 2 minutes video. 
+
+* [http://boingboing.net/2012/05/15/publishing-americas-for-pay.html Publishing America's for-pay, private laws - legal piracy]. May 15, 2012. 60 minutes video. 
+
+* [http://www.rsp.ac.uk/events/scholarly-communications-new-developments-in-open-access/ Scholarly Communications: New Developments in Open Access]. Repositories Support Project (RSP), June 1st, 2012, RIBA, London.
+
+* [http://blog.oer.sbctc.edu/2012/01/wa-legislature-considering-k-12-oer.html WA Legislature considering K-12 OER Bill]. January 29, 2012.
+
+===2011===
+* [http://wisspub.net/2011/01/29/ape2011/ APE 2011]. January 29, 2011. 
+
+* [http://scilib.typepad.com/science_library_pad/2011/07/ausgoal-licensing-for-australian-government-information.html AusGOAL: licensing for Australian government information]. July 8, 2011, 3 minutes video.
+
+* [http://www.rockethub.com/projects/3755-beethoven-s-open-repository-of-research Beethoven's open repository of research]. October 31, 2011, 2 minutes video.
+
+* [http://www.youtube.com/watch?v=x-HSW8yUMv8 Bridges, Reservoirs and Other Metaphors for a Digital Public Library of America]. November 11, 2011, 8 minutes video.
+
+* [http://www.sparcspaces.org/video/2011/12/campus-oa-policies-interviews-from-the-berlin-9-conference/ Campus OA Policies: Interviews from the Berlin 9 Conference]. 6 December 2012.
+
+* [http://www.jisc.ac.uk/whatwedo/topics/opentechnologies/openaccess/institutionsandoa/southampton.aspx (A) case study at the University of Southampton]. 6 minutes video.
+
+* [http://www.centerforsocialmedia.org/fair-use/related-materials/codes/code-best-practices-fair-use-online-video Code of Best Practices in Fair Use for Online Video]. July, 2011, 5 minutes video.
+
+* [http://www.youtube.com/watch?v=_Z52gne55so Configurable Workflow in DSpace 1.8]. November 7, 13 minutes video.
+
+* [http://www.youtube.com/watch?v=_YuOJnjCEAA&feature=youtube_gdata_player CORE: Connecting repositories]. July 29, 2011, 10 minutes video.
+
+* [http://www.youtube.com/watch?v=k42zbF7rHvA Designing the Workflow for a Digital Data Repository]. July 26, 2011, 26 minutes video.
+
+* [http://www.beachwoodreporter.com/music/a_diy_punk_scene_and_open_acce.php#more D.I.Y. Punk Scene and Open Access Scholarship]. May 3, 2011, 10 minutes video.
+
+* [http://albertopen.telegrafenberg.de/?p=370 EU-Kommissarin zu Open Access und Forschungsdaten]. June 30, 2011, 4 minutes. 
+
+* [http://vimeo.com/24253452 Free your data]. May 26, 2011, 2 minutes video. 
+
+* [http://devcsi.ukoln.ac.uk/blog/2011/07/29/or11-developer-challenge-videos/ Glimpse into the Future of Repositories: videos now available!].
+
+* [http://www.youtube.com/openaccessnet Go open access: film series]. April 15, 2011.
+
+* [http://www.youtube.com/watch?v=pkLHyRj33Nw How is Open Access important to the UK economy and society?]. March 23, 2011, 2 minutes video.
+
+* [http://www.ibioseminars.org/ iBioSeminars]. 
+
+* [http://web.mit.edu/newsoffice/2011/international-open-access-week-celebration.html International Open Access Week is October 24-30]. October 24, 2011, 5 minutes video.
+
+* [http://www.youtube.com/watch?v=b1IuCjRu7VE Introductie tot Open Access door Gert Buelens]. October 19, 2011, 4 minutes video.
+
+* [https://arl.org/Lists/SPARC-OAForum/Message/5739.html IOP Publishing press release: Physics gets personal]. February 3, 2011.
+
+* [http://www.youtube.com/watch?v=dGWirELIWKA Issa: DATA Delivers Open Gov't & Federal Spending Transparency]. September 21, 2011, 20 minutes video.
+
+* [http://www.jisc.ac.uk/news/stories/2011/05/openroad.aspx JISC scholarly communications roundtable concludes: variety will be the spice of open access]. 6 minutes video.
+
+* [http://www.youtube.com/watch?v=NNCpBUaGAw0 Journal Article Mining and Scholarly Publishers]. December 28, 2011. 23 minutes video.
+
+* [http://www.youtube.com/watch?v=niyYWVa2w6w Libraries, Publishers, Consortia]. August 21, 2011, 8 minutes video.
+
+* [http://www.vimeo.com/29323280/ Library Renewal How?: An open discussion of electronic content access and the future of libraries]. September 20, 2011. 48 minutes video.
+
+* [http://news-libraries.mit.edu/blog/faculty-access-policy-2/4919/ MIT Faculty Open Access Policy: Celebrating Two Years of Open Access]. March 18, 2011, 9 minutes video.
+
+* [http://techtv.mit.edu/videos/8744-mit-faculty-span-classhighlightopenspan-access-policy MIT open access policy]. 3 minutes video. 
+
+* [https://arl.org/Lists/SPARC-OAForum/Message/5730.html NSF Data Management Plan Requirements:  Institutional Initiatives]. Video on [http://www.youtube.com/cnivideo Youtube] and [http://vimeo.com/channels/cni  Vimeo]. January 25, 2011. 53 minutes video.
+
+* [http://www.youtube.com/watch?v=y9Jh_GffRPU Open Access]. October 8, 2011. 1 minute video.
+
+* [http://bc.edu/sites/libraries/openaccess/index.html Open Access at BC Universities].
+
+* [http://vimeo.com/26790112 Open Access IFLA Presidential Meeting 2011]. July 22, 2011, 8 minutes video.
+
+* [http://www.library.usyd.edu.au/stream/openaccessweek2011/ Open Access Week 2011: Sydney University Library].
+
+* [http://opendatakit.org/ Open Data Kit]. 2 minutes video.
+
+* [http://codeforamerica.org/2011/11/02/open-data-made-beautiful-dark-sky/ Open Data made beautiful: Dark Sky]. November 2, 2011.
+
+* [http://www.youtube.com/watch?v=Qqj9z5ip7ac Open Research]. October 5, 2011, 2 minutes video.
+
+* [http://www.youtube.com/watch?v=5qwzeYaNuMQ ORBi@University of Liège]. October 24, 2011, 3 minutes video.
+
+* [http://rfringe11.blogs.edina.ac.uk/2011/10/14/454/ Repository Fringe 2011: presentations and videos]. October 14, 2011.
+
+* Share Open Access Worldwide. 
+**[http://www.youtube.com/watch?v=FY8BijrVwys You owns the right to your idea]. November 16, 2011, 3 minutes video.
+** [https://intechweb.wordpress.com/2011/11/17/share-open-access-worldwide-a-reflexive-documentary-coming-soon/ A reflexive documentary coming soon]. November 17, 2011, 3 minutes video.
+
+* [http://www.myfoxspokane.com/news/kcpq-state-lawmaker-favors-cutting-use-of-traditional-textbooks-in-schools-20111226,0,249644.story State lawmaker favors cutting traditional textbooks in schools]. December 26, 2011, 5 minutes video.
+
+* [http://www.readwriteweb.com/archives/the_state_of_online_courseware_with_the_uks_open_u.php?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+readwriteweb+%28ReadWriteWeb%29&utm_content=Google+Reader (The) State of Online Courseware With The UK's Open University]. 25 December, 2011, 2 minutes video.
+
+* [http://www.youtube.com/watch?v=nRVqvgygiWc Time travel for the scholarly web]. December 27, 2012. 20 minutes video.
+
+* [http://rockethub.com/projects/3755-transforming-the-way-we-publish-research Transforming the way we are making research]. October 31, 2011, 2 minutes video.
+
+* [http://www.youtube.com/watch?v=McTcqcrZMuA&feature=youtu.be University of Salford Open Access Case Study]. October 24, 2011, 6 minutes.
+
+* [http://www.youtube.com/watch?v=ekqnXztr0mU Visualisation of UKOER deposits to Jorum using Gourse]. December 20, 2011, 6 minutes video.
+
+* [http://radar.oreilly.com/2011/12/big-data-data-science-2011.html (The) year in big data and data science: Hadoop, security and open data defined the data world in 2011.]December 26, 2011, 18 minutes video.
+
+===2010===
+* [http://maclearning.org/article.php?article_id=47 AcademiX 2010 videos], June 2010:
+:* John Wilbanks (VP for Science Creative Common). [http://deimos3.apple.com/WebObjects/Core.woa/Browse/new.duke.edu.2267309942.04134868627.4134700439?i=1532869283 Commons-Based Licensing and Scholarship - The Next Layer of the Network], 21 minutes video.
+:*Jason Baird Jackson (Chair and Associate Professor, Dept. Folklore and Ethnomusicology, Indiana University). [http://deimos3.apple.com/WebObjects/Core.woa/Browse/new.duke.edu.2267309942.04134868627.4100504121?i=1742233237 Innovation and Open Access in Scholarly Journal Publishing], 22 minutes video.
+:* Ben Hawkridge (Technical Architect, The Open University on iTunes U). [http://deimos3.apple.com/WebObjects/Core.woa/Browse/new.duke.edu.2267309942.04134868627.4100504138?i=1833508686 New Channels for Learning - Podcasting Opportunities for a Distance University], 22 minutes video.
+:* Nick Shockey (Dir., Right to Research Coalition, and Dir. of Student Advocacy, Scholarly Publishing and Academic Resources Coalition). [http://deimos3.apple.com/WebObjects/Core.woa/Browse/new.duke.edu.2267309942.04134868627.4113146222?i=1139746885 The Digital Natives are Getting Restless - The Student Voice of the Open Access Movement], 20 minutes video. 
+:*  Richard E. Miller, PhD. (Exec Director), Paul Hammond, PhD. (Director of Digital Initiatives, Plangere Writing Center Rutgers University). [http://deimos3.apple.com/WebObjects/Core.woa/Browse/new.duke.edu.2267309942.04134868627.4113146247?i=1773100635 This is How We Think - Learning in Public After the Paradigm Shift], 21 minutes video.
+
+* [http://blog.archive.org/2010/10/22/books-in-browsers-keynote-speech-by-brewster-kahle/ Books in Browsers]. October 22, 2010, 46 minutes video.
+
+* [http://www.trilliumtransit.com/blog/2010/08/15/streetfilms-a-case-for-open-data-in-transit/ Case for open data in transit], by [http://www.trilliumtransit.com/blog/2010/08/15/streetfilms-a-case-for-open-data-in-transit/ Streetfilms], August, 2010, 6 minutes video.
+
+* [http://pkp.sfu.ca/node/3300 Critical theory of open in the digital era]. October 15, 2010.
+
+* [http://www.youtube.com/user/OpenAccessGoettingen Discover the OAPEN library]. October 28, 2010, 5 minutes video
+
+* [http://expertvoices.nsdl.org/duraspace/2010/10/21/now-available-duraspace-or10-dspace-and-fedora-user-group-session-videos/ DuraSpace OR10 DSpace and Fedora User Group Session Videos]. October 21, 2010.
+
+* [http://cogdogblog.com/2010/12/03/cape-town-oer/ From Cape Town OER to Spanish Journal Article: Newest Amazing Story]. December 3, 2010, 6 minutes video.
+
+* [http://vimeo.com/album/247425 Google Book Settlement Panel], four videos, July 2010.
+
+* [http://vimeo.com/13301068 Growing Knowledge: the evolution of research showreel]. July 13, 2010. 4 minutes video.
+
+* [http://creativecommons.org/weblog/entry/25680 Happy Birthday CC]. December 16, 2010, 2 minutes video.
+
+* [http://www.youtube.com/watch?v=YauVgMy6fKE Harvard Open Access Initiatives]. October, 2010. 10 minutes video
+
+* [http://www-03.ibm.com/press/us/en/pressrelease/32380.wss IBM and EU Partner to Enable the Digitization of Historic European Texts on a Massive Scale]. August, 2010, 4 minutes podcast.
+
+* [http://open-access.net/de/austausch/materialien/ Informationsplattform Open Access: Materialien].
+
+* [http://vimeo.com/15610845 Institutional Repositories for Medical Schools], by [http://vimeo.com/user3414151 Berkley Electronic Press]. October 6, 2010. 57 minutes video.
+
+* [http://www.youtube.com/watch?v=f5hFgQjhfg8&feature=related Know your rights: who really owns your scholarly works]. From the [http://scholcomm.columbia.edu/ Columbia University Scholarly Communications Program]. August, 2010, 112 minutes video.
+
+* [http://www.youtube.com/watch?v=pO38zHPhNQI&feature=youtu.be (The) Library minute: Open access]. October 22, 2010, 1 minute video.
+
+* [http://blog.navigationarts.com/smithsonian-commons/ A New Digital Presence: The Smithsonian Commons]. 47 minutes video. October, 2010.
+
+* [http://www.youtube.com/user/McGillLibrary Open Access Week 2010], from the [http://www.mcgill.ca/library/ McGill Library]. October 8, 2010. 1 minute video.
+
+* [http://river-valley.tv/conferences/oaspa-2010/ OASPA 2010]. [http://www.oaspa.org/coasp/index.php 2nd Conference on Open Access Scholarly Publishing] (COASP) held at President Hotel, Prague, Czech Republic. September 30, 2010.
+
+* [http://river-valley.tv/conferences/open-access-africa-2010 Open-access Africa 2010]. 19 presentations. November 10, 2010.
+
+* [http://www.openaccessweek.org/video/open-access-business-model-for?xg_source=activity Open Access Business Model for Minho Conference - Open Access Week]. December 9, 2010, 21 minutes video.
+
+* [http://www.blogs.uni-osnabrueck.de/americanstudies/2010/08/19/open-access-copyright-and-freedom-of-expression-panel-discussion/ Open Access, Copyright and Freedom of Expression’]: Panel Discussion. [http://www.blogs.uni-osnabrueck.de/americanstudies/category/ 2010 Summer School on Law, Language and Culture]. August 19, 2010, 2 hours video.
+
+* [http://www.pbs.org/newshour/rundown/2010/09/carl-malamud-how-even-law-needs-more-transparency.html Open Access Manifesto]. 13 seconds video. 
+
+* [http://www.youtube.com/watch?v=0XRSY61gdyY&feature=youtube_gdata&utm_source=twitterfeed&utm_medium=twitter Open Access and Scholarly Communication: What new librarians should know]. October 21, 2010, 75 minutes video.
+
+* [http://www.river-valley.tv./?cat=486 Open Access Scholarly Publishing Conference, 2009]. From the [http://river-valley.tv/ River Valley tv].
+
+* Open Access Week 2010
+:* General [http://www.openaccessweek.org/video/video?page=1 videos].
+:* [http://vimeo.com/15881200 Open Access Week 2010 Kick-Off Event]. October, 15, 2010, 23 minutes video.
+
+* [http://llamadavirtual.wordpress.com/2010/10/16/open-access-week-solets-get-loud-and-proud/ Open Access Week so…Let’s get loud and proud]. 4 minutes video.
+
+* [http://www.foodandtechconnect.com/site/2010/12/open-data-food-ontology-semantic-web-primer/ Open Data + Food Ontology+ Semantic Web Primer | Food+Tech Connect]. December 5, 2010, 35 minutes video.
+
+* [http://opensciencesummit.com/ Open Science summit]: [http://fora.tv/partner/Open_Science_Summit updating the social contract for science], July 29-31, 2010.
+
+*  [http://googleblog.blogspot.com/2010/09/10-million-for-project-10100-winners.html Project 10^100]. September 29, 2010. 1 minute video.
+
+* [http://blog.okfn.org/2010/10/12/new-microshort-film-on-the-public-domain-calculators/ Public domain calculators], from the [http://okfn.org/ Open Knowledge Foundation’s] [http://wiki.okfn.org/wg/publicdomain Working Group on the Public Domain]. October 12, 2010. 5 minutes video.
+
+* [http://www.surffoundation.nl/en/actueel/Pages/ShortinformationfilmsaboutEnhancedPublications.aspx Short information films about Enhanced Publications]. August 27, 2010.
+
+* [http://intechweb.wordpress.com/2010/12/21/singin-bout-the-open-access-blues/ Singin’ ‘Bout the Open Access Blues]. December 21, 2010. 
+
+* [http://blog.stuartlewis.com/2010/09/18/the-sword-course-videos-now-online/ SWORD course videos]. September 29, 2010.
+
+* [http://www.youtube.com/watch?v=x-Wwukfwiek&feature=player_embedded Who pays for open access?]. From the [http://scholcomm.columbia.edu/ Columbia University Scholarly Communications Program]. August, 2010, 97 minutes video.
+
+* [http://duraspace.org/webinars/031710sparc/What%27s%20New%20in%20Fedora%203.3%20and%20DSpace%201.6.html What's new in Fedora 3.3 and DSpace 1.6?]. April, 2010, 58 minutes video.
+
+* [http://www.univie.ac.at/voeb/blog/?p=8985 Vorträge im Rahmen des OA-Informationstages an der Univ]. Wien (25.3.2010) online. September 29, 2010.
+
+===2009===
+* SPARC, [http://vimeo.com/6973160 Open Access 101]. Vimeo, animation.  A basic introduction to OA, October 8, 2009. 3 minutes video.
+
+===2008===
+* [http://connect.scholarsportal.info/p85848935/ Funding Policies and Research Access -Round Table]. [http://www.utsc.utoronto.ca/~elpub2008/ 12th International Conference on Electronic Publishing]. June, 2008. 2 hours and 48 minutes video.
+
+* Open Access Days 2008 in Berlin (9 and 10 October). 
+:* [http://open-access.net/de_en/activities/open_access_days/archive/open_access_days_2008/video_steinhauer/ My rights as author] (in German). 62 minutes video.
+:* [http://open-access.net/de_en/activities/open_access_days/archive/open_access_days_2008/video_meinecke/ The formal quality assurance of Open Access publications] (in German). 25 minutes video.
+:* [http://open-access.net/de_en/activities/open_access_days/archive/open_access_days_2008/video_poeschl/ Improved scientific communication and quality assurance through interactive Open Access publishing and collaborative peer review] (in German). 47 minutes video.
+*  [http://www.intelligenttelevision.com/productions/project/the-open-access-documentary-project/ Open Access Documentary Project]. Produced by [http://www.intelligenttelevision.com/ Intelligent Television] and [http://www.biomedcentral.com/ BioMed Central] with support from [http://www.soros.org/initiatives/information/ OSI]. December 15, 2008
+* [https://play.switch.ch/PLAY/Channels/000750/Archive/2008_04_10-10_59_27/OnDemand/Player/en/Flash/VideoHigh400/000/Player.page/index.html Open Access und ZORA]. Published by the [http://www.uzh.ch/ University of Zurich] for its repository [http://www.zora.uzh.ch/ ZORA]. 10 minutes video.
+
+* Sponsoring Consortium for Open Access Publishing in Particle Physics- (SCOAP3). US [http://scoap3.org/focalmeeting.html focal meeting], Berkeley, February 29, 2008. Video and podcasts
+:* [http://webcast.berkeley.edu/event_details.php?webcastid=22993 Welcome & Opening Address] - Tom Leonard (University Librarian, University of California, Berkeley); George Breslauer (Executive Vice Chancellor and Provost, University of California, Berkeley)
+:* [http://webcast.berkeley.edu/event_details.php?webcastid=22994 What is Open Access, Anyhow?] - Rick Luce (Emory University)
+:* [http://webcast.berkeley.edu/event_details.php?webcastid=22995 The SCOAP3 Model] - Salvatore Mele (CERN)
+:* [http://webcast.berkeley.edu/event_details.php?webcastid=22997 Fund-raising in Europe] - Jens Vigen (CERN)
+:* [http://webcast.berkeley.edu/event_details.php?webcastid=22998 Expectations of a Large Research Institution] - Ralf Schimmer (Max Planck Digital Library)
+:* [http://webcast.berkeley.edu/event_details.php?webcastid=22999 US Consortia in SCOAP3] - Ivy Anderson (California Digital Library)
+:* [http://webcast.berkeley.edu/event_details.php?webcastid=23000 Individual US Libraries and SCOAP3] - Part 1 - Miriam Blake (Los Alamos National Laboratory)
+:* [http://webcast.berkeley.edu/event_details.php?webcastid=23001 Individual US Libraries and SCOAP3] - Part 2 - Kimberly Douglas (Caltech)
+:* [http://webcast.berkeley.edu/event_details.php?webcastid=23002OA Synergies: Repositories for High Energy Physics] - Travis Brooks (Stanford Linear Accelerator Center)
+
+* [https://mx2.arl.org/Lists/SPARC-OAForum/Message/4320.html SPARC-ACRL Forum on the Harvard open access policy] (Anaheim, June 28-29, 2008). Introductory remarks:
+:* [http://www.arl.org/sparc/meetings/ala08/index.shtml John Ober, Director, Education and Strategy, California Digital Library]. 11 minutes video
+:* [http://www.arl.org/sparc/meetings/ala08/index.shtml Stuart M. Shieber, professor of computer science at Harvard, director of the Center for Research on Computation and Society, faculty co-director of the Berkman Center for Internet and Society]. 19 minutes video.
+:* [http://www.arl.org/sparc/meetings/ala08/index.shtml Kevin L. Smith, JD, scholarly communications officer at Duke University]. 13 minutes video.
+:* [http://www.arl.org/sparc/meetings/ala08/index.shtml Catherine Candee, executive director, Strategic Publishing and Broadcast Initiatives, office of the president of the University of California]. 16 minutes video.
+
+* [http://sdu.ictp.it/openaccess/ Using Open Access Models for Science Dissemination]. ICTP Workshop, Trieste, Italy, 7-16 July 2008
+** A broad range of topics on open access by diverse speakers (see [http://sdu.ictp.it/openaccess/program/index.html detailed program]) were recorded, with synchronized slides, using the [http://sdu.ictp.it/eya/about.html ICTP EyA System].
+
+* [http://www.arl.org/sparc/ SPARC] and [http://www.plos.org/ PLoS] have created the [http://vimeo.com/oavideos Voices of open access video series].  
+:* [http://www.vimeo.com/1829969 Barbara Stebbins, science teacher] at Black Pine Circle School in Berkeley. 28 September 2008. 57 seconds video
+:* [http://vimeo.com/1865535 Mark Walport, Director of the Wellcome Trust], London, U.K. 2 October 2008. 57 seconds video
+:* [http://www.vimeo.com/1899536 Sharon Terry, CEO and President of the Genetic Alliance], Washington, DC. 6 October 2008.  61 seconds video.
+:* [http://vimeo.com/1834354 Ida Sim, Associate Professor and a practicing physician] at the University of California, San Francisco. 28 September 2008. 62 seconds video
+:* [http://www.vimeo.com/1899985 Diane Graves, University Librarian for Trinity University], San Antonio. 6 October 2008. 64 seconds video.
+:* [http://www.vimeo.com/1899429 Andre Brown, PhD student], University of Pennsylvania. 6 October 2008. 68 seconds video.
+
+===2007===
+* [http://www.archive.org/details/oca_2007_movie Libraries going open]. A video about the [http://www.opencontentalliance.org/ Open Content Alliance]. October 17, 2007, 5 minutes video.
+
+* [http://www.aepic.it/conf/index.php?cf=10 Open Access: From Practice to Impact: Consequences of Knowledge Dissemination] (Padua, September 19-21, 2007). The [http://cabtube.cab.unipd.it/conferenze/berlin5-open-access video] of the presentations from the Berlin 5 meeting.
+
+===2006===
+* [http://www.kumc.edu/archie/handle/2271/195 Mass and Matter 2006: Public Access to Scientific Discovery]. From a one day [http://www.library.kumc.edu/sciencesymposium seminar] at  [http://www.kumc.edu/ University of Kansas Medical Center]. 4 minutes video.
+
+----
+
+==By speaker==
+===2013===
+*Kennison, R. [http://rsp.ac.uk/help/publications/#webinars Implementing strategies to encourage deposit] January 16, 2013. 64 minutes video. 
+
+*Knowles, C., Dimmock, N., Evans, K. and Needham, P. [http://rsp.ac.uk/help/publications/#webinars Statistics for Repositories: DSpace and EPrints] February 26, 2013. 77 minutes video.
+
+*Lewis, S. and Jones, R. [http://rsp.ac.uk/help/publications/#webinars Engage with SWORD to allow deposit transactions] March 8, 2013. 67 minutes video.
+
+*Macintyre, R., Needham, P. & Conyers, A. [http://rsp.ac.uk/help/publications/#webinars Institutional Repository Usage Statistics, IRUS-UK] March 20, 2013. 72 minutes video.
+
+*Mewissen, Muriel. [http://rsp.ac.uk/help/publications/#webinars The Repository Junction Broker: a tool to automate delivery of research output to institutional repositories] May 29, 2013, 78 minutes video.
+
+*Skilton, L. and Sheppard, N. [http://rsp.ac.uk/help/publications/#webinars OER for repository managers] January 29, 2013. 68 minutes video.
+
+===2012===
+* Brennan, Niamh. [http://uni-of-nottingham.adobeconnect.com/p85jeqw96gf/ Bibliometrics: A way of demonstrating the importance of institutional research]. July 3rd, 2012, 71 minutes video.
+
+* Budden, Yvonne & Jepson, Misha. [https://uni-of-nottingham.adobeconnect.com/_a908729032/p7t4rv4do0q/?launcher=false&fcsContent=true&pbMode=normal Advocacy using campaign materials]. June 26, 2012, 74 minutes video.
+
+* Cochrane, Tom. [http://vimeo.com/37158915 Open Access at QUT]. February 21, 2012, 5 minutes video.
+
+* Darnton, Robert. [http://www.youtube.com/watch?v=22Ke8zJx-VI Lecture on the Digital Library of America]. March 25, 2012, 1 minute video.
+
+* Hall, Martin. [http://youtu.be/byCbLSRIMbM Where next with Open Access]. June 11,2012. 31 minutes video.
+
+* Hahnel, Mark. [http://youtu.be/rGdGeWZNSZ8 Figshare and open science]. June 11, 2012. 18 miunutes video.
+
+* Harnad, Stevan. 
+:* [http://vimeo.com/37356754 Stevan Harnad on open access at BOAI 10]. February 21, 2012, 3 minutes video.
+:* [http://vimeo.com/42384098 Open Access: Green, Gold, Gratis, Libre, North, South How To Get There]. May 18, 2012. 31 minutes video. 
+
+* Hill, Sarah and Tahani, Nadim. [http://uni-of-nottingham.adobeconnect.com/p91snqnsbau/ Advocacy for the arts]. July 16, 2012. 76 minutes video. 
+
+* Hodson, Simon. [http://youtu.be/1iauxSXYSdE Encouraging data publication - the JISC Managing Research Data Programme]. June 11, 2012. 34 minutes video. 
+
+* Hrynaszkiewicz, Iain. [http://vimeo.com/34555054 Panton Discussion]. January 4, 2012, 29 minutes video.
+
+* Hubbard, Bill. [http://uni-of-nottingham.adobeconnect.com/p6my7rld1w7/ Open access publishing: policies, advocacy and best practices]. (Presentation [http://www.rsp.ac.uk/documents/get-uploaded-file/?file=NECOBELAC%20OA%20Publishing%20webinar.ppt download]). June 8, 2012. 52 minutes video.
+
+* Joseph, Heather. [http://vimeo.com/37179227 Heather Joseph on open access at BOAI 10]. February 21, 2012, 2 minutes video.
+
+* Kroes, Neelie. [http://www.youtube.com/watch?v=hQUaAOisVpE Open Science]. March 16, 2012, 4 minutes video.
+
+* Lapinski, Scott. [http://rsp.ac.uk/help/publications/#webinars Advocacy on implementing funders' mandates]. March 27th, 2012. 70 minutes video.
+
+* Matchett, Stephen. [http://video.theaustralian.com.au/2234954768/Time-to-save-the-research-serfs Time to save the research serfs]. May 15, 2012. 
+
+* Michener, William. [http://vimeo.com/34805133 Five New Paradigms for Science and Academia and an Introduction to DataOne]. January 9, 2012. 3 minutes video.
+
+* Milloy, Caren. [http://youtu.be/TXo8St_nYIE OAPEN-UK - collecting evidence on scholarly monograph publishing].June 11, 2012. 27 minutes video.  
+
+* Moffat, Graeme. [http://youtu.be/ASBCZrAxcFY Frontiers - Online community-based peer review, publishing and research networking]. June 11, 2012. 17 minutes video. 
+
+* Neylon, Cameron. [http://vimeo.com/35398123 Service oriented science]. January 20, 2012, 20 minutes video.
+
+* Oppenheim, Charles. [http://rsp.ac.uk/help/publications/#webinars Copyright: Web 2.0, Creative Commons Licenses, and orphan works]/ March 9th, 2012, 68 minutes video. 
+
+* Plale, Beth. [http://rc.uits.iu.edu/news/scientific-workflow-talk-open-data-open-science-2012-prof-beth-plale Scientific Workflows at Open Data for Open Science 2012: Developers’ Training for Environmental Research]. April 4, 2012. 73 minutes video.
+
+* Pollock, Rufus. [http://www.youtube.com/watch?v=iICxFbYg3uQ Open Data and Open Government]. April 23, 2012. 5 minutes video.
+
+* Rindflesch, Thomas. [http://river-valley.tv/semantic-medline/ Semantic MEDLINE]. 31 minutes video.
+
+* Suber, Peter [http://vimeo.com/37061139 Peter Suber on open access at BOAI 10]. February 21, 2012, 3 minutes video.
+
+* Swan, Alma. [http://youtu.be/zqlnyXuYGoQ The Budapest Open Access Initiative at 10 - recommendations for the next ten years of scholarly communications]. June 11, 2012. 39 minutes video.
+
+* Terras, Melissa. [http://youtu.be/ZMXkmClYKbw Using social media to disseminate research outputs]. June 11, 2012. 22 minutes video.
+
+* Webster, Peter. [http://youtu.be/Y6hpgkL87-Q Building campus-based OA journal capacity: SAS Open Journals]. June 11, 2012. 24 minutes video.
+
+* Wickham, Jackie. [http://uni-of-nottingham.adobeconnect.com/p7s2hqoza66/ Repositories: management, policies and best practices]. June 29, 2012. Duration: 60 minutes.
+
+===2011===
+* Binfield, Peter. 
+**[http://www.youtube.com/watch?v=Z05j5fsVfHA Article-Level Metrics at PLoS – what are they, and why should you care]. January 15, 2011. 72 minutes video. 
+**[http://www.vimeo.com/25791920 PLoS - Public Library of Science: Open Source Publishing]. June 29, 2011, 9 minutes video.
+**[http://www.youtube.com/watch?v=D0Iguwaj6pQ Stanford Summit @ Medicine 2.0]. October 5, 2011, 18 minutes video.
+
+* Bradner, Jay. [http://chem-bla-ics.blogspot.com/2011/12/open-source-cancer-research-must-see.html Open Source cancer research]. December 16, 2011, 13 minutes video.
+
+* Carroll, Michael. [http://www.sparcspaces.org/video/2011/12/michael-carroll-on-copyright-and-open-access/ Copyright and Open Access]. December 6, 2011, 3 minutes video.
+
+* Carver, Nico. [http://vimeo.com/24253452 Free your data]. 2011 Sparky Award winner- best animation. May 26, 2011, 90 seconds video.
+
+* Chan, L. [http://www.youtube.com/watch?v=6wJXcm-xTfU&feature=youtu.be Beyond Open Access: Opportunities for Scholarly Communication Innovations in Africa]. November 2, 2011, 32 minutes video.
+
+* Cohen, Dan. [http://www.youtube.com/cnivideo The Ivory Tower and the Open Web]. January 12, 2011. 72 minutes video.
+
+* Darnton, Robert. [http://www.youtube.com/watch?feature=player_embedded&v=cOBNKvRzCAo Robert Darnton on eBooks, Google Books, DPLA...]. October, 16. 28 minutes video.
+
+* Duncan, Arne. [http://whyopenedmatters.org/ Why open education matters]. March 2, 2012, 4 minutes video.
+
+* Fernandez, Guillen. [http://www.nwo.nl/nwohome.nsf/pages/NWOP_8EDLXD_Eng Importance of open access]. 3 minutes video.
+
+* Glover, David. * [http://rsob.royalsocietypublishing.org/content/1/1/110001/suppl/DC1 Introducing Open Biology]. 5 minutes video.
+
+* [http://www.youtube.com/user/projectnecobelac?feature=mhee#p/f/16/9hzTgacD6cA Gómez, Nancy (Coordinadora LLAAR)]. NECOBELAC T1 Course, Madrid, February 28, 2011, 5 minutes video.
+
+* Goodman, Josh. [http://vimeo.com/24171277 Breaking News - Open Access Wave Sweeps World]. 2011 Sparky Award winner- best live action. May 24, 2011, 2 minutes video. 
+
+* Graf, Klaus. [http://screenr.com/Uxt How to use an US-Proxy to get access to HathiTrust items]. January 3, 2011. 3 minutes video.
+
+* Green, Cable. [http://www.surfsites.nl/open2011en/ The Obviousness of Open Policy]. October, 2011, 4 minutes video.
+
+* Groom, Jim. [http://www.youtube.com/watch?v=3z7d2XmppSU Jim Groom: Open Education Is A University Of People Online]. September 21, 2011, 98 minutes video.
+
+* Hall, Martin. [http://www.sparcspaces.org/video/2011/04/the-case-for-open-access-what-is-the-risk-if-open-access-doesnt-happen-in-the-way-you-want-martin-hall/ The Case for Open Access: What is the Risk if Open Access Doesn’t Happen In the Way You Want?]. April 18, 2011, 2 minutes video. 
+
+* Harnad, Stevan. [http://vimeo.com/31006564 Designing Green Open Access Self-Archiving Mandates for Universities and Research Funders]. October 23, 2011, 26 minutes video.
+
+* Hayashi, Chiaki. [http://www.slideshare.net/chiaki0808/creative-commons-in-museums-9367632 Creative Commons in Museums]. September 26, 2011.
+
+* Ireland, Robbie and Toby Hanning. [http://universityofglasgowlibrary.wordpress.com/2011/01/18/enlighten-how-to-bake-an-embedded-institutional-repository/ Enlighten: How to make an embedded institutional repository]. January 18, 2011. 8 minutes video.
+
+* Jakubowski, Marcin. [http://www.ted.com/talks/marcin_jakubowski.html Open-sourced blueprints for civilization]. April 2011, 6 minutes.
+
+* Kahle, Brewster. 
+** [http://librarylab.law.harvard.edu/blog/2011/06/03/brewster-kahle-reads-from-a-prescient-book/ Brester Kahle reads from a prescient 1936 book]. June 3, 2011, 2minutes video. 
+** [http://www.youtube.com/watch?v=OlKhKyTS23E How to digitize a million books]. June 4, 2011, 4 minutes video. 
+
+* Kroes, Neeelie. [http://www.youtube.com/watch?v=GIU14-3hYto Speech to the LIBER 40th annual conference]. June 29, 2011, 4 minutes video.
+
+* Lessig, Lawrence. [http://cdsweb.cern.ch/record/1345337 The architecture of access to scientific knowledge: just how badly we have messed this up]. April 20, 2011.
+
+* Nixon, William. [http://www.youtube.com/watch?v=1uIf6awDzCo University of Glasgow's resource Pack for Open Access and Institutional repositories]. October 23, 2011, 6 minutes video.
+
+* Palfrey, John. 
+** [http://www.youtube.com/watch?v=z2qPYneO7ew The Digital Public Library of America]. June 30, 2011, 9 minutes video. 
+** [http://www.youtube.com/watch?v=xwkcBlD_YVE September update from John Palfrey on the Digital Public Library of America]. September 16, 2011, 6 minutes video.
+
+* [http://www.youtube.com/user/projectnecobelac?feature=mhee#p/f/20/_pmFeMyQ5I0 Paola Bongiovani],  Ministerio de Ciencia, Tecnología e Innovación Productiva, Argentina. NECOBELAC T1 Course, May 16-19, 2011, 2 minutes video.
+
+* Patterson, Mark (Director of Publishing, Public Library of Science (PLoS)). [http://river-valley.tv/open-access-publishers-breaking-even-and-growing-fast/ Open access publishers: breaking even and growing fast]. January, 2011. 20 minutes video.
+
+* Pollock, Rufus. [http://blog.okfn.org/2011/07/20/rufus-pollock-on-open-science/ Open Science]. July, 20, 12 minutes video.
+
+* [http://www.youtube.com/user/projectnecobelac?feature=mhee#p/f/17/I5Pg67gYOF0 Rodríguez Jiménez, Teresa M.] (Universidad de Guadalajara - Mexico). NECOBELAC T1 Course, Madrid, February 28, 2011, 2 minutes video.
+
+* Seligson, Paula. [http://www.youtube.com/watch?v=Xxg67UER7dc We're in this together]. 2011 Sparky Awards winner- best speech. April 26, 2011, 2 minutes video.
+
+* Semmes, D. R. [Remix in Science - Data Exchange Revolutionizes Scientific Publishing], December 29, 2011, 19 minutes video.
+
+* Smith, Courtney. [http://digitalcommons.bepress.com/toolkits/7/ Generating Top-Level Buy-In for Your Institutional Repository]. [Private video]. July 31, 2011.
+
+* Smith, MacKenzie. [http://librarylab.law.harvard.edu/blog/2011/06/08/mackenzie-smith-on-open-licenses-for-data-and-metadata/ Open licenses for data and metadata]. June 8, 2011, 4 minutes video. 
+
+* Silver, Isabel. [http://www.youtube.com/watch?v=GkNerk9P-0A&feature=youtube_gdata The UF Open Access Publishing Fund: How it Works and What it Means to You]. August 5, 2011, 33 minutes video.
+
+* Sommerdijk, Nico. [http://www.youtube.com/watch?v=deHD3zOeKdw Open Access of data generates new science]. October 11, 2011, 5 minutes video.
+
+* Todd, Debbie. [http://www.iijiij.com/2011/09/12/tearing-sharing-to-pieces-why-openness-is-about-more-than-sharing-010673 Tearing sharing to pieces: why openness is about more than sharing]. September 12, 2011, 84 minutes video.
+
+* Temmerman, Marleen. [http://www.youtube.com/watch?v=4qfipiiZ4fo Relevance of Open Access]. October 18, 2011, 3 minutes video.
+
+* Willbanks, John. [http://www.youtube.com/watch?v=xtaoNuFU9Hs Reproducible Research Workshop 2011]. October 18, 2011, 40 minutes video.
+
+* Wood, John. [http://river-valley.tv/riding-the-wave-how-europe-can-gain-from-the-fising-tide-of-scientific-data/ Riding the Wave – How Europe can Gain from the Fising Tide of Scientific Data]. January, 2011. 57 minutes video.
+
+===2010===
+* Abukutsa, Mary. [http://bioline-news.blogspot.com/2010/03/prof.html The importance of Open Access for research from Kenya and other African countries]. 
+
+* Aleman, Andr&eacute;. [http://www.youtube.com/watch?v=8qjvgOtCOMY&feature=youtu.be&a Open Access]. September 30, 2010. 2 minute video
+
+* Anglim, Jeromy. [http://www.drewconway.com/zia/?p=2549 Reproducible Research and R « Zero Intelligence Agents]. December 6, 2010, 34 minutes video.
+
+* Bartneneck, Christoph. [http://www.bartneck.de/2010/10/11/the-importance-of-open-access-publishing/ The importance of open access publishing]. October 11, 2010, 7 minutes video
+
+* Berners-Lee, Tim, Sir. 
+**[http://www.ted.com/talks/tim_berners_lee_the_year_open_data_went_worldwide.html The year open data went worldwide], in [http://www.ted.com/ TEDTalks], March, 2010, 10 minutes video. March 2010, 9 minutes video.
+** [http://inkdroid.org/journal/2010/06/04/the-5-stars-of-open-linked-data/ Open linked data]. June 11, 2010, 11 minutes video.
+
+* Betti, Arriana. [http://www.youtube.com/watch?v=YOrZs_Pc_j8 The Future is open access]. September 14, 2010, 4 minutes video.
+
+* Curle, David (Publishing industry analyst). [http://lawprofessors.typepad.com/law_librarian_blog/2010/08/the-current-state-of-commercial-legal-publishing.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+LawLibrarianBlog+(Law+Librarian+Blog)&utm_content=Google+Reader The Current State and Likely Future of the Commercial Legal Publishing Industry: The Effect of Open Access Innovation on the Industry's Core Market]. August 12, 2010, 35 minutes video.
+
+* Guedon, Jean Claude. 
+:*[http://nubes.esof2010.org/stored?vid=49 Keynote Talk - The impact of open access on academic research and publishing]. Recorded at Euroscience Open Forum, Torino - July 2010. 43 minutes video.
+:*[http://vertigo.hypotheses.org/882 L’accès libre de la science], an interview in [http://vertigo.hypotheses.org/ Vertigo], August, 9, 2010. 
+:* [http://cfeditions.com/sciences-et-democratie/?a=jcg1 Petite histoire du mouvement vers l’accès libre – La science est une grande conversation]. 10 minutes video.
+:* [http://cfeditions.com/sciences-et-democratie/?a=jcg2 L’impact du mouvement vers l’accèslibre]. 9 minutes video.
+:* [http://cfeditions.com/sciences-et-democratie/?a=jcg3 L’édition savante et le libre-accès]. 5 minutes video.
+
+* Hall, Gary. 
+:*[http://rofx.net/?p=6080 Pirate philosophy- steal this]. September 29, 2010. 45 minutes video.
+:*[http://scholcomm.columbia.edu/2011/01/18/radical-open-access-in-the-humanities/ Radical open access in the humanities]. October 18, 2010. 85 minutes video.
+
+* Harnad, Stevan. [http://www.openaccessweek.org/video/scholarlyscientific-impact Scholarly/Scientific Impact Metrics in the Open Access Era], November 15, 2010, 35 minutes video.
+
+* Harris, Evan (MP). [http://www.youtube.com/watch?v=RDT7wiWM7IA&feature=youtube_gdata BioMedCentral's 10th Anniversary - Part 1] and [http://www.youtube.com/watch?v=RU7gr1trBeU&feature=related BioMedCentral's 10th Anniversary - Part 2] June 2010.
+
+* Houghton, John. [http://vimeo.com/16135140 Open access]. October 24, 2010, 3 minutes video.
+
+* Johnson, Steven. [http://www.ted.com/talks/steven_johnson_where_good_ideas_come_from.html Where good ideas come from], from [http://www.ted.com/ TED]. September 29, 2010. 18 minutes video.
+
+* Lessig, Lawrence. [http://lessig.blip.tv/file/4322583/ Freeing culture]. October 10, 2010, 45 minutes video.
+
+* Lipman, David (Director of the National Center for Biotechnology Information at the National Library of Medicine). [http://scholcomm.columbia.edu/10-years-pubmed-central Ten years of PubMed Central]. April, 2010, 51 minutes video.
+
+* Lipman, David. [Interview on the Genbank 25th Anniversary]. September 29, 2010. 6 minutes video. 
+
+* Ludwig, Aaron. [http://vimeo.com/6223728 Clueless discovery]. 2010 [http://www.sparkyawards.org/ Sparky award] winner. April 14, 2010, 45 seconds video.
+
+* Malamud, Carl. [http://www.pbs.org/newshour/rundown/2010/09/carl-malamud-how-even-law-needs-more-transparency.html Internet Has Yet to Revolutionize Legal Industry], by Hari Sreenivasan. September 8, 2010, 4 minutes video.
+
+* Pinter, Frances. [http://www.youtube.com/watch?v=i3ca42Io0f8&feature=SeriesPlayList&p=C1BD412D581098AF Rethinking the Role and Funding of Academic Book Publishing]. [http://www.toccon.com/toc2010 O'Reilly's Tools of Change for Publishing], NY, February 22-24, 2010. 24 minutes video.
+
+* Rossling, Hans. [http://www.youtube.com/watch?v=5OWhcrjxP-E#t=24s World Bank: Open data]. May 22, 2010. 42 minutes video.
+
+* Schiessl, Ingo and Stuart Allan. [http://www.youtube.com/watch?v=-1MWTm0wIFs UK PubMed Central: the resource of choice for the UK's biomedical and health research community]. August 25, 2010, 3 minutes video.
+
+* Sluijs  Appy. [http://www.openaire.eu/en/about-openaire/news-a-events/203-erc-grant-recipient-talks-about-open-access.html ERC grant recipient talks about Open Access]. November 4, 2010, 4 minutes video
+
+* Stanton, Steve. [http://www.youtube.com/watch?v=cYs6khdKSOs Open Access]. September 30, 2010. A minute video
+
+* Sutton, Caroline. [http://river-valley.tv/open-access-publishing-retaining-the-core-stimulating-progress/ Open Access Publishing: Retaining the core, stimulating progress]. September, 2010, 33 minutes video.
+
+* Swan, Alma. [http://www.vimeo.com/16374124 The open access map]. November 1, 2010, 45 seconds video.
+
+===2009===
+* Barbour, Ginny. [http://vimeo.com/4658732 Open Access, Achievements and Looking Forward], Part 5. By [http://www.plos.org/ PLoS ], May 15, 2009. 3 minutes video.
+
+* Danner, Dick. [http://www.youtube.com/watch?v=SNWdQrZbsb0&feature=channel Open Access at Duke Law]. October 20, 2009. 4 minutes video.
+
+* Harnad, Stevan: 
+:* [http://users.ecs.soton.ac.uk/harnad/Temp/liege22.mov Liege Rectors' Conference] (starts in French, continues in English)
+:* [http://users.ecs.soton.ac.uk/harnad/Temp/crimea.ppt.mov Crimea Conference]
+:* [http://users.ecs.soton.ac.uk/harnad/Temp/manchesterP2P.mov PTP/Oekonux]
+:* [http://users.ecs.soton.ac.uk/harnad/Temp/harnad-driver.mov DRIVER Summit]
+:* [http://users.ecs.soton.ac.uk/harnad/Temp/openaccess.ppt OA Promotional Powerpoint]
+:* [http://vre2.upei.ca/access2009/harnad Grasping What Is Already Within Immediate Reach: Universal Open Access Mandates], [http://users.ecs.soton.ac.uk/harnad/Temp/pei-1.ppt.mov Part 1] and [http://users.ecs.soton.ac.uk/harnad/Temp/pei-2.ppt.mov Part 2], October 2009
+
+* Jacobson, Paul, [http://www.vimeo.com/652579 Open Law Project]. A video of a presentation at the [http://web.up.ac.za/default.asp?ipkCategoryID=3860&subid=3860&ipklookid=10 Society of Law Teachers of Southern Africa Conference]. January 31, 2009, 4 minutes video.
+
+* Kimpton, Michelle, [http://vimeo.com/2905270?pg=embed&sec= Progress in repository development] and [http://vimeo.com/2902812?pg=embed&sec= Using Open Content]. [http://www.sparcspaces.org/video/category/2008-sparc-digital-repositories-meeting/ 2008 SPARC Digital Repositories Meeting], February 1, 2009. 3 minutes video.
+
+* Klien, Bonnie, [http://vimeo.com/2900584?pg=embed&sec= Government repositories]. [http://www.sparcspaces.org/video/category/2008-sparc-digital-repositories-meeting/ 2008 SPARC Digital Repositories Meeting], February 1, 2009. 4 minutes video.
+
+* Mitchell, Catherine, [http://vimeo.com/2900627?pg=embed&sec= On services, users and alliances]. [http://www.sparcspaces.org/video/category/2008-sparc-digital-repositories-meeting/ 2008 SPARC Digital Repositories Meeting], February 1, 2009. 5 minutes video.
+
+* Noord, Sijbolt. [http://www.youtube.com/watch?v=9O67olph9gY&feature=player_embedded Open access: Just publish]. February 24, 2009. 5 minutes video.
+
+* Shreeves, Sarah, [http://vimeo.com/2902905?pg=embed&sec= What are our success factors] and [http://vimeo.com/2902879?pg=embed&sec= Faculty outreach]. [http://www.sparcspaces.org/video/category/2008-sparc-digital-repositories-meeting/ 2008 SPARC Digital Repositories Meeting], February 1, 2009. 2 minutes video.
+
+* Suber, Peter, [http://gslis.simmons.edu/podcast/index.php?id=117 Open Access and GSLIS, Simmons College]. October 21, 2009.  [http://vimeo.com/7375512 Video is also now here on Vimeo ]. 10 minutes video.
+
+*Suber, Peter, [http://www.youtube.com/watch?v=xGLHwssIrgM The Future of Open Access]. Berkman Center for Internet & Society at Harvard University, February 27, 2009. 63 minutes video.
+
+===2008===
+*Carroll, Michael. [http://wbgustream.bgsu.edu/bgsu/dvss/VideoLogger11225890784224686733.mov Copyright and Your Right to Use and Share Your Scholarly Materials.] Bowling Green University, October 31, 2008. 66 minutes video.
+
+* Eisen, Jonathan A. [http://phylogenomics.blogspot.com/2008/10/open-access-day-video-of-talk-i-gave.html Responsible Authorship and the Ownership of Scientific Knowledge: Thoughts on Open Access Publishing]. (It appears in different software versions). Thursday, 7 August, 2008. 61 minutes video.
+
+* Gunter, Donna, [http://blip.tv/file/1157709 Google Scholar and Open Access to Scholarly Literature]. Recorded at the University of North Carolina - Charlotte on November 30, 2007 and posted to blip.tv on August 8, 2008. 53 minutes video.
+
+* Hindawi, Ahmed, [http://www.youtube.com/oascience The advantages of open access]. May 20, 2008, 2 minutes video.
+
+* Kass, Sean, [http://www.vimeo.com/1001482 Open Access to Scholarly Publications]. A third year Harvard law student created the video as a project in the course, [http://blogs.law.harvard.edu/webdifference/syllabus-ever-evolving/ The Web Difference], taught by John Palfrey and David Weinberger. May 10, 2008, 14 minutes video.
+
+* Mbambo-Thata, Buhle, [http://powerofinbetween.wordpress.com/2008/09/16/open-access-movement-in-developing-countries/ Open access movements in developing countries]. From [http://www.unisa.ac.za/ University of South Africa].  July 2, 2008. 2 minutes video.
+
+* Soren, Auer. [http://videolectures.net/iswc07_soeren_nwo/ DBpedia: A Nucleus for a Web of Open Data]. January 31, 2008, 31 minutes video. 
+
+*Suber, Peter, [http://www.innovateonline.info/pdf/vol4_issue4/Perspective_on_Open-Access_Publishing-_An_Interview_with_Peter_Suber.pdf Perspective on Open-Access Publishing: An Interview with Peter Suber]. By Reid Cornwell. Innovate, April/May, 2008. 
+
+* Suber, Peter, [http://cyber.law.harvard.edu/interactive/events/2008/03/suber What Can Universities Do to Support Open Access?]. Berkman Center for Internet & Society at Harvard University, March 16, 2008. Multiple Formats. Approximately 1 hour video.
+
+* Willinsky, John, [http://pirsa.org/08090028/ "Open Access Is Public Access"] (00:50:16) Perimeter Institute Recorded Seminar Archive. PE. (Multiple Formats). August 9, 2008, 50 minutes video.
+
+===2007===
+* McManus, Chris, [http://www.youtube.com/watch?v=fgc52Ygf2H4 Open access to scientific research articles]. July 2, 2007, 5 minutes video.
+
+* Vigen, Jens, Scientific Information Officer at CERN [http://www.youtube.com/watch?v=-vwmGsxAvsE talks] about open access. November 21, 2007, 8 minutes video.
+
+===2006===
+* Suber, Peter, [http://mediaweb.uh.edu/nonacademic/lib_symposium_2006/lib01_suber_20061004.qtl What Is Open Access?] Transforming Scholarly Communication Symposium at the University of Houston Libraries, Oct. 4, 2006.  QuickTime video.
+
+* Verba, Sydney (Director of Harvard University Libraries and professor of political science), and Charles Nesson, (Professor of Law). [http://www.oloep.org/news.asp?id=741 Why open access]. December, 12, 2006, 10 minutes video.
+
+===2005===
+* Abelson, Hal (professor of computer science) and Wilbanks, John (director of Science Commons). [http://mitworld.mit.edu/video/270/ Open Networks and Open Society: The Relationship between Freedom, Law, and Technology]. MIT program on April 26, 2005. 97 minutes video.
+
+==Documentaries==
+
+*  [http://video.google.com/videoplay?docid=7018138206968267827&ei=wt7XSIOrIKiIqQO6zKHCAg&q=Publishing+Open+Content Publishing Open Content], June 30, 2008.  Produced by Intelligent Television and BioMed Central. 27 minutes video.
