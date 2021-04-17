@@ -1,9 +1,10 @@
 
 
-<H1> <font color="steelblue" face="arial">  '''Open Access Directory''' </font> </H1> 
+<H1> <font color="steelblue" face="arial">  '''A Temporary (working-copy) of the Open Access Directory (TOAD)''' </font> </H1> 
 
 <!-- <font color="steelblue"> OAD News: </font> -->
 
+This wiki is a temporary working-copy of the Open Access Directory which can continue to be edited whilst the original Open Access Directory hosted at Simmons University is not editable. This wiki uses the same MediaWiki markup language, so any edits made here can be remerged with the Simmons University OAD when it becomes unlocked. This wiki also uses the same CC BY 3.0 licensing to maintain compatibility.
 
 The Open Access Directory (OAD) is a compendium of simple factual lists about open access (OA) to science and scholarship, maintained by the OA community at large. By bringing many OA-related lists together in one place, OAD makes it easier for everyone to discover them, use them for reference, and update them. The easier they are to maintain and discover, the more effectively they can spread useful, accurate information about OA.  To see what we have, browse the table of contents below, browse the [[:Special:Categories|table of categories]], or use the search box in near the upper right corner.  To help the cause, just [http://oad.simmons.edu/oadwiki/index.php?title=Special:Userlogin&returnto=Special:Userlogout register] and [[Getting_started_as_an_OAD_contributor|start editing]].  If you have any questions, see our [[FAQs]] or [[Contact OAD|drop us a line]].
 
