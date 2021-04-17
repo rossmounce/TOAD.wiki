@@ -75,11 +75,11 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://www.annualreviews.org/journal/publhealth Annual Review of Public Health] || 1980 || 2020 || USA || (none) || Annual Reviews || LS
 |-
-| [https://www.annualreviews.org/journal/polisci Annual Review of Political Science] || 1998 || 2020 || USA || (none) || Annual Reviews || LS
+| [https://www.annualreviews.org/journal/polisci Annual Review of Political Science] || 1998 || 2020 || USA || (none) || Annual Reviews || SSH
 |-
 | [https://www.annualreviews.org/journal/energy Annual Review of Environment and Resources] || 1976 || 2020 || USA || (none) || Annual Reviews || LS
 |-
-| [https://www.annualreviews.org/journal/nucl Annual Review of Nuclear and Particle Science] || 1952 || 2020 || USA || (none) || Annual Reviews || LS
+| [https://www.annualreviews.org/journal/nucl Annual Review of Nuclear and Particle Science] || 1952 || 2020 || USA || (none) || Annual Reviews || PSM
 |-
 <nowiki>| [https://www.annualreviews.org/journal/bioeng Annual Review of Biomedical Engineering] || 1999 || 2021 || USA || (none) || Annual Reviews || LS
 |-
