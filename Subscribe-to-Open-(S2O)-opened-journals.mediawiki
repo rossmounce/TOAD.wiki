@@ -37,6 +37,8 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 | [https://www.berghahnjournals.com/view/journals/ame/ame-overview.xml Anthropology of the Middle East] || 2006 || 2020 || USA || (none) || Berghahn Books || SSH
 |-
 | [https://www.berghahnjournals.com/view/journals/cja/cja-overview.xml The Cambridge Journal of Anthropology] || 1973 || 2020 || USA || ?University of Cambridge? || Berghahn Books || SSH 
+| [https://www.berghahnjournals.com/view/journals/conflict-and-society/conflict-and-society-overview.xml Conflict and Society] || 2015 || 2020 || USA || (none) || Berghahn Books || SSH
+|-
 |}
 
 Footnotes:
