@@ -87,6 +87,25 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://www.annualreviews.org/journal/genom Annual Review of Genomics and Human Genetics] || 1977 || 2021 || USA || (none) || Annual Reviews || LS
 |-</nowiki>
+| [https://ems.press/journals/emss EMS Surveys in Mathematical Sciences] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+|-
+| [https://ems.press/journals/ggd Groups, Geometry, and Dynamics] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+|-
+| [https://ems.press/journals/ifb Interfaces and Free Boundaries] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+|-
+| [https://ems.press/journals/jca Journal of Combinatorial Algebra] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+|-
+| [https://ems.press/journals/jfg Journal of Fractal Geometry] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+|-
+| [https://ems.press/journals/jncg Journal of Noncommutative Geometry] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+|-
+| [https://ems.press/journals/jst Journal of Spectral Theory] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+|-
+| [https://ems.press/journals/jems Journal of the European Mathematical Society] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+|-
+| [https://ems.press/journals/msl Mathematical Statistics and Learning] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+|-
+| [https://ems.press/journals/qt Quantum Topology] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
 |}
 
 
