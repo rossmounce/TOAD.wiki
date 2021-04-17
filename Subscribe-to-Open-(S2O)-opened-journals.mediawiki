@@ -1,6 +1,6 @@
 This list is a temporary working-copy of part of the [http://oad.simmons.edu Open Access Directory], whilst the OAD is undergoing maintenance.
 
-* This is a list of open access (OA) journals that converted to toll access (TA).
+* This is a list of toll access (TA) journals that converted to open access (OA) via a 'Subscribe to Open' (S2O) process.
 
 * When possible, include the publisher and date of conversion
 
