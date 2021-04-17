@@ -71,41 +71,41 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://www.degruyter.com/journal/key/BFUP/html Bibliothek Forschung und Praxis] || 1977 || 2021 || Germany || (none) || De Gruyter || SSH
 |-
-| [https://www.annualreviews.org/journal/cancerbio Annual Review of Cancer Biology] || 1977 || 2020 || USA || (none) || Annual Reviews || LS
+| [https://www.annualreviews.org/journal/cancerbio Annual Review of Cancer Biology] || 2017 || 2020 || USA || (none) || Annual Reviews || LS
 |-
-| [https://www.annualreviews.org/journal/publhealth Annual Review of Public Health] || 1977 || 2020 || USA || (none) || Annual Reviews || LS
+| [https://www.annualreviews.org/journal/publhealth Annual Review of Public Health] || 1980 || 2020 || USA || (none) || Annual Reviews || LS
 |-
-| [https://www.annualreviews.org/journal/polisci Annual Review of Political Science] || 1977 || 2020 || USA || (none) || Annual Reviews || LS
+| [https://www.annualreviews.org/journal/polisci Annual Review of Political Science] || 1998 || 2020 || USA || (none) || Annual Reviews || LS
 |-
-| [https://www.annualreviews.org/journal/energy Annual Review of Environment and Resources] || 1977 || 2020 || USA || (none) || Annual Reviews || LS
+| [https://www.annualreviews.org/journal/energy Annual Review of Environment and Resources] || 1976 || 2020 || USA || (none) || Annual Reviews || LS
 |-
-| [https://www.annualreviews.org/journal/nucl Annual Review of Nuclear and Particle Science] || 1977 || 2020 || USA || (none) || Annual Reviews || LS
+| [https://www.annualreviews.org/journal/nucl Annual Review of Nuclear and Particle Science] || 1952 || 2020 || USA || (none) || Annual Reviews || LS
 |-
-<nowiki>| [https://www.annualreviews.org/journal/bioeng Annual Review of Biomedical Engineering] || 1977 || 2021 || USA || (none) || Annual Reviews || LS
+<nowiki>| [https://www.annualreviews.org/journal/bioeng Annual Review of Biomedical Engineering] || 1999 || 2021 || USA || (none) || Annual Reviews || LS
 |-
-| [https://www.annualreviews.org/journal/virology Annual Review of Virology] || 1977 || 2021 || USA || (none) || Annual Reviews || LS
+| [https://www.annualreviews.org/journal/virology Annual Review of Virology] || 2014 || 2021 || USA || (none) || Annual Reviews || LS
 |-
-| [https://www.annualreviews.org/journal/genom Annual Review of Genomics and Human Genetics] || 1977 || 2021 || USA || (none) || Annual Reviews || LS
+| [https://www.annualreviews.org/journal/genom Annual Review of Genomics and Human Genetics] || 2000 || 2021 || USA || (none) || Annual Reviews || LS
 |-</nowiki>
-| [https://ems.press/journals/emss EMS Surveys in Mathematical Sciences] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+| [https://ems.press/journals/emss EMS Surveys in Mathematical Sciences] || 2014 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/ggd Groups, Geometry, and Dynamics] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+| [https://ems.press/journals/ggd Groups, Geometry, and Dynamics] || 2007 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/ifb Interfaces and Free Boundaries] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+| [https://ems.press/journals/ifb Interfaces and Free Boundaries] || 1999 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/jca Journal of Combinatorial Algebra] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+| [https://ems.press/journals/jca Journal of Combinatorial Algebra] || 2017 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/jfg Journal of Fractal Geometry] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+| [https://ems.press/journals/jfg Journal of Fractal Geometry] || 2014 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/jncg Journal of Noncommutative Geometry] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+| [https://ems.press/journals/jncg Journal of Noncommutative Geometry] || 2007 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/jst Journal of Spectral Theory] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+| [https://ems.press/journals/jst Journal of Spectral Theory] || 2011 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/jems Journal of the European Mathematical Society] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+| [https://ems.press/journals/jems Journal of the European Mathematical Society] || 1999 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/msl Mathematical Statistics and Learning] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+| [https://ems.press/journals/msl Mathematical Statistics and Learning] || 2018 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/qt Quantum Topology] || 1977 || 2020 || Germany || (none) || EMS Press || PSM
+| [https://ems.press/journals/qt Quantum Topology] || 2010 || 2020 || Germany || (none) || EMS Press || PSM
 |}
 
 
