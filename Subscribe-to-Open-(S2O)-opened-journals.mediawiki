@@ -27,13 +27,12 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 ! scope="col" | Journal Name
 ! scope="col" | Year Founded
 ! scope="col" | Year S2O-OA initiated
-! scope="col" | Year OA to TA
 ! scope="col" | Location
 ! scope="col" | Affiliation
 ! scope="col" | Current Publisher
 ! scope="col" | Discipline
 |-
-| Anthropological Journal of European Cultures || 2011 || 2011 || 2017 || Saudi Arabia || King Abdulaziz City of Science and Technology (KACST) || Springer Nature || LS
+| [https://www.berghahnjournals.com/view/journals/ajec/ajec-overview.xml Anthropological Journal of European Cultures] || 1990 || 2020 || USA || (none) || Berghahn Books || SSH
 |-
 | Academia Revista Latinoamericana de Administracion || 1988 || 1999 || 2016 || Peru || Consejo Latinoamericano de Escuelas de Administracion || Emerald || SSH
 |-
