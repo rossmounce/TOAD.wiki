@@ -34,9 +34,9 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://www.berghahnjournals.com/view/journals/ajec/ajec-overview.xml Anthropological Journal of European Cultures] || 1990 || 2020 || USA || (none) || Berghahn Books || SSH
 |-
-| Academia Revista Latinoamericana de Administracion || 1988 || 1999 || 2016 || Peru || Consejo Latinoamericano de Escuelas de Administracion || Emerald || SSH
+| [https://www.berghahnjournals.com/view/journals/ame/ame-overview.xml Anthropology of the Middle East] || 2006 || 2020 || USA || (none) || Berghahn Books || SSH
 |-
-| Zoological Science || 1984 || (empty) || 2005 || Japan || Zoological Society of Japan || Zoological Society of Japan || LS
+| [https://www.berghahnjournals.com/view/journals/cja/cja-overview.xml The Cambridge Journal of Anthropology] || 1973 || 2020 || USA || ?University of Cambridge? || Berghahn Books || SSH 
 |}
 
 Footnotes:
