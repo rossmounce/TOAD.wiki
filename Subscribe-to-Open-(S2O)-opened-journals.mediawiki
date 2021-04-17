@@ -20,7 +20,6 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
   |}
 
 
-
 {| class="wikitable sortable"
 |+  
 |-
@@ -36,9 +35,27 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://www.berghahnjournals.com/view/journals/ame/ame-overview.xml Anthropology of the Middle East] || 2006 || 2020 || USA || (none) || Berghahn Books || SSH
 |-
-| [https://www.berghahnjournals.com/view/journals/cja/cja-overview.xml The Cambridge Journal of Anthropology] || 1973 || 2020 || USA || ?University of Cambridge? || Berghahn Books || SSH 
+| [https://www.berghahnjournals.com/view/journals/cja/cja-overview.xml The Cambridge Journal of Anthropology] || 1973 || 2020 || USA || University of Cambridge (originally) || Berghahn Books || SSH 
 |-
 | [https://www.berghahnjournals.com/view/journals/conflict-and-society/conflict-and-society-overview.xml Conflict and Society] || 2015 || 2020 || USA || (none) || Berghahn Books || SSH
+|-
+| [https://www.berghahnjournals.com/view/journals/environment-and-society/environment-and-society-overview.xml Environment and Society] || 2010 || 2020 || USA || (none) || Berghahn Books || SSH
+|-
+| [https://www.berghahnjournals.com/view/journals/focaal/focaal-overview.xml Focaal] || 1985 || 2020 || USA || (none) || Berghahn Books || SSH
+|-
+| [https://www.berghahnjournals.com/view/journals/jla/jla-overview.xml Journal of Legal Anthropology] || 2013 || 2020 || USA || (none) || Berghahn Books || SSH
+|-
+| [https://www.berghahnjournals.com/view/journals/latiss/latiss-overview.xml Learning and Teaching] || 2008 || 2020 || USA || (none) || Berghahn Books || SSH
+|-
+| [https://www.berghahnjournals.com/view/journals/migration-and-society/migration-and-society-overview.xml Migration and Society] || 2018 || 2020 || USA || (none) || Berghahn Books || SSH
+|-
+| [https://www.berghahnjournals.com/view/journals/museum-worlds/museum-worlds-overview.xml Museum Worlds] || 2013 || 2020 || USA || (none) || Berghahn Books || SSH
+|-
+| [https://www.berghahnjournals.com/view/journals/religion-and-society/religion-and-society-overview.xml Religion and Society] || 2010 || 2020 || USA || (none) || Berghahn Books || SSH
+|-
+| [https://www.berghahnjournals.com/view/journals/sibirica/sibirica-overview.xml Sibirica] || 2001 || 2020 || USA || (none) || Berghahn Books || SSH
+|-
+| [https://www.berghahnjournals.com/view/journals/social-analysis/social-analysis-overview.xml Social Analysis] || 1979 || 2020 || USA || (none) || Berghahn Books || SSH
 |-
 |}
 
