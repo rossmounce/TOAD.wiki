@@ -69,6 +69,24 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://www.rairo-ro.org/ RAIRO - Operations Research] || 1968 || 2021 || France || (none) || EDP Sciences || PSM
 |-
+| [https://www.degruyter.com/journal/key/BFUP/html Bibliothek Forschung und Praxis] || 1977 || 2021 || Germany || (none) || De Gruyter || SSH
+|-
+| [https://www.annualreviews.org/journal/cancerbio Annual Review of Cancer Biology] || 1977 || 2020 || USA || (none) || Annual Reviews || LS
+|-
+| [https://www.annualreviews.org/journal/publhealth Annual Review of Public Health] || 1977 || 2020 || USA || (none) || Annual Reviews || LS
+|-
+| [https://www.annualreviews.org/journal/polisci Annual Review of Political Science] || 1977 || 2020 || USA || (none) || Annual Reviews || LS
+|-
+| [https://www.annualreviews.org/journal/energy Annual Review of Environment and Resources] || 1977 || 2020 || USA || (none) || Annual Reviews || LS
+|-
+| [https://www.annualreviews.org/journal/nucl Annual Review of Nuclear and Particle Science] || 1977 || 2020 || USA || (none) || Annual Reviews || LS
+|-
+<nowiki>| [https://www.annualreviews.org/journal/bioeng Annual Review of Biomedical Engineering] || 1977 || 2021 || USA || (none) || Annual Reviews || LS
+|-
+| [https://www.annualreviews.org/journal/virology Annual Review of Virology] || 1977 || 2021 || USA || (none) || Annual Reviews || LS
+|-
+| [https://www.annualreviews.org/journal/genom Annual Review of Genomics and Human Genetics] || 1977 || 2021 || USA || (none) || Annual Reviews || LS
+|-</nowiki>
 |}
 
 
