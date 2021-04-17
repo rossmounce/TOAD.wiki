@@ -1,6 +1,6 @@
 
 
-<H1> <font color="steelblue" face="arial">  '''A Temporary (working-copy) of the Open Access Directory (TOAD)''' </font> </H1> 
+<H1> <font color="steelblue" face="arial">  '''Temporary working-copy of the Open Access Directory''' </font> </H1> 
 
 <!-- <font color="steelblue"> OAD News: </font> -->
 
