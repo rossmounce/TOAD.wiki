@@ -57,7 +57,21 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://www.berghahnjournals.com/view/journals/social-analysis/social-analysis-overview.xml Social Analysis] || 1979 || 2020 || USA || (none) || Berghahn Books || SSH
 |-
+| [https://www.mmnp-journal.org/ Mathematical Modelling of Natural Phenomena (MMNP)] || 2006 || 2020 || France || (none) || EDP Sciences || PSM
+|-
+| [https://www.esaim-cocv.org/ ESAIM: Control, Optimisation and Calculus of Variations (COCV)] || 1996 || 2021 || France || (none) || EDP Sciences || PSM
+|-
+| [https://www.esaim-m2an.org/ ESAIM: ESAIM: Mathematical Modelling and Numerical Analysis (M2AN)] || 1967 || 2021 || France || (none) || EDP Sciences || PSM
+|-
+| [https://www.esaim-ps.org/ ESAIM: Probability and Statistics (PS)] || 1997 || 2021 || France || (none) || EDP Sciences || PSM
+|-
+| [https://www.rairo-ita.org/ RAIRO – Theoretical Informatics and Applications] || 1974 || 2021 || France || (none) || EDP Sciences || PSM
+|-
+| [https://www.rairo-ro.org/ RAIRO - Operations Research] || 1968 || 2021 || France || (none) || EDP Sciences || PSM
+|-
 |}
+
+
 
 Footnotes:
 
