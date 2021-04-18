@@ -75,11 +75,11 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://www.annualreviews.org/journal/publhealth Annual Review of Public Health] || 1980 || 2020 || USA || (none) || Annual Reviews || LS
 |-
-| [https://www.annualreviews.org/journal/polisci Annual Review of Political Science] || 1998 || 2020 || USA || (none) || Annual Reviews || SSH
+| [https://www.annualreviews.org/journal/polisci Annual Review of Political Science] || 1998 || 2020 || USA || (none) || Annual Reviews || LS
 |-
 | [https://www.annualreviews.org/journal/energy Annual Review of Environment and Resources] || 1976 || 2020 || USA || (none) || Annual Reviews || LS
 |-
-| [https://www.annualreviews.org/journal/nucl Annual Review of Nuclear and Particle Science] || 1952 || 2020 || USA || (none) || Annual Reviews || PSM
+| [https://www.annualreviews.org/journal/nucl Annual Review of Nuclear and Particle Science] || 1952 || 2020 || USA || (none) || Annual Reviews || LS
 |-
 <nowiki>| [https://www.annualreviews.org/journal/bioeng Annual Review of Biomedical Engineering] || 1999 || 2021 || USA || (none) || Annual Reviews || LS
 |-
@@ -87,25 +87,65 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://www.annualreviews.org/journal/genom Annual Review of Genomics and Human Genetics] || 2000 || 2021 || USA || (none) || Annual Reviews || LS
 |-</nowiki>
-| [https://ems.press/journals/emss EMS Surveys in Mathematical Sciences] || 2014 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
+| [https://ems.press/journals/emss EMS Surveys in Mathematical Sciences] || 2014 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/ggd Groups, Geometry, and Dynamics] || 2007 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
+| [https://ems.press/journals/ggd Groups, Geometry, and Dynamics] || 2007 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/ifb Interfaces and Free Boundaries] || 1999 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
+| [https://ems.press/journals/ifb Interfaces and Free Boundaries] || 1999 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/jca Journal of Combinatorial Algebra] || 2017 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
+| [https://ems.press/journals/jca Journal of Combinatorial Algebra] || 2017 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/jfg Journal of Fractal Geometry] || 2014 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
+| [https://ems.press/journals/jfg Journal of Fractal Geometry] || 2014 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/jncg Journal of Noncommutative Geometry] || 2007 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
+| [https://ems.press/journals/jncg Journal of Noncommutative Geometry] || 2007 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/jst Journal of Spectral Theory] || 2011 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
+| [https://ems.press/journals/jst Journal of Spectral Theory] || 2011 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/jems Journal of the European Mathematical Society] || 1999 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
+| [https://ems.press/journals/jems Journal of the European Mathematical Society] || 1999 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/msl Mathematical Statistics and Learning] || 2018 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
+| [https://ems.press/journals/msl Mathematical Statistics and Learning] || 2018 || 2020 || Germany || (none) || EMS Press || PSM
 |-
-| [https://ems.press/journals/qt Quantum Topology] || 2010 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
+| [https://ems.press/journals/qt Quantum Topology] || 2010 || 2020 || Germany || (none) || EMS Press || PSM
+|-
+| [https://www.plutojournals.com/asq/ Arab Studies Quarterly] || 1979 || 2021 || UK || (none) || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/bethlehem-university-journal/ Bethlehem University Journal] || 1979 || 2021 || UK || Bethlehem University, Palestine || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/decolonial-horizons/ Decolonial Horizons] || 2015 || 2021 || UK || [https://www.otroscruces.org/english/ Otros Cruces] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/groundings/ Groundings: The Journal of the Walter Rodney Foundation] || 2014 || 2021 || UK || [https://www.walterrodneyfoundation.org/ The Walter Rodney Foundation] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/ijcds/ International Journal of Critical Diversity Studies] || 2018 || 2021 || UK || [https://www.wits.ac.za/wicds/ The Wits Centre for Diversity Studies] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/ijcs/ International Journal of Cuban Studies] || 2008 || 2021 || UK || [http://cubastudies.org/ The International Institute for the Study of Cuba] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/institute-of-employment-rights-journal/ Institute of Employment Rights Journal] || 2018 || 2021 || UK || [http://www.ier.org.uk/ The Institute of Employment Rights] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/islamophobia/ Islamophobia Studies Journal] || 2012 || 2021 || UK || [https://www.crg.berkeley.edu/research/islamophobia-research-documentation-project/ The Islamophobia Research and Documentation Project at Berkeley] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/journal-for-the-study-of-indentureship-and-its-legacies/ Journal for the Study of Indentureship and its Legacies] || 2021 || 2021 || UK || [https://ameenagafoorinstitute.org/ The Ameena Gafoor Institute] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/the-journal-of-fair-trade/ Journal of Fair Trade] || 2019 || 2021 || UK || [https://www.joft.org.uk/about/ The Fair Trade Society] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/journal-of-global-faultlines/ Journal of Global Faultlines] || 2013 || 2021 || UK || [https://www.keele.ac.uk/ Keele University] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/journal-of-intersectionality/ Journal of Intersectionality] || 2017 || 2021 || UK || (none) || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/policy-perspectives/ Policy Perspectives] || 2004 || 2021 || UK || [http://www.ips.org.pk/ The Institute of Policy Studies] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/prometheus/ Prometheus] || 1983 || 2021 || UK || (none) || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/reorient/ ReOrient: The Journal of Critical Muslim Studies] || 2015 || 2021 || UK || (none) || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/socialist-lawyer/ Socialist Lawyer] || 1986 || 2021 || UK || [https://www.haldane.org/ The Haldane Society of Socialist Lawyers] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/scj/ State Crime Journal] || 2012 || 2021 || UK || [http://www.statecrime.org/ The International State Crime Initiative] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/world-organisation-labour-and-globalisation/ Work Organisation, Labour & Globalisation] || 2007 || 2021 || UK || (none) || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/wrpe/ World Review of Political Economy] || 2010 || 2021 || UK || [http://www.wapeweb.org/ The World Association for Political Economy] || Pluto Journals || SSH
+|-
+| [https://www.plutojournals.com/zanj/ Zanj: The Journal of Critical Global South Studies] || 2017 || 2021 || UK || (none) || Pluto Journals || SSH
 |}
 
 
