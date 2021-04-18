@@ -119,6 +119,8 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://www.plutojournals.com/ijcs/ International Journal of Cuban Studies] || 2008 || 2021 || UK || [http://cubastudies.org/ The International Institute for the Study of Cuba] || Pluto Journals || SSH
 |-
+| [https://www.plutojournals.com/international-journal-of-disability-and-social-justice/ International Journal of Disability and Social Justice] || 2021|| 2021 || UK || (none) || Pluto Journals || SSH
+|-
 | [https://www.plutojournals.com/institute-of-employment-rights-journal/ Institute of Employment Rights Journal] || 2018 || 2021 || UK || [http://www.ier.org.uk/ The Institute of Employment Rights] || Pluto Journals || SSH
 |-
 | [https://www.plutojournals.com/islamophobia/ Islamophobia Studies Journal] || 2012 || 2021 || UK || [https://www.crg.berkeley.edu/research/islamophobia-research-documentation-project/ The Islamophobia Research and Documentation Project at Berkeley] || Pluto Journals || SSH
