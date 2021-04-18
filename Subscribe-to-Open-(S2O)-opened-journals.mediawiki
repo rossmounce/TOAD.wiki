@@ -153,9 +153,7 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://iwaponline.com/aqua AQUA] || 1952 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
 |-
-| [https://iwaponline.com/jwh Water & Health] || 2003 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
-|-
-| [https://iwaponline.com/jwh Journal of Water and Health] || 2003 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+| [https://iwaponline.com/jwh Water & Health] || 2003 || 2021 || UK || [https://iwa-network.org/ International Water Association] & [https://www.who.int/ World Health Organization] || IWA Publishing || LS
 |-
 | [https://iwaponline.com/washdev Journal of Water Sanitation and Hygiene for Development] || 2011 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
 |-
