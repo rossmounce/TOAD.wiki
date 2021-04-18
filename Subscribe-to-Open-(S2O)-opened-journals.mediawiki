@@ -6,8 +6,6 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 
 * Related lists in OAD:  [[Journals that converted from TA to OA]].
 
-* Alphabetical by title.
-
 * PSM = Physical Sciences and Mathematics, LS = Life Sciences, SSH = Social Sciences and Humanities
 
 * Drawing on data from the [https://subscribetoopencommunity.org/ Subscribe to Open community website] 
@@ -148,6 +146,28 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 | [https://www.plutojournals.com/wrpe/ World Review of Political Economy] || 2010 || 2021 || UK || [http://www.wapeweb.org/ The World Association for Political Economy] || Pluto Journals || SSH
 |-
 | [https://www.plutojournals.com/zanj/ Zanj: The Journal of Critical Global South Studies] || 2017 || 2021 || UK || (none) || Pluto Journals || SSH
+|-
+| [https://iwaponline.com/wst Water Science and Technology] || 1969 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+|-
+| [https://iwaponline.com/ws Water Supply] || 2001 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+|-
+| [https://iwaponline.com/aqua AQUA] || 1952 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+|-
+| [https://iwaponline.com/jwh Water & Health] || 2003 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+|-
+| [https://iwaponline.com/jwh Journal of Water and Health] || 2003 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+|-
+| [https://iwaponline.com/washdev Journal of Water Sanitation and Hygiene for Development] || 2011 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+|-
+| [https://iwaponline.com/wqrj Water Quality Research Journal] || 1966 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+|-
+| [https://iwaponline.com/jwcc Journal of Water and Climate Change] || 2010 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+|-
+| [https://iwaponline.com/wpt Water Practice and Technology] || 2006 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+|-
+| [https://iwaponline.com/jh Journal of Hydroinformatics] || 1999 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+|-
+| [https://iwaponline.com/wp Water Policy] || 1998 || 2021 || UK || [https://iwa-network.org/ International Water Association] & [https://www.worldwatercouncil.org/en World Water Council] || IWA Publishing || PSM
 |}
 
 
