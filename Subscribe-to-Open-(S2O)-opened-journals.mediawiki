@@ -157,7 +157,7 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://iwaponline.com/washdev Journal of Water Sanitation and Hygiene for Development] || 2011 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
 |-
-| [https://iwaponline.com/wqrj Water Quality Research Journal] || 1966 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+| [https://iwaponline.com/wqrj Water Quality Research Journal] || 1966 || 2021 || UK || [https://iwa-network.org/ International Water Association] & [https://www.cawq.ca/en/index.html Canadian Association on Water Quality] || IWA Publishing || PSM
 |-
 | [https://iwaponline.com/jwcc Journal of Water and Climate Change] || 2010 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
 |-
