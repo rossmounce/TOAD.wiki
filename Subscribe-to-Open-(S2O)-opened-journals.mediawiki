@@ -109,7 +109,7 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://www.plutojournals.com/asq/ Arab Studies Quarterly] || 1979 || 2021 || UK || (none) || Pluto Journals || SSH
 |-
-| [https://www.plutojournals.com/bethlehem-university-journal/ Bethlehem University Journal] || 1979 || 2021 || UK || Bethlehem University, Palestine || Pluto Journals || SSH
+| [https://www.plutojournals.com/bethlehem-university-journal/ Bethlehem University Journal] || 1981 || 2021 || UK || Bethlehem University, Palestine || Pluto Journals || SSH
 |-
 | [https://www.plutojournals.com/decolonial-horizons/ Decolonial Horizons] || 2015 || 2021 || UK || [https://www.otroscruces.org/english/ Otros Cruces] || Pluto Journals || SSH
 |-
