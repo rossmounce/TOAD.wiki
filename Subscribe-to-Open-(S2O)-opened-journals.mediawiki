@@ -103,7 +103,7 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://ems.press/journals/jems Journal of the European Mathematical Society] || 1999 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
 |-
-| [https://ems.press/journals/msl Mathematical Statistics and Learning] || 2018 || 2020 || Germany || (none) || EMS Press || PSM
+| [https://ems.press/journals/msl Mathematical Statistics and Learning] || 2018 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
 |-
 | [https://ems.press/journals/qt Quantum Topology] || 2010 || 2020 || Germany || European Mathematical Society || EMS Press || PSM
 |}
