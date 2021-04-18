@@ -166,6 +166,16 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 | [https://iwaponline.com/jh Journal of Hydroinformatics] || 1999 || 2021 || UK || [https://iwa-network.org/ International Water Association] & [https://www.iahr.org/ The International Association for Hydro-Environment Engineering and Research] || IWA Publishing || PSM
 |-
 | [https://iwaponline.com/wp Water Policy] || 1998 || 2021 || UK || [https://iwa-network.org/ International Water Association] & [https://www.worldwatercouncil.org/en World Water Council] || IWA Publishing || PSM
+|-
+| [https://www.aup.nl/en/journal/dnk-documentatieblad-voor-de-nederlandse-kerkgeschiedenis-na-1800 DNK Documentatieblad voor de Nederlandse kerkgeschiedenis na 1800] || 1977 || 2021 || The Netherlands || (none) || Amsterdam University Press || SSH
+|-
+| [https://www.aup.nl/en/journal/pedagogiek Pedagogiek] || ???? || 2021 || The Netherlands || (none) || Amsterdam University Press || SSH
+|-
+| [https://www.aup.nl/en/journal/tijdschrift-voor-geschiedenis Tijdschrift voor Geschiedenis] || 1886 || 2021 || The Netherlands || (none) || Amsterdam University Press || SSH
+|-
+| [https://www.aup.nl/en/journal/tijdschrift-voor-taalbeheersing Tijdschrift voor Taalbeheersing] || 1979 || 2021 || The Netherlands || (none) || Amsterdam University Press || SSH
+|-
+| [https://www.aup.nl/en/journal/trajecta-religion-culture-and-society-in-the-low-countries Trajecta: Religion Culture and Society in the Low Countries] || 1992 || 2021 || The Netherlands || (none) || Amsterdam University Press || SSH
 |}
 
 
