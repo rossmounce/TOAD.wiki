@@ -165,7 +165,7 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 |-
 | [https://iwaponline.com/wpt Water Practice and Technology] || 2006 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
 |-
-| [https://iwaponline.com/jh Journal of Hydroinformatics] || 1999 || 2021 || UK || [https://iwa-network.org/ International Water Association] || IWA Publishing || PSM
+| [https://iwaponline.com/jh Journal of Hydroinformatics] || 1999 || 2021 || UK || [https://iwa-network.org/ International Water Association] & [https://www.iahr.org/ The International Association for Hydro-Environment Engineering and Research] || IWA Publishing || PSM
 |-
 | [https://iwaponline.com/wp Water Policy] || 1998 || 2021 || UK || [https://iwa-network.org/ International Water Association] & [https://www.worldwatercouncil.org/en World Water Council] || IWA Publishing || PSM
 |}
