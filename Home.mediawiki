@@ -22,7 +22,6 @@ OAD is a wiki and we count on our users to keep these lists accurate, comprehens
 
 = Table of contents =
 {| style="width: 50%; border:2px solid #4682B4; float:right; margin-left: 200px;" cellpadding= "12"
-|+ '''<span style="color:#4682B4">Add your contributions to the Temporary Open Access Directory</span>'''
 |- 
 | '''Add or update content''': If you would like to edit this github hosted copy of the Open Access Directory, please contact Ross Mounce at: ross.mounce@gmail.com , give him your github username and he will give you edit access to this repo/wiki. Editors welcome.  
 |-
