@@ -24,7 +24,7 @@ This list is a temporary working-copy of part of the [http://oad.simmons.edu Ope
 ! scope="col" | Journal Name
 ! scope="col" | Year Founded
 ! scope="col" | Year S2O-OA initiated
-! scope="col" | Location
+! scope="col" | Publisher Location
 ! scope="col" | Affiliation
 ! scope="col" | Current Publisher
 ! scope="col" | Discipline
