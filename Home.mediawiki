@@ -23,7 +23,9 @@ OAD is a wiki and we count on our users to keep these lists accurate, comprehens
 = Table of contents =
 {| style="width: 50%; border:2px solid #4682B4; float:right; margin-left: 200px;" cellpadding= "12"
 |- 
-| '''Add or update content''': If you would like to edit this github hosted copy of the Open Access Directory, please contact Ross Mounce at: ross.mounce@gmail.com , give him your github username and he will give you edit access to this repo/wiki. Editors welcome.  
+| '''Add or update content''': If you would like to edit this github hosted copy of the Open Access Directory, please contact Ross Mounce at: ross.mounce@gmail.com , give him your github username and he will give you edit access to this repo/wiki. Editors welcome. 
+|- 
+| '''Spotted an error or an omission?''': If you would like to simply notify us of an error or an omission you are encouraged to notify us via [https://github.com/rossmounce/TOAD/issues github issues here].   
 |-
 |'''New to wikis?''': Use the following links to get started: 
 :* [https://www.youtube.com/watch?v=-dnL00TdmLY Wikis in plain english] 
