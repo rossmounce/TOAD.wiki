@@ -851,6 +851,9 @@
 <!-- #count -->
 * [http://verlag.oeaw.ac.at/ Verlag der Österreichischen Akademie der Wissenschaften]
 ** [http://verlag.oeaw.ac.at/ Verlag der Österreichischen Akademie der Wissenschaften], known in English as Austrian Academy of Sciences Press, is a [http://verlag.oeaw.ac.at/OpenAccess1 partial OA publisher] supporting conditional access to full text eBooks 11 years post-publication. [http://verlag.oeaw.ac.at/OpenAccess Supporting] [http://creativecommons.org/licenses/by-nc-nd/3.0/at/legalcode Creative Commons license CC BY-NC-ND 3.0 Austria], [http://verlag.oeaw.ac.at/ Verlag der Österreichischen Akademie der Wissenschaften] has worked with open content as early as [http://verlag.oeaw.ac.at/OpenAccess 2009] in addition to maintaining membership with [https://openlibrary.org/publishers/Austrian_Academy_of_Sciences_Press OAPEN].
+<!-- #count -->
+* [https://publishing.vt.edu Virginia Tech Publishing]
+** Virginia Tech Publishing is a fully open access publisher and has been issuing [https://publishing.vt.edu/site/books/ books], including open textbooks, since 2017 under a variety of Creative Commons licenses.  Print on demand (POD) editions are available for most books.
 
 ==W==
 <!-- #count -->
