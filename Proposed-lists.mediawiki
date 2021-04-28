@@ -33,7 +33,7 @@
 
 * Open infrastructure organisations / projects (e.g. COPIM, SCOSS, Invest In Open)
 
-* Overlay journals
+* Overlay journals. A demo of how the list might look is available [https://github.com/rossmounce/journal-transitions/wiki/overlay-journals-(demonstration-page) here]. 
 
 * OA ''book'' business models (as opposed to [[OA journal business models]])
 
