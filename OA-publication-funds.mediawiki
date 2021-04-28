@@ -801,11 +801,9 @@
 ** As of March 1, 2012, all funds were allocated. As of June 2012 it has not been determined whether the program will continue.
 
 * [http://www1.umn.edu/twincities/index.html/ University of Minnesota]
-** The [https://www.lib.umn.edu/openaccess/open-access-publishing-fund Open Access Publishing Fund] is available to [http://www1.umn.edu/twincities/index.html/  University of Minnesota] authors for the publication of an open "peer-reviewed journal article, scholarly monograph, conference proceeding, or data set", launched in Spring 2012.
-** Funds [https://www.lib.umn.edu/openaccess/oa-publishing-fund-application limited] to publications included in the [https://doaj.org/ Directory of Open Access Journals (DOAJ)], or maintaining [http://oaspa.org/ Open Access Scholarly Publishers Association (OASPA)] membership or [http://oaspa.org/membership/code-of-conduct/ Code of Conduct] compliance. 
-**Funding limited to [https://www.lib.umn.edu/openaccess/oa-publishing-fund-application $2,000] per awardee per fiscal year. 
-**Hybrid publication ineligible for funding.
-**Mandatory repository deposit.
+** The [https://www.lib.umn.edu/openaccess/open-access-publishing-fund Open Access Publishing Fund] fo [http://www1.umn.edu/twincities/index.html/  University of Minnesota] authors for the publication of an open "peer-reviewed journal article, scholarly monograph, conference proceeding, or data set", launched in Spring 2012 and closed in July 2019.
+** Funds were [https://www.lib.umn.edu/openaccess/oa-publishing-fund-application limited] to fully open access publications included in the [https://doaj.org/ Directory of Open Access Journals (DOAJ)], or maintaining [http://oaspa.org/ Open Access Scholarly Publishers Association (OASPA)] membership or [http://oaspa.org/membership/code-of-conduct/ Code of Conduct] compliance. 
+
 
 *[http://www.uni-muenster.de/en/ University of Münster, Germany]
 **[https://www.ulb.uni-muenster.de/publikationsfonds fund] available to members of the University of Münster
