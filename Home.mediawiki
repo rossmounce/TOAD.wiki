@@ -99,9 +99,10 @@ These lists have been accepted by the editors for inclusion and are now undergoi
 * [[Journal open-data policies]]
 * [[OA in different disciplines]]
 * [[Open data policies]]
+* [[Overlay Journals]]
 * [[Scholarships, Fellowship, and Internships in OA]]
 * [[Tools for OA]]
 * [[University actions]]
 
-<br> [[Image:openaccess.gif|left]]
+
 <br><br><br>For an overview, see lists of [[Special:Allpages|all OAD articles]] or [[:Special:Categories|all OAD categories]].
