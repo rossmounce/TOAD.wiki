@@ -1,0 +1,62 @@
+* This is a list of open access overlay journals
+* An overlay journal is a type of open access academic journal that does not produce its own content, but selects texts to peer review that are already freely available online at e.g. preprint servers.
+
+{| class="wikitable"
+! Journal Title || ISSN || Preprint server(s) used || Broad Discipline || Notes on tools/platforms used || Number of articles published in 2020 || Publishing since...
+|-
+| [https://discreteanalysisjournal.com/ Discrete Analysis] || 2397-3129 || arxiv || Maths || Scholastica || 22 || 2015
+|-
+| [https://astro.theoj.org/The Open Journal of Astrophysics] || 2565-6120 || arxiv || Physics || Scholastica || 17 || 2016
+|-
+| [https://quantum-journal.org/ Quantum] || 2521-327X || arxiv || Physics || Scholastica || 162 || 2017
+|-
+| [https://joss.theoj.org/ Journal of Open Source Software] || 2475-9066 || github || Multi (Software) || Whedon || 337 || 2016
+|-
+| [https://jose.theoj.org/ Journal of Open Source Education] || 2577-3569 || github || Education || Scholastica || 1 || 2018
+|-
+| [https://www.advancesincombinatorics.com/ Advances in Combinatorics] || 2517-5599 || arxiv || Maths || Scholastica || 11 || 2019
+|-
+| [https://dmtcs.episciences.org/ Discrete Mathematics &amp; Theoretical Computer Science] || 1462-7264 || arxiv &amp; HAL || Maths / CompSci || Episciences || 41 || 1997
+|-
+| [https://fi.episciences.org/ Fundamenta Informaticae] || 0169-2968 || arxiv &amp; HAL || Maths || Episciences || N/A || 1977 (became overlay in 2021)
+|-
+| [https://jdmdh.episciences.org/ Journal of Data Mining and Digital Humanities] || 2416-5999 || arxiv &amp; HAL || Maths / DH || Episciences || 19 || 2014
+|-
+| [https://jips.episciences.org/ Journal d'Interaction Homme Machine (the Journal of Interaction between Persons and Systems)] || 2418-1838 || arxiv &amp; HAL || Maths  || Episciences || 6 || 2008
+|-
+| [https://lmcs.episciences.org/ Logical Methods in Computer Science] || 1860-5974 || arxiv &amp; HAL || Maths / CompSci || Episciences || 84 || 2005
+|-
+| [https://mna.episciences.org/ Mathematical Neuroscience and Applications] || ???? || arxiv &amp; HAL || Maths || Episciences || N/A || 2021
+|-
+| [https://arima.episciences.org/ African Journal of Research in Computer Science and Applied Mathematics] || 1638-5713 || arxiv &amp; HAL || Maths / CompSci || Episciences || 3 || 2002
+|-
+| [https://epidemes.episciences.org/ Épijournal de Didactique et Epistémologie des Mathématiques pour l’Enseignement Supérieur] || ???? || arxiv &amp; HAL || Maths || Episciences || 0 || 2019
+|-
+| [https://epiga.episciences.org/ Epijournal de Géométrie Algébrique] || 2491-6765 || arxiv &amp; HAL || Maths || Episciences || 20 || 2016
+|-
+| [https://hrj.episciences.org/ Hardy-Ramanujan Journal] || ???? || arxiv &amp; HAL || Maths || Episciences || 10 || 1978 (became overlay in 2014)
+|-
+| [https://gcc.episciences.org/ journal of Groups, Complexity, Cryptology] || 1869-6104 || arxiv &amp; HAL || Maths || Episciences || 6 || 2011 (became overlay in 2020)
+|-
+| [https://jnsao.episciences.org/ Journal of Nonsmooth Analysis and Optimization] || 2700-7448 || arxiv &amp; HAL || Maths || Episciences || 4 || 2020
+|-
+| [https://ocnmp.episciences.org/ Open Communications in Nonlinear Mathematical Physics] || ???? || arxiv &amp; HAL || Maths / Physics || Episciences || N/A || 2021
+|-
+| [https://jtcam.episciences.org/ Journal of Theoretical, Computational and Applied Mechanics] || ???? || arxiv &amp; HAL || Maths (Mechanics) || Episciences || N/A || 2021
+|-
+| [https://jimis.episciences.org/ Journal of Interdisciplinary Methodologies and Issues in Science] || 2430-3038 || arxiv &amp; HAL || Multidisciplinary || Episciences || unknown || 2016
+|-
+| [https://mos.episciences.org/ Management &amp; Organisations du Sport] || ???? || arxiv &amp; HAL || Management Studies || Episciences || N/A || 2021
+|-
+| [https://slovo.episciences.org/ Slovo] || ???? || arxiv &amp; HAL || Cultural Studies || Episciences || 13 || 2017
+|-
+| [https://societes-plurielles.episciences.org/ Sociétés plurielles] || ???? || arxiv &amp; HAL || Humanities and Social Sciences || Episciences || 27 || 2017
+|-
+| [https://rapidreviewscovid19.mitpress.mit.edu/ Rapid Reviews: Covid 19 (RR:C19)] || 2692-4072 || any server || Multidisciplinary || PubPub || ? || 2020
+|-
+| [https://med.jmirx.org/ JMIRx Med] || 2563-6316 || medRxiv || Medicine || JMIR || 14 || 2019
+|-
+| [https://bio.jmirx.org/ JMIRx Bio] || ???? || bioRxiv || Biology || JMIR || ? || 2019
+|-
+| [https://rescience.github.io/ ReScience C] || 2430-3658 || Zenodo || Multi || Github-based + LaTeX || 35 || 2015
+|}
