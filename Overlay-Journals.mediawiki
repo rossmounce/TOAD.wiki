@@ -58,5 +58,7 @@
 |-
 | [https://bio.jmirx.org/ JMIRx Bio] || ???? || bioRxiv || Biology || JMIR || ? || 2019
 |-
+| [https://psy.jmirx.org/ JMIRx Psy] || ???? || PsyArXiv || Psychology || JMIR || ? || 2019
+|-
 | [https://rescience.github.io/ ReScience C] || 2430-3658 || Zenodo || Multi || Github-based + LaTeX || 35 || 2015
 |}
