@@ -1,6 +1,7 @@
 * This is a list of open access overlay journals
 * This is a list under development
 * An overlay journal is a type of OA journal that distributes its peer-reviewed articles through existing OA repositories. Some take their submissions from preprint repositories and some from direct author submissions.
+* For real-time updates, some not yet reflected here, follow the [http://tagteam.harvard.edu/hubs/oatp/tag/oa.overlay oa.overlay] tag of the [http://cyber.law.harvard.edu/hoap/Open_Access_Tracking_Project Open Access Tracking Project]. (This tag library is crowd-sourced, and you can make it more comprehensive by [https://cyber.harvard.edu/hoap/Get_started_as_a_tagger taking part] in OATP.)
 
 {| class="wikitable"
 ! Journal Title || ISSN || Repositories used || Broad Discipline || Notes on tools/platforms used || Number of articles published in 2020 || Publishing since...
