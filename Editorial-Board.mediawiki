@@ -8,7 +8,6 @@
 * [http://llm.umontreal.ca/repertoire-departement/vue/guedon-jean-claude/ Jean-Claude Guedon]. ''Associate Editor''. Professor of Comparative Literature, University of Montreal
 * [http://jeffrey.pomerantz.name/ Jeffrey Pomerantz]. ''Associate Editor''. Senior Research Analyst, EDUCAUSE Center for Analysis and Research.
 * [https://plus.google.com/u/0/109172984859064548791/about Emily Kilcer]. ''Assistant Editor''. Project Coordinator, Harvard Library [https://osc.hul.harvard.edu/ Office for Scholarly Communication], Harvard University.
-* Martin Mehrling. Technology Coordinator, School of Library and Information Science, Simmons College
 * Anne Britton. Events Editor. 
 
 '''Editorial board'''
@@ -26,5 +25,7 @@
 * Robin Peek, Associate Professor, School of Library and Information Science, Simmons College. 
 * Linnea Johnson, Manager of Technology. School of Library and Information Science, Simmons College. 
 * Terry Plum, Library Management Consulting 
+* Martin Mehrling. Technology Coordinator, School of Library and Information Science, Simmons College
+
 
 Responsibility for the OAD content and editorial policy lies with the OAD editorial board, not with the [http://www.simmons.edu/gslis/ School of Library and Information Science], [http://www.simmons.edu/ Simmons University].
