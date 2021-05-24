@@ -18,7 +18,7 @@
 * [http://www.soros.org/initiatives/information/about/bios/hagemann Melissa Hagemann]. ''Member''. Senior Program Officer, Information Program, Open Society Foundations
 * Ross Mounce. ''Member''. Director of Open Access programmes, Arcadia. 
 * [https://cyber.harvard.edu/~psuber/wiki/Peter_Suber Peter Suber]. ''Member'' and ''co-founder''. Director of the Harvard Office for Scholarly Communication, Director of the Harvard Open Access Project, Senior Researcher at the Berkman Klein Center for Internet & Society.
-* [http://cyber.law.harvard.edu/node/234 John Wilbanks]. ''Member''. Vice President, Creative Commons
+
 
 '''Alumni'''
 * Robin Peek, Associate Professor, School of Library and Information Science, Simmons College. 
@@ -26,6 +26,7 @@
 * Linnea Johnson, Manager of Technology. School of Library and Information Science, Simmons College. 
 * Terry Plum, Library Management Consulting 
 * Martin Mehrling. Technology Coordinator, School of Library and Information Science, Simmons College
+* John Wilbanks. ''Member''. Vice President, Creative Commons
 
 
 
